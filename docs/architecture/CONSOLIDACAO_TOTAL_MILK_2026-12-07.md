@@ -1,3 +1,5 @@
+> **INCORPORADO NO DOCUMENTO MESTRE** — "MILK — Continuidade da consolidação arquitetónica | 2026-12-07" (Drive, id 1m0SP9hNnjABoCm8linZhecAwKzIdpc1T217ytNetGcw; espelho G:\MILK_ARCHITECTURE_MIRROR). A partir de 07/12/2026 as novas ações documentam-se como adendas no mestre, não em ficheiros novos. Este ficheiro mantém-se como anexo integral do mestre.
+
 # CONSOLIDAÇÃO TOTAL MILK — 2026-12-07
 **Autor:** Eduardo Mauricio Vieira Cabral e Araujo (Eduardo Mauer)
 **Princípio seguido:** só afirmações com evidência no disco; o que não foi feito está marcado. Consolida o trabalho de todas as sessões (Code/VS Code, agentes Mistral/Claude, pipelines automáticos) a partir dos artefactos que deixaram: git (463 commits), `E:\MILK_CONSOLIDACAO`, censo V3, corpus canónico, Codeberg/Drive.

@@ -1,3 +1,5 @@
+> **INCORPORADO NO DOCUMENTO MESTRE** — "MILK — Continuidade da consolidação arquitetónica | 2026-12-07" (Drive, id 1m0SP9hNnjABoCm8linZhecAwKzIdpc1T217ytNetGcw; espelho G:\MILK_ARCHITECTURE_MIRROR). A partir de 07/12/2026 as novas ações documentam-se como adendas no mestre, não em ficheiros novos. Este ficheiro mantém-se como anexo integral do mestre.
+
 # ARQUITETURA CONSOLIDADA MILK — SEPARAÇÕES AUTORAIS
 **Autor:** Eduardo Mauricio Vieira Cabral e Araujo (Eduardo Mauer) · **Data:** 2026-12-07
 **Regra dos 3 lugares (autor, 2026-12-06):** este documento só conta como arquitetura quando presente nos 3 lugares:

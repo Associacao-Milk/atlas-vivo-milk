@@ -1,0 +1,652 @@
+{
+  "status": "MILK_ULTRASONIC_HYPER_MULTIAXIAL_HEALTH_MAX_CONFIRMED",
+  "overall": "HEALTHY",
+  "mode": "HYPER_MULTIAXIAL_AUDIT_WITH_ZERO_ARCHITECTURE_AUTOREPAIR",
+  "canonical_architecture_modified": false,
+  "network_used": false,
+  "expected_graph": {
+    "nodes": 6816,
+    "edges": 8375
+  },
+  "axes": {
+    "confirmed_result_lineage": {
+      "status": "PASS",
+      "details": {
+        "observed": {
+          "MILK_COGNITIVE_CONTROL_FIRST_CLASS_MAX_RESULTADO.json": "MILK_COGNITIVE_CONTROL_FIRST_CLASS_MAX_CONFIRMED",
+          "MILK_EPISTEMIC_FABRIC_MAX_RESULTADO.json": "MILK_EPISTEMIC_FABRIC_MAX_CONFIRMED",
+          "MILK_SEMANTIC_REASONING_SELECTOR_MAX_RESULTADO.json": "MILK_SEMANTIC_REASONING_SELECTOR_MAX_CONFIRMED",
+          "MILK_SONIC_TOTAL_ART_DEEP_RESEARCH_MEMORY_MAX_RESULTADO.json": "MILK_SONIC_TOTAL_ART_DEEP_RESEARCH_MEMORY_MAX_CONFIRMED",
+          "MILK_VISUAL_PERCEPTION_DEEP_RESEARCH_MEMORY_MAX_RESULTADO.json": "MILK_VISUAL_PERCEPTION_DEEP_RESEARCH_MEMORY_MAX_CONFIRMED",
+          "MILK_RELATIONAL_CREATION_IMAGE_TIME_DEEP_MEMORY_MAX_RESULTADO.json": "MILK_RELATIONAL_CREATION_IMAGE_TIME_DEEP_MEMORY_MAX_CONFIRMED",
+          "MILK_MULTIMODAL_EVENT_FUSION_MAX_RESULTADO.json": "MILK_MULTIMODAL_EVENT_FUSION_MAX_CONFIRMED",
+          "MILK_COMPLEXITY_SANDBOX_MAX_RESULTADO.json": "MILK_COMPLEXITY_SANDBOX_MAX_CONFIRMED"
+        }
+      },
+      "findings": []
+    },
+    "python_syntax_integrity": {
+      "status": "PASS",
+      "details": {
+        "compiled_files": 74,
+        "failures": []
+      },
+      "findings": []
+    },
+    "json_schema_config_integrity": {
+      "status": "PASS",
+      "details": {
+        "files_checked": 70,
+        "failures": []
+      },
+      "findings": []
+    },
+    "secret_literal_hygiene": {
+      "status": "PASS",
+      "details": {
+        "possible_hits": [],
+        "env_files_read": false
+      },
+      "findings": []
+    },
+    "static_network_surface_inventory": {
+      "status": "PASS",
+      "details": {
+        "files_with_network_capable_surface": 10,
+        "surface": [
+          {
+            "path": "src\\milk_ai\\cognitive_control_plane.py",
+            "hits": [
+              {
+                "line": 447,
+                "text": "import urllib.request"
+              },
+              {
+                "line": 448,
+                "text": "req = urllib.request.Request(f\"{self.endpoint}/health\")"
+              },
+              {
+                "line": 449,
+                "text": "with urllib.request.urlopen(req, timeout=5) as resp:"
+              },
+              {
+                "line": 465,
+                "text": "import urllib.request"
+              },
+              {
+                "line": 472,
+                "text": "req = urllib.request.Request("
+              },
+              {
+                "line": 477,
+                "text": "with urllib.request.urlopen(req, timeout=10) as resp:"
+              },
+              {
+                "line": 656,
+                "text": "import urllib.request"
+              },
+              {
+                "line": 657,
+                "text": "req = urllib.request.Request(f\"http://127.0.0.1:{port}/health\")"
+              },
+              {
+                "line": 658,
+                "text": "with urllib.request.urlopen(req, timeout=3) as resp:"
+              }
+            ]
+          },
+          {
+            "path": "src\\milk_ai\\engine.py",
+            "hits": [
+              {
+                "line": 19,
+                "text": "(MistralAdapter, future OpenAI/Anthropic adapters) only when available."
+              }
+            ]
+          },
+          {
+            "path": "src\\milk_ai\\external_adapters.py",
+            "hits": [
+              {
+                "line": 20,
+                "text": "import urllib.error"
+              },
+              {
+                "line": 21,
+                "text": "import urllib.request"
+              },
+              {
+                "line": 65,
+                "text": "req = urllib.request.Request(url, headers=headers or {})"
+              },
+              {
+                "line": 67,
+                "text": "with urllib.request.urlopen(req, timeout=timeout) as resp:"
+              },
+              {
+                "line": 69,
+                "text": "except urllib.error.HTTPError as e:"
+              }
+            ]
+          },
+          {
+            "path": "src\\milk_ai\\governance_models.py",
+            "hits": [
+              {
+                "line": 9,
+                "text": "from urllib.parse import urlparse"
+              }
+            ]
+          },
+          {
+            "path": "src\\milk_ai\\ip_guard.py",
+            "hits": [
+              {
+                "line": 8,
+                "text": "r\"(mistral|openai|chatgpt|anthropic|claude|gemini|copilot|\""
+              }
+            ]
+          },
+          {
+            "path": "src\\milk_ai\\mistral.py",
+            "hits": [
+              {
+                "line": 5,
+                "text": "import urllib.error"
+              },
+              {
+                "line": 6,
+                "text": "import urllib.request"
+              },
+              {
+                "line": 19,
+                "text": "request = urllib.request.Request("
+              },
+              {
+                "line": 26,
+                "text": "with urllib.request.urlopen(request, timeout=timeout) as response:"
+              },
+              {
+                "line": 28,
+                "text": "except urllib.error.HTTPError as exc:"
+              },
+              {
+                "line": 30,
+                "text": "except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as exc:"
+              }
+            ]
+          },
+          {
+            "path": "src\\milk_ai\\provider_adapter.py",
+            "hits": [
+              {
+                "line": 16,
+                "text": "import urllib.request"
+              },
+              {
+                "line": 31,
+                "text": "request = urllib.request.Request("
+              },
+              {
+                "line": 36,
+                "text": "with urllib.request.urlopen(request, timeout=timeout) as response:"
+              },
+              {
+                "line": 45,
+                "text": "with urllib.request.urlopen(OLLAMA_URL + \"/api/tags\", timeout=5) as response:"
+              },
+              {
+                "line": 162,
+                "text": "\"mistralai\", \"openai\", \"anthropic\", \"google.generativeai\","
+              }
+            ]
+          },
+          {
+            "path": "src\\milk_ai\\research.py",
+            "hits": [
+              {
+                "line": 5,
+                "text": "import urllib.parse"
+              },
+              {
+                "line": 6,
+                "text": "import urllib.request"
+              },
+              {
+                "line": 39,
+                "text": "request = urllib.request.Request(url, headers={\"User-Agent\": \"MILK-AI-Research/1.0\"})"
+              },
+              {
+                "line": 40,
+                "text": "with urllib.request.urlopen(request, timeout=30) as response:"
+              },
+              {
+                "line": 65,
+                "text": "params = urllib.parse.urlencode({\"search\": query, \"per-page\": limit, \"select\": \"id,title,authorships,publication_year,doi,open_access,abstract_inverted_index\"})"
+              },
+              {
+                "line": 90,
+                "text": "params = urllib.parse.urlencode({\"query.bibliographic\": query, \"rows\": limit, \"select\": \"DOI,title,author,published,URL,type,abstract\"})"
+              },
+              {
+                "line": 112,
+                "text": "params = urllib.parse.urlencode({\"query\": query, \"page[size]\": limit})"
+              }
+            ]
+          },
+          {
+            "path": "src\\milk_ai\\sovereign_gate.py",
+            "hits": [
+              {
+                "line": 3,
+                "text": "Single entry point that certifies the core runs without Mistral, OpenAI,"
+              },
+              {
+                "line": 4,
+                "text": "Google, Anthropic, MCP or Internet. It performs three checks:"
+              },
+              {
+                "line": 50,
+                "text": "\"\"\"Replace socket.connect so any network call raises immediately.\"\"\""
+              },
+              {
+                "line": 51,
+                "text": "_orig_connect = socket.socket.connect"
+              },
+              {
+                "line": 56,
+                "text": "socket.socket.connect = _blocked_connect  # type: ignore[method-assign]"
+              }
+            ]
+          },
+          {
+            "path": "src\\milk_ai\\webapp.py",
+            "hits": [
+              {
+                "line": 16,
+                "text": "from urllib.parse import parse_qs, unquote"
+              }
+            ]
+          }
+        ],
+        "interpretation": "inventory only; runtime network-denial probe is authoritative for this test run"
+      },
+      "findings": []
+    },
+    "canonical_graph_baseline": {
+      "status": "PASS",
+      "details": {
+        "expected": {
+          "nodes": 6816,
+          "edges": 8375
+        },
+        "observed": {
+          "nodes": 6816,
+          "edges": 8375
+        }
+      },
+      "findings": []
+    },
+    "hypergraph_structural_integrity": {
+      "status": "PASS",
+      "details": {
+        "nodes_seen": 6816,
+        "edges_seen": 8375,
+        "duplicate_node_ids": [],
+        "duplicate_edge_ids": [],
+        "dangling_edges": []
+      },
+      "findings": []
+    },
+    "core_runtime_surface_preservation": {
+      "status": "PASS",
+      "details": {
+        "missing": [],
+        "M07_count": 31
+      },
+      "findings": []
+    },
+    "loader_idempotence_and_graph_invariance": {
+      "status": "PASS",
+      "details": {
+        "layers": [
+          {
+            "layer": "sonic_total_art_memory",
+            "before": [
+              6816,
+              8375
+            ],
+            "after": [
+              6816,
+              8375
+            ],
+            "result": {
+              "nodes_added": 0,
+              "nodes_existing": 31,
+              "edges_added": 0,
+              "edges_existing": 32,
+              "optional_edges_added": 0,
+              "sources": 25,
+              "automatic_learning": false,
+              "network": false
+            }
+          },
+          {
+            "layer": "visual_perception_deep_memory",
+            "before": [
+              6816,
+              8375
+            ],
+            "after": [
+              6816,
+              8375
+            ],
+            "result": {
+              "nodes_added": 0,
+              "nodes_existing": 68,
+              "edges_added": 0,
+              "edges_existing": 69,
+              "optional_edges_added": 0,
+              "sources": 44,
+              "automatic_learning": false,
+              "network": false,
+              "same_runtime_already_loaded": true
+            }
+          },
+          {
+            "layer": "relational_creation_image_time_memory",
+            "before": [
+              6816,
+              8375
+            ],
+            "after": [
+              6816,
+              8375
+            ],
+            "result": {
+              "nodes_added": 0,
+              "nodes_existing": 54,
+              "edges_added": 0,
+              "edges_existing": 69,
+              "edges_skipped_missing_external": 0,
+              "same_runtime_already_loaded": true,
+              "automatic_learning": false,
+              "network": false
+            }
+          },
+          {
+            "layer": "multimodal_event_fusion_max",
+            "before": [
+              6816,
+              8375
+            ],
+            "after": [
+              6816,
+              8375
+            ],
+            "result": {
+              "nodes_added": 0,
+              "nodes_existing": 28,
+              "edges_added": 0,
+              "edges_existing": 52,
+              "same_runtime_already_loaded": true,
+              "automatic_learning": false,
+              "network": false
+            }
+          },
+          {
+            "layer": "complexity_sandbox_max",
+            "before": [
+              6816,
+              8375
+            ],
+            "after": [
+              6816,
+              8375
+            ],
+            "result": {
+              "nodes_added": 0,
+              "nodes_existing": 34,
+              "edges_added": 0,
+              "edges_existing": 37,
+              "same_runtime_already_loaded": true,
+              "network": false,
+              "automatic_learning": false
+            }
+          }
+        ]
+      },
+      "findings": []
+    },
+    "full_cognitive_lazy_lifecycle": {
+      "status": "PASS",
+      "details": {
+        "pre": {
+          "cognitive_control": false,
+          "epistemic_fabric": false
+        },
+        "post": {
+          "cognitive_control": true,
+          "epistemic_fabric": true
+        },
+        "stable_instances": {
+          "cc": true,
+          "ef": true,
+          "selector": true
+        },
+        "graph_sequence": [
+          [
+            6816,
+            8375
+          ],
+          [
+            6816,
+            8375
+          ],
+          [
+            6816,
+            8375
+          ],
+          [
+            6816,
+            8375
+          ]
+        ],
+        "lazy_activation_confirmed": true
+      },
+      "findings": []
+    },
+    "semantic_selector_complexity_binding": {
+      "status": "PASS",
+      "details": {
+        "methods": {
+          "available": 13,
+          "visible": 13,
+          "selected": 1
+        },
+        "relations": {
+          "available": 37,
+          "visible": 37
+        },
+        "profiles": {
+          "available": 34,
+          "visible": 34
+        },
+        "selected_ids": [
+          "complexity:method:delay_uncertainty_gate"
+        ]
+      },
+      "findings": []
+    },
+    "epistemic_fabric_operational_health": {
+      "status": "PASS",
+      "details": {
+        "context_keys": [
+          "epistemic_labels",
+          "existing_repertoires",
+          "governance",
+          "marker",
+          "ontology",
+          "runtime_graph",
+          "schema",
+          "selection",
+          "source_ledger"
+        ]
+      },
+      "findings": []
+    },
+    "queryable_memory_and_chunk_retrieval": {
+      "status": "PASS",
+      "details": {
+        "layers": [
+          {
+            "layer": "relational_creation_image_time_memory",
+            "chunks": 60,
+            "hits": 5
+          },
+          {
+            "layer": "multimodal_event_fusion_max",
+            "chunks": 92,
+            "hits": 20
+          },
+          {
+            "layer": "complexity_sandbox_max",
+            "chunks": 83,
+            "hits": 20
+          }
+        ]
+      },
+      "findings": []
+    },
+    "multimodal_fusion_contracts": {
+      "status": "PASS",
+      "details": {
+        "text_event_unknowns": [],
+        "anchored_relation_count": 0
+      },
+      "findings": []
+    },
+    "complexity_epistemic_contracts": {
+      "status": "PASS",
+      "details": {
+        "ranking": null,
+        "probabilities": null,
+        "winner": null,
+        "bridge_unknowns": [
+          "dynamic_structure_not_inferred_from_multimodal_event",
+          "stocks_not_inferred",
+          "flows_not_inferred",
+          "causal_mechanism_not_inferred"
+        ]
+      },
+      "findings": []
+    },
+    "native_complexity_primitive_signatures": {
+      "status": "PASS",
+      "details": {
+        "signatures": {
+          "Stock": "(name: 'str', initial_value: 'float', current_value: 'float' = 0.0, unit: 'str' = 'N/A') -> None",
+          "Flow": "(name: 'str', rate: 'float' = 0.0, source_stock: 'str' = '', target_stock: 'str' = '', delay: 'float' = 0.0) -> None",
+          "FeedbackLoop": "(loop_id: 'str', loop_type: 'str', stocks: 'list[str]' = <factory>, flows: 'list[str]' = <factory>, description: 'str' = '', delay: 'float' = 0.0, polarity: 'str' = '') -> None",
+          "DelayRelation": "(cause: 'str', effect: 'str', delay_units: 'float', description: 'str' = '', is_estimated: 'bool' = True) -> None",
+          "ObserverTrace": "(observer_role: 'str' = '', observation_context: 'str' = '', distinctions_used: 'list[str]' = <factory>, what_became_visible: 'list[str]' = <factory>, what_remained_invisible: 'list[str]' = <factory>, intervention: 'str' = '', system_response: 'str' = '', observer_changed: 'bool' = False, subsequent_observation_changed: 'bool' = False, epistemic_limit: 'str' = '') -> None",
+          "PolyphonicPhenomenon": "(phenomenon_id: 'str' = '', layers: 'dict[str, str]' = <factory>, contradictions: 'list[str]' = <factory>, scales: 'list[str]' = <factory>, observer_positions: 'list[str]' = <factory>) -> None",
+          "TerritorialDynamicHypothesis": "(phenomenon: 'str' = '', stocks: 'list[str]' = <factory>, flows: 'list[str]' = <factory>, reinforcing_loops: 'list[str]' = <factory>, balancing_loops: 'list[str]' = <factory>, delays: 'list[DelayRelation]' = <factory>, nonlinearities: 'list[str]' = <factory>, exogenous_inputs: 'list[str]' = <factory>, endogenous_mechanisms: 'list[str]' = <factory>, measurement_status: 'str' = 'UNMEASURED', data_requirements: 'list[str]' = <factory>, uncertainties: 'list[str]' = <factory>, possible_behaviour_modes: 'list[str]' = <factory>, policy_levers: 'list[str]' = <factory>, unintended_effects: 'list[str]' = <factory>, human_validation_required: 'bool' = True) -> None",
+          "ImprobableRelationalExperiment": "(experiment_id: 'str' = '', phenomenon: 'str' = '', near_region: 'str' = '', mid_distance_region: 'str' = '', high_distance_region: 'str' = '', bridge_attempt: 'str' = '', mechanism: 'str' = '', counterexample: 'str' = '', outcome: 'str' = '', non_equivalence: 'str' = '', cosmicoxes_grammar: 'str' = '') -> None"
+        }
+      },
+      "findings": []
+    },
+    "neural_candidate_governance": {
+      "status": "PASS",
+      "details": {
+        "configs": [
+          {
+            "file": "COMPLEXITY_SANDBOX_MAX_NEURAL_CAPABILITIES.json",
+            "capabilities": 3,
+            "active": 0,
+            "automatic_training": false,
+            "automatic_download": false,
+            "network_default": "DENY"
+          },
+          {
+            "file": "MULTIMODAL_EVENT_FUSION_MAX_NEURAL_CAPABILITIES.json",
+            "capabilities": 3,
+            "active": 0,
+            "automatic_training": false,
+            "automatic_download": false,
+            "network_default": "DENY"
+          },
+          {
+            "file": "RELATIONAL_CREATION_IMAGE_TIME_NEURAL_CAPABILITIES.json",
+            "capabilities": 4,
+            "active": 0,
+            "automatic_training": false,
+            "automatic_download": false,
+            "network_default": "DENY"
+          },
+          {
+            "file": "VISUAL_PERCEPTION_DEEP_NEURAL_CAPABILITIES.json",
+            "capabilities": 5,
+            "active": 0,
+            "automatic_training": false,
+            "automatic_download": null,
+            "network_default": "DENY"
+          }
+        ]
+      },
+      "findings": []
+    },
+    "epistemic_label_integrity": {
+      "status": "PASS",
+      "details": {
+        "observed_labels": [
+          "O DOCUMENTO MOSTRA"
+        ]
+      },
+      "findings": []
+    },
+    "governance_sovereignty_invariants": {
+      "status": "PASS",
+      "details": {
+        "issues": []
+      },
+      "findings": []
+    },
+    "runtime_network_denial_probe": {
+      "status": "PASS",
+      "details": {
+        "attempts": []
+      },
+      "findings": []
+    },
+    "final_graph_invariance": {
+      "status": "PASS",
+      "details": {
+        "initial": [
+          6816,
+          8375
+        ],
+        "final": [
+          6816,
+          8375
+        ]
+      },
+      "findings": []
+    }
+  },
+  "repair_gate": {
+    "architecture_repairs_allowed_automatically": false,
+    "reason": "generic auto-repair is prohibited; any architectural failure requires an exact-diff transactional repair pack with backup and rollback",
+    "repairs_performed": [],
+    "critical_failures": [],
+    "attention_axes": []
+  },
+  "summary": {
+    "axes_tested": 21,
+    "pass": 21,
+    "attention": 0,
+    "fail": 0,
+    "safe_to_freeze_as_baseline": true
+  }
+}

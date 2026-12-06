@@ -109,23 +109,23 @@ class TestConcurrentPolicyStore:
         assert not store.save({"version": 3, "stats": {}})
 
     def test_concurrent_writers_no_loss(self, tmp_path):
-        """Two concurrent writers should not lose each other's updates."""
+        """All writes finish and the highest version survives."""
+        from concurrent.futures import ThreadPoolExecutor
+
         path = tmp_path / "policy.json"
         store = ConcurrentPolicyStore(path)
-        results = []
+        ready = threading.Barrier(5, timeout=5)
 
         def writer(version):
-            ok = store.save({"version": version, "stats": {str(version): 1}})
-            results.append(ok)
+            ready.wait()
+            return store.save({"version": version, "stats": {str(version): 1}})
 
-        threads = [threading.Thread(target=writer, args=(i,)) for i in range(5)]
-        for t in threads:
-            t.start()
-        for t in threads:
-            t.join()
+        with ThreadPoolExecutor(max_workers=5) as pool:
+            results = list(pool.map(writer, range(5)))
 
-        # At least one should succeed
-        assert any(results)
+        assert results[4]
+        assert store.load() == {"version": 4, "stats": {"4": 1}}
+        assert not path.with_suffix(".lock").exists()
 
 
 class TestConcurrentJSONLStore:
@@ -364,8 +364,8 @@ class TestResourceAwareRouter:
 
     def test_can_load(self):
         router = ResourceAwareRouter()
-        router.update_vram(9500)  # only 740MB free — not enough for gpt-oss (8000)
-        can, _ = router.can_load_model("gpt-oss-20b")
+        router.update_vram(9500)  # only 740MB free — not enough for Mistral (4500)
+        can, _ = router.can_load_model("mistral:latest")
         assert not can
 
 

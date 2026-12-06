@@ -5,11 +5,12 @@ Each adapter implements the ExternalSystemAdapter contract and produces
 evidence with provenance for every read operation.
 
 Owner: MILK Sovereign Core (logical owner of all services).
-Consumers (GPT-OSS, Fabric, agents) are clients — never owners of the core.
+Consumers (Ollama, Fabric, agents) are clients — never owners of the core.
 
 Phase 2 scope: READ/AUDIT only. No writes, no publishes, no deploys.
 """
 from __future__ import annotations
+from milk_ai.sovereign_transport_guard_v1 import guarded_urlopen
 
 import hashlib
 import json
@@ -64,7 +65,7 @@ def _safe_get(url: str, headers: dict | None = None, timeout: int = 15) -> tuple
     """Minimal urllib GET. Returns (status_code, body_bytes)."""
     req = urllib.request.Request(url, headers=headers or {})
     try:
-        with urllib.request.urlopen(req, timeout=timeout) as resp:
+        with guarded_urlopen(req, timeout=timeout) as resp:
             return resp.getcode(), resp.read()
     except urllib.error.HTTPError as e:
         return e.code, e.read() if hasattr(e, "read") else b""
@@ -605,7 +606,7 @@ class OrcidAdapter(ExternalSystemAdapter):
                 "public_api": True, "member_api": False}
 
     def health(self) -> dict:
-        code, _ = _safe_get(f"{self.API}/0000-0002-0000-0000", timeout=10)
+        code, _ = _safe_get(f"{self.API}/0009-0007-6892-6570", timeout=10)
         return {"healthy": code in (200, 404), "name": self.name}
 
     def provenance(self) -> dict:
@@ -622,7 +623,7 @@ class PTServidorAdapter(ExternalSystemAdapter):
     Uses local config + HTTP probe. No SSH credentials assumed.
     """
 
-    def __init__(self, domain: str = "atlas.associacaomilk.pt"):
+    def __init__(self, domain: str = "atlasvivomilk.pt"):
         self.domain = domain
 
     @property
@@ -648,12 +649,20 @@ class PTServidorAdapter(ExternalSystemAdapter):
 
     def auth_status(self) -> dict:
         cred, status = _detect_secret("PT_SERVIDOR_SSH_KEY", "PT_SERVIDOR_TOKEN")
-        return {"authenticated": cred is not None,
-                "credential_type": "SSH key or deploy token (NOT configured in env)",
+        # Configuration is not proof of server authentication or authorization.
+        # This adapter has no authenticated SSH/deploy executor in READ/AUDIT.
+        return {"authenticated": None if cred else False,
+                "authentication_verified": False,
+                "credentials_configured": cred is not None,
+                "authentication_state": "UNVERIFIED" if cred else "MISSING",
+                "credential_type": ("SSH key (environment configuration)"
+                                    if cred == "PT_SERVIDOR_SSH_KEY" else
+                                    "deploy token (environment configuration)" if cred else "none"),
                 "status": status,
                 "where_to_configure": "server SSH config or deploy key from hosting provider",
-                "blocked_operation": "ssh_access, deploy" if not cred else None,
-                "http_read_available": True}
+                "blocked_operation": "ssh_access, deploy",
+                "http_read_available": True,
+                "note": "Anonymous HTTP reads do not verify SSH or deployment access."}
 
     def list_resources(self) -> dict:
         # HTTP probe to discover web endpoints

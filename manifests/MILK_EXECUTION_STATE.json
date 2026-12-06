@@ -243,6 +243,7 @@
     "vram_gb": 10.74,
     "torch_cuda": "2.6.0+cu124 (Python 3.12)",
     "gpt_oss": {
+      "retired": true,
       "status": "downloading",
       "backend": "llama.cpp",
       "port": 8009,
@@ -329,6 +330,7 @@
     },
     "reranker": "BAAI/bge-reranker-v2-m3 (CPU, neural)",
     "gpt_oss": {
+      "retired": true,
       "status": "online",
       "health": 200,
       "backend": "llama.cpp",

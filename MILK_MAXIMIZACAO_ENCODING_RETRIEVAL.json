@@ -1,0 +1,6 @@
+{
+  "status": "ROLLED_BACK",
+  "error_type": "PatternError",
+  "error": "bad escape \\u at position 492 (line 14, column 10)",
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\UTILIZ~1\\AppData\\Local\\Temp\\milk_encoding_retrieval_max.py\", line 161, in <module>\n    ingest_new, count = pattern.subn(\n                        ~~~~~~~~~~~~^\n        replacement,\n        ^^^^^^^^^^^^\n        ingest_text,\n        ^^^^^^^^^^^^\n        count=1,\n        ^^^^^^^^\n    )\n    ^\n  File \"C:\\Users\\Utilizador\\Miniconda3\\Lib\\re\\__init__.py\", line 377, in _compile_template\n    return _sre.template(pattern, _parser.parse_template(repl, pattern))\n                                  ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Utilizador\\Miniconda3\\Lib\\re\\_parser.py\", line 1061, in parse_template\n    raise s.error('bad escape %s' % this, len(this)) from None\nre.PatternError: bad escape \\u at position 492 (line 14, column 10)\n"
+}

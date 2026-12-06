@@ -1,0 +1,82 @@
+{
+  "schema": "milk.m08_m14.precision.v2",
+  "status": "PRECISION_CONFIRMED_GAIN_REMAINS_TO_BE_MAXIMIZED",
+  "negative_control": {
+    "dialogic_C": 0,
+    "provocations": 0,
+    "M12_status": "NOT_TRIGGERED",
+    "passed": true
+  },
+  "positive_control": {
+    "dialogic_C": 8,
+    "provocations": 4,
+    "passed": true
+  },
+  "benchmark": {
+    "mean_factor": 15.720739962651727,
+    "median_factor": 11.3625,
+    "minimum_factor": 3.9523809523809526,
+    "strict_4x": false,
+    "rows": [
+      {
+        "question": "disconstantinoplatanizarizaria",
+        "baseline": 1,
+        "enhanced_only": 40,
+        "factor": 41.0,
+        "dialogic_C": 0,
+        "provocations": 0
+      },
+      {
+        "question": "Palavra Ritual, palavra dobrada pelo chão, memória e território",
+        "baseline": 21,
+        "enhanced_only": 62,
+        "factor": 3.9523809523809526,
+        "dialogic_C": 8,
+        "provocations": 4
+      },
+      {
+        "question": "Dopafania, surpresa, reconhecimento e reorganização de sentido",
+        "baseline": 5,
+        "enhanced_only": 63,
+        "factor": 13.6,
+        "dialogic_C": 8,
+        "provocations": 4
+      },
+      {
+        "question": "Um topónimo muda de nome, mas permanece na memória oral do território",
+        "baseline": 17,
+        "enhanced_only": 62,
+        "factor": 4.647058823529412,
+        "dialogic_C": 8,
+        "provocations": 4
+      },
+      {
+        "question": "Duas pessoas lembram o mesmo lugar de formas contraditórias",
+        "baseline": 3,
+        "enhanced_only": 63,
+        "factor": 22.0,
+        "dialogic_C": 8,
+        "provocations": 4
+      },
+      {
+        "question": "O que significa quando aquilo que se esperava ouvir permanece em silêncio?",
+        "baseline": 8,
+        "enhanced_only": 65,
+        "factor": 9.125,
+        "dialogic_C": 8,
+        "provocations": 4
+      }
+    ]
+  },
+  "guards": {
+    "epistemic": true,
+    "automatic_learning": false,
+    "M15_automatic": false
+  },
+  "system": {
+    "corpus_modified": false,
+    "learning_modified": false,
+    "network_used": false,
+    "M01_M19_modified": false
+  }
+}

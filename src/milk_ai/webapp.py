@@ -154,7 +154,20 @@ class AtlasHandler(BaseHTTPRequestHandler):
         return None
 
 
+def _require_loopback_host(host: str) -> None:
+    """This read-only corpus explorer is NOT the public Atlas gateway."""
+    import ipaddress
+    try:
+        ip = ipaddress.ip_address(host)
+    except ValueError as exc:
+        raise ValueError("MILK_CORPUS_EXPLORER_LOOPBACK_REQUIRED") from exc
+    # Restrict to IPv4 local loopback; no DNS, LAN or public bind.
+    if ip.version != 4 or not ip.is_loopback:
+        raise ValueError("MILK_CORPUS_EXPLORER_LOOPBACK_REQUIRED")
+
+
 def serve(state_dir: Path, host: str = "127.0.0.1", port: int = 8765) -> int:
+    _require_loopback_host(host)
     store = CorpusStore(state_dir / "corpus")
     server = ThreadingHTTPServer((host, port), AtlasHandler)
     server.store = store  # type: ignore[attr-defined]

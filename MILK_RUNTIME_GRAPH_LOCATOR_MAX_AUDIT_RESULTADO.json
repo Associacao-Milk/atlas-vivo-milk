@@ -1,0 +1,802 @@
+{
+  "schema": "milk.runtime_graph_locator.max.audit.v1",
+  "mode": "READ_ONLY",
+  "canonical_state_mutation": false,
+  "network_used": false,
+  "runtime_loaded": true,
+  "research_probe": {
+    "ok": true,
+    "type": "EvidenceBundle"
+  },
+  "candidates": [
+    {
+      "path": "runtime.graph",
+      "origin": "object_graph",
+      "type": "milk_ai.hypergraph.SovereignHypergraph",
+      "score": 12,
+      "reasons": [
+        "type_name_graph",
+        "attr:_nodes",
+        "attr:_edges",
+        "method:add_node",
+        "method:add_edge",
+        "method:neighbors"
+      ],
+      "counts": {
+        "_nodes": 6601,
+        "_edges": 8107
+      }
+    },
+    {
+      "path": "milk_ai.hypergraph.DiscoveryPath",
+      "origin": "module_global",
+      "type": "builtins.type",
+      "score": 4,
+      "reasons": [
+        "attr:nodes",
+        "attr:edges"
+      ],
+      "counts": {
+        "nodes": null,
+        "edges": null
+      }
+    },
+    {
+      "path": "runtime.atlas_vivo_fala",
+      "origin": "object_graph",
+      "type": "milk_ai.atlas_vivo_fala.AtlasVivoFALA",
+      "score": 4,
+      "reasons": [
+        "attr:nodes",
+        "attr:edges"
+      ],
+      "counts": {
+        "nodes": 29,
+        "edges": 24
+      }
+    },
+    {
+      "path": "runtime.fala_territorial_binding",
+      "origin": "object_graph",
+      "type": "milk_ai.fala_territorial_binding.FALATerritorialBinding",
+      "score": 4,
+      "reasons": [
+        "attr:_nodes",
+        "attr:_edges"
+      ],
+      "counts": {
+        "_nodes": 6442,
+        "_edges": 8008
+      }
+    },
+    {
+      "path": "runtime.territorial_relational_memory",
+      "origin": "object_graph",
+      "type": "milk_ai.territorial_relational_memory.TerritorialRelationalMemory",
+      "score": 4,
+      "reasons": [
+        "attr:_nodes",
+        "attr:_edges"
+      ],
+      "counts": {
+        "_nodes": 6442,
+        "_edges": 8008
+      }
+    },
+    {
+      "path": "milk_ai.hypergraph.SovereignHypergraph",
+      "origin": "module_global",
+      "type": "builtins.type",
+      "score": 3,
+      "reasons": [
+        "method:add_node",
+        "method:add_edge",
+        "method:neighbors"
+      ],
+      "counts": {}
+    },
+    {
+      "path": "milk_ai.method_repertoire.SovereignHypergraph",
+      "origin": "module_global",
+      "type": "builtins.type",
+      "score": 3,
+      "reasons": [
+        "method:add_node",
+        "method:add_edge",
+        "method:neighbors"
+      ],
+      "counts": {}
+    },
+    {
+      "path": "milk_ai.research_context.SovereignHypergraph",
+      "origin": "module_global",
+      "type": "builtins.type",
+      "score": 3,
+      "reasons": [
+        "method:add_node",
+        "method:add_edge",
+        "method:neighbors"
+      ],
+      "counts": {}
+    },
+    {
+      "path": "milk_ai.runtime_research_bridge.SovereignHypergraph",
+      "origin": "module_global",
+      "type": "builtins.type",
+      "score": 3,
+      "reasons": [
+        "method:add_node",
+        "method:add_edge",
+        "method:neighbors"
+      ],
+      "counts": {}
+    }
+  ],
+  "runtime_structural_inventory": [
+    {
+      "path": "runtime.atlas_vivo_fala",
+      "type": "milk_ai.atlas_vivo_fala.AtlasVivoFALA",
+      "depth": 1,
+      "callable": false
+    },
+    {
+      "path": "runtime.atlas_vivo_visual",
+      "type": "milk_ai.atlas_vivo_visual_projection.AtlasVivoVisualProjection",
+      "depth": 1,
+      "callable": false
+    },
+    {
+      "path": "runtime.core_orchestration",
+      "type": "milk_ai.core_orchestration.CoreOrchestrationLayer",
+      "depth": 1,
+      "callable": false
+    },
+    {
+      "path": "runtime.deep_motor_continuity",
+      "type": "milk_ai.deep_motor_continuity.DeepMotorContinuity",
+      "depth": 1,
+      "callable": false
+    },
+    {
+      "path": "runtime.depth_load",
+      "type": "builtins.dict",
+      "depth": 1,
+      "callable": false
+    },
+    {
+      "path": "runtime.fala_territorial_binding",
+      "type": "milk_ai.fala_territorial_binding.FALATerritorialBinding",
+      "depth": 1,
+      "callable": false
+    },
+    {
+      "path": "runtime.gate",
+      "type": "milk_ai.research_context.ResearchContextGate",
+      "depth": 1,
+      "callable": false
+    },
+    {
+      "path": "runtime.graph",
+      "type": "milk_ai.hypergraph.SovereignHypergraph",
+      "depth": 1,
+      "callable": false
+    },
+    {
+      "path": "runtime.last_bundle",
+      "type": "builtins.NoneType",
+      "depth": 1,
+      "callable": false
+    },
+    {
+      "path": "runtime.m07",
+      "type": "milk_ai.m07_active_mesh.M07ActiveMesh",
+      "depth": 1,
+      "callable": false
+    },
+    {
+      "path": "runtime.m08_m14",
+      "type": "milk_ai.m08_m14_relational_pipeline.M08M14RelationalPipeline",
+      "depth": 1,
+      "callable": false
+    },
+    {
+      "path": "runtime.max_context_chars",
+      "type": "builtins.int",
+      "depth": 1,
+      "callable": false
+    },
+    {
+      "path": "runtime.multimodal_event",
+      "type": "milk_ai.m07_multimodal_event.M07MultimodalEventComposer",
+      "depth": 1,
+      "callable": false
+    },
+    {
+      "path": "runtime.persist_traces",
+      "type": "builtins.bool",
+      "depth": 1,
+      "callable": false
+    },
+    {
+      "path": "runtime.repertoire_load",
+      "type": "builtins.dict",
+      "depth": 1,
+      "callable": false
+    },
+    {
+      "path": "runtime.state_dir",
+      "type": "pathlib.WindowsPath",
+      "depth": 1,
+      "callable": false
+    },
+    {
+      "path": "runtime.territorial_interoperability",
+      "type": "milk_ai.territorial_interoperability.TerritorialInteroperabilityStore",
+      "depth": 1,
+      "callable": false
+    },
+    {
+      "path": "runtime.territorial_relational_memory",
+      "type": "milk_ai.territorial_relational_memory.TerritorialRelationalMemory",
+      "depth": 1,
+      "callable": false
+    },
+    {
+      "path": "runtime.trace_dir",
+      "type": "pathlib.WindowsPath",
+      "depth": 1,
+      "callable": false
+    },
+    {
+      "path": "runtime.atlas_vivo_fala.adapters",
+      "type": "builtins.dict",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.atlas_vivo_fala.annotation_profile",
+      "type": "builtins.dict",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.atlas_vivo_fala.base",
+      "type": "pathlib.WindowsPath",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.atlas_vivo_fala.contract",
+      "type": "builtins.dict",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.atlas_vivo_fala.corrections",
+      "type": "builtins.list",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.atlas_vivo_fala.edges",
+      "type": "builtins.list",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.atlas_vivo_fala.export_profile",
+      "type": "builtins.dict",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.atlas_vivo_fala.last_registration",
+      "type": "builtins.dict",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.atlas_vivo_fala.lifecycle_profile",
+      "type": "builtins.dict",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.atlas_vivo_fala.nodes",
+      "type": "builtins.list",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.atlas_vivo_fala.root",
+      "type": "pathlib.WindowsPath",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.atlas_vivo_visual.binding",
+      "type": "milk_ai.fala_territorial_binding.FALATerritorialBinding",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.atlas_vivo_visual.contract",
+      "type": "builtins.dict",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.atlas_vivo_visual.contract_path",
+      "type": "pathlib.WindowsPath",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.atlas_vivo_visual.festas_path",
+      "type": "pathlib.WindowsPath",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.atlas_vivo_visual.geometry_path",
+      "type": "pathlib.WindowsPath",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.atlas_vivo_visual.juntas_path",
+      "type": "pathlib.WindowsPath",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.atlas_vivo_visual.root",
+      "type": "pathlib.WindowsPath",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.core_orchestration._capabilities",
+      "type": "builtins.dict",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.core_orchestration._deep_relations",
+      "type": "builtins.dict",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.core_orchestration._knowledge",
+      "type": "builtins.dict",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.core_orchestration._method_repertoire",
+      "type": "builtins.dict",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.core_orchestration.capabilities_root",
+      "type": "pathlib.WindowsPath",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.core_orchestration.knowledge_root",
+      "type": "pathlib.WindowsPath",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.core_orchestration.root",
+      "type": "pathlib.WindowsPath",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.deep_motor_continuity.absurd",
+      "type": "builtins.dict",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.deep_motor_continuity.active",
+      "type": "pathlib.WindowsPath",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.deep_motor_continuity.artifact",
+      "type": "builtins.dict",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.deep_motor_continuity.base",
+      "type": "pathlib.WindowsPath",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.deep_motor_continuity.canonical",
+      "type": "pathlib.WindowsPath",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.deep_motor_continuity.contract",
+      "type": "builtins.dict",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.deep_motor_continuity.public",
+      "type": "builtins.dict",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.deep_motor_continuity.relation_seeds",
+      "type": "builtins.dict",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.deep_motor_continuity.root",
+      "type": "pathlib.WindowsPath",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.deep_motor_continuity.taxonomy",
+      "type": "builtins.dict",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.deep_motor_continuity.territorial",
+      "type": "builtins.dict",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.fala_territorial_binding._adj",
+      "type": "collections.defaultdict",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.fala_territorial_binding._edges",
+      "type": "builtins.list",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.fala_territorial_binding._nodes",
+      "type": "builtins.dict",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.fala_territorial_binding.base",
+      "type": "pathlib.WindowsPath",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.fala_territorial_binding.bridge",
+      "type": "builtins.dict",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.fala_territorial_binding.fala",
+      "type": "milk_ai.atlas_vivo_fala.AtlasVivoFALA",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.fala_territorial_binding.root",
+      "type": "pathlib.WindowsPath",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.fala_territorial_binding.rules",
+      "type": "builtins.dict",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.fala_territorial_binding.territorial_memory",
+      "type": "milk_ai.territorial_relational_memory.TerritorialRelationalMemory",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.fala_territorial_binding.webgl",
+      "type": "builtins.dict",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.gate._bundles",
+      "type": "builtins.list",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.gate._queries_with_context",
+      "type": "builtins.int",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.gate._queries_without_context",
+      "type": "builtins.int",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.gate._retriever",
+      "type": "builtins.method",
+      "depth": 2,
+      "callable": true
+    },
+    {
+      "path": "runtime.gate._traces",
+      "type": "builtins.list",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.gate.graph",
+      "type": "milk_ai.hypergraph.SovereignHypergraph",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.gate.relevance_threshold",
+      "type": "builtins.float",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.graph._capsules",
+      "type": "builtins.list",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.graph._contradictions",
+      "type": "builtins.list",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.graph._edges",
+      "type": "builtins.dict",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.graph._gaps",
+      "type": "builtins.dict",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.graph._nodes",
+      "type": "builtins.dict",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.graph._outcome_edges",
+      "type": "builtins.list",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.graph._paths",
+      "type": "builtins.list",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.graph._temporal_links",
+      "type": "builtins.list",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.m07.audio",
+      "type": "milk_ai.m07_audio_perception.M07AudioPerception",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.m07.operators",
+      "type": "builtins.dict",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.m07.visual",
+      "type": "milk_ai.m07_visual_perception.M07VisualPerception",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.m08_m14.coverage",
+      "type": "builtins.dict",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.m08_m14.root",
+      "type": "pathlib.WindowsPath",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.multimodal_event.mesh",
+      "type": "milk_ai.m07_active_mesh.M07ActiveMesh",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.territorial_interoperability.camaras",
+      "type": "builtins.list",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.territorial_interoperability.festas",
+      "type": "builtins.list",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.territorial_interoperability.juntas",
+      "type": "builtins.list",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.territorial_interoperability.private",
+      "type": "pathlib.WindowsPath",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.territorial_interoperability.public",
+      "type": "pathlib.WindowsPath",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.territorial_interoperability.root",
+      "type": "pathlib.WindowsPath",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.territorial_interoperability.summary",
+      "type": "builtins.dict",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.territorial_relational_memory._contacts",
+      "type": "builtins.NoneType",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.territorial_relational_memory._edges",
+      "type": "builtins.list",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.territorial_relational_memory._hypertext",
+      "type": "builtins.NoneType",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.territorial_relational_memory._nodes",
+      "type": "builtins.list",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.territorial_relational_memory.base",
+      "type": "pathlib.WindowsPath",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.territorial_relational_memory.contacts_path",
+      "type": "pathlib.WindowsPath",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.territorial_relational_memory.coverage",
+      "type": "builtins.dict",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.territorial_relational_memory.edges_path",
+      "type": "pathlib.WindowsPath",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.territorial_relational_memory.hypertext_path",
+      "type": "pathlib.WindowsPath",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.territorial_relational_memory.last_registration",
+      "type": "builtins.dict",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.territorial_relational_memory.nodes_path",
+      "type": "pathlib.WindowsPath",
+      "depth": 2,
+      "callable": false
+    },
+    {
+      "path": "runtime.territorial_relational_memory.root",
+      "type": "pathlib.WindowsPath",
+      "depth": 2,
+      "callable": false
+    }
+  ],
+  "static_hints": [
+    {
+      "line": 106,
+      "text": "self.graph = SovereignHypergraph()"
+    },
+    {
+      "line": 109,
+      "text": "self.repertoire_load = load_method_repertory("
+    },
+    {
+      "line": 114,
+      "text": "self.depth_load = load_depth_profiles("
+    },
+    {
+      "line": 119,
+      "text": "self.gate = ResearchContextGate("
+    },
+    {
+      "line": 121,
+      "text": "retriever=self._graph_retriever,"
+    },
+    {
+      "line": 170,
+      "text": "def _graph_retriever("
+    },
+    {
+      "line": 835,
+      "text": "bundle = self.gate.research("
+    },
+    {
+      "line": 1233,
+      "text": "\"gate\": self.gate.metrics(),"
+    }
+  ],
+  "status": "MILK_RUNTIME_GRAPH_LOCATOR_MAX_AUDIT_CONFIRMED"
+}

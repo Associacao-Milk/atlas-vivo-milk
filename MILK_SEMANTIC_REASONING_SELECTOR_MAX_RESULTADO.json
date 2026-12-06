@@ -1,0 +1,103 @@
+{
+  "status": "MILK_SEMANTIC_REASONING_SELECTOR_MAX_CONFIRMED",
+  "runtime_graph": {
+    "nodes": 6601,
+    "edges": 8107,
+    "mutated_by_selector": false
+  },
+  "semantic_inventory": {
+    "methods": 74,
+    "deep_relations": 17,
+    "depth_profiles": 36,
+    "research_gaps": 3,
+    "deep_reasoning_rules": 25
+  },
+  "selected": {
+    "methods": 8,
+    "methods_graph_grounded": 8,
+    "deep_relations": 6,
+    "depth_profiles": 6,
+    "rules": 12,
+    "rule_ids": [
+      "RULE-001",
+      "RULE-004",
+      "RULE-007",
+      "RULE-008",
+      "RULE-009",
+      "RULE-010",
+      "RULE-012",
+      "RULE-019",
+      "RULE-021",
+      "RULE-022",
+      "RULE-023",
+      "RULE-025"
+    ]
+  },
+  "planner_directives": {
+    "selected_method_ids": [
+      "milk:escuta_identitaria",
+      "work:palavra_ritual",
+      "device:memoria_oral",
+      "method:toponymy",
+      "listening:semantic",
+      "sound:sound_object",
+      "seed:eu_lembrei",
+      "seed:vem_me_reencontrar"
+    ],
+    "selected_deep_relation_ids": [
+      "dr:llansol_didi_huberman_nachleben",
+      "dr:merleau_ponty_escuta_identitaria",
+      "dr:schaeffer_schafer_contradiction",
+      "dr:freire_territorial_reading",
+      "dr:silence_gritaria_coexistence",
+      "dr:morin_schaeffer_schafer_dialogical"
+    ],
+    "selected_depth_profile_keys": [
+      "milk:escuta_identitaria",
+      "work:palavra_ritual",
+      "method:barthes",
+      "method:kandinsky",
+      "method:didi_huberman",
+      "person:jay_wright_forrester"
+    ],
+    "selected_rule_ids": [
+      "RULE-001",
+      "RULE-007",
+      "RULE-008",
+      "RULE-009",
+      "RULE-025",
+      "RULE-004",
+      "RULE-012",
+      "RULE-019",
+      "RULE-021",
+      "RULE-022",
+      "RULE-010",
+      "RULE-023"
+    ],
+    "require_non_equivalence": true,
+    "require_provenance": true,
+    "preserve_contradictions": true,
+    "preserve_unknowns": true
+  },
+  "epistemic_trace_entries": 32,
+  "unknowns": [],
+  "governance": {
+    "external_execution": "DENY",
+    "automatic_execution": false,
+    "automatic_learning": false,
+    "automatic_outreach": false,
+    "network_used": false
+  },
+  "preserved": {
+    "method_loader_summary": 8,
+    "deep_loader_summary": 6,
+    "M07": 31,
+    "M08_M14": true,
+    "multimodal": true,
+    "deep_motor": true,
+    "epistemic_fabric": true,
+    "cognitive_control_first_class": true,
+    "Atlas_FALA_application": true
+  },
+  "backup": "C:\\Users\\Utilizador\\MILK_AI_STATE_CANONICO\\_MILK_BACKUPS\\SEMANTIC_SELECTOR_20260927_203343"
+}

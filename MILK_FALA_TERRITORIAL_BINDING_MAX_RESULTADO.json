@@ -1,0 +1,40 @@
+{
+  "status": "FALA_TERRITORIAL_BINDING_MAX_CONFIRMED",
+  "source_graph": {
+    "territorial_nodes": 6442,
+    "territorial_edges": 8008
+  },
+  "binding": {
+    "phase_bindings": 7,
+    "synthetic_mass_edges_created": 0,
+    "traversal_nodes_in_test": 18,
+    "traversal_edges_in_test": 6,
+    "applicable_phases_in_test": 7
+  },
+  "corpus": {
+    "derived_documents": 3,
+    "chunks_before": 252210,
+    "chunks_after": 252213,
+    "chunk_delta": 3
+  },
+  "privacy": {
+    "contacts_in_default_context": false,
+    "exact_geometry_in_default_context": false,
+    "raw_urls_in_default_context": false,
+    "webgl_read_only": true,
+    "webgl_private_geometry": false,
+    "webgl_restricted_contacts": false
+  },
+  "runtime": {
+    "M07": 31,
+    "M08_M14": true,
+    "multimodal": true,
+    "deep_motor": true,
+    "territorial_relational_memory": true,
+    "atlas_vivo_fala": true,
+    "automatic_learning": false,
+    "automatic_outreach": false
+  },
+  "network_used": false,
+  "backup": "C:\\Users\\Utilizador\\MILK_AI_STATE_CANONICO\\_MILK_BACKUPS\\FALA_TERRITORIAL_BINDING_MAX_20260927_172940"
+}

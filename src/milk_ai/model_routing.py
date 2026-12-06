@@ -25,3 +25,8 @@ def model_for_channel(channel):
     if not channel:
         return DEFAULT_MODEL
     return CHANNEL_MODELS.get(channel, DEFAULT_MODEL)
+
+
+def is_retired_model(model: str) -> bool:
+    """Reject retired GPT-OSS model names and registry aliases."""
+    return "gpt-oss" in model.lower().replace("_", "-")

@@ -1,0 +1,94 @@
+{
+  "status": "MILK_COMPLEXITY_SANDBOX_SIGNATURE_AUDIT_CONFIRMED",
+  "mode": "READ_ONLY",
+  "canonical_state_modified": false,
+  "network_used": false,
+  "runtime_graph": {
+    "nodes": 6782,
+    "edges": 8338
+  },
+  "classes": [
+    {
+      "module": "milk_ai.complexity",
+      "name": "Stock",
+      "signature": "(name: 'str', initial_value: 'float', current_value: 'float' = 0.0, unit: 'str' = 'N/A') -> None",
+      "methods": []
+    },
+    {
+      "module": "milk_ai.complexity",
+      "name": "Flow",
+      "signature": "(name: 'str', rate: 'float' = 0.0, source_stock: 'str' = '', target_stock: 'str' = '', delay: 'float' = 0.0) -> None",
+      "methods": []
+    },
+    {
+      "module": "milk_ai.complexity",
+      "name": "FeedbackLoop",
+      "signature": "(loop_id: 'str', loop_type: 'str', stocks: 'list[str]' = <factory>, flows: 'list[str]' = <factory>, description: 'str' = '', delay: 'float' = 0.0, polarity: 'str' = '') -> None",
+      "methods": []
+    },
+    {
+      "module": "milk_ai.complexity",
+      "name": "DelayRelation",
+      "signature": "(cause: 'str', effect: 'str', delay_units: 'float', description: 'str' = '', is_estimated: 'bool' = True) -> None",
+      "methods": []
+    },
+    {
+      "module": "milk_ai.complexity",
+      "name": "ObserverTrace",
+      "signature": "(observer_role: 'str' = '', observation_context: 'str' = '', distinctions_used: 'list[str]' = <factory>, what_became_visible: 'list[str]' = <factory>, what_remained_invisible: 'list[str]' = <factory>, intervention: 'str' = '', system_response: 'str' = '', observer_changed: 'bool' = False, subsequent_observation_changed: 'bool' = False, epistemic_limit: 'str' = '') -> None",
+      "methods": [
+        {
+          "name": "to_dict",
+          "signature": "(self) -> 'dict[str, Any]'"
+        }
+      ]
+    },
+    {
+      "module": "milk_ai.complexity",
+      "name": "PolyphonicPhenomenon",
+      "signature": "(phenomenon_id: 'str' = '', layers: 'dict[str, str]' = <factory>, contradictions: 'list[str]' = <factory>, scales: 'list[str]' = <factory>, observer_positions: 'list[str]' = <factory>) -> None",
+      "methods": [
+        {
+          "name": "to_dict",
+          "signature": "(self) -> 'dict[str, Any]'"
+        }
+      ]
+    },
+    {
+      "module": "milk_ai.complexity",
+      "name": "TerritorialDynamicHypothesis",
+      "signature": "(phenomenon: 'str' = '', stocks: 'list[str]' = <factory>, flows: 'list[str]' = <factory>, reinforcing_loops: 'list[str]' = <factory>, balancing_loops: 'list[str]' = <factory>, delays: 'list[DelayRelation]' = <factory>, nonlinearities: 'list[str]' = <factory>, exogenous_inputs: 'list[str]' = <factory>, endogenous_mechanisms: 'list[str]' = <factory>, measurement_status: 'str' = 'UNMEASURED', data_requirements: 'list[str]' = <factory>, uncertainties: 'list[str]' = <factory>, possible_behaviour_modes: 'list[str]' = <factory>, policy_levers: 'list[str]' = <factory>, unintended_effects: 'list[str]' = <factory>, human_validation_required: 'bool' = True) -> None",
+      "methods": [
+        {
+          "name": "to_dict",
+          "signature": "(self) -> 'dict[str, Any]'"
+        }
+      ]
+    },
+    {
+      "module": "milk_ai.complexity",
+      "name": "ImprobableRelationalExperiment",
+      "signature": "(experiment_id: 'str' = '', phenomenon: 'str' = '', near_region: 'str' = '', mid_distance_region: 'str' = '', high_distance_region: 'str' = '', bridge_attempt: 'str' = '', mechanism: 'str' = '', counterexample: 'str' = '', outcome: 'str' = '', non_equivalence: 'str' = '', cosmicoxes_grammar: 'str' = '') -> None",
+      "methods": [
+        {
+          "name": "to_dict",
+          "signature": "(self) -> 'dict[str, Any]'"
+        }
+      ]
+    }
+  ],
+  "runtime_complexity_attrs": {},
+  "cognitive_control_surface": null,
+  "preservation": {
+    "M07": 31,
+    "M08_M14": true,
+    "multimodal_event_composer": true,
+    "multimodal_event_fusion_max": true,
+    "deep_motor": true,
+    "semantic_reasoning_selector": false,
+    "epistemic_fabric": false,
+    "sonic_total_art": true,
+    "visual_perception_deep": true,
+    "relational_creation_image_time": true
+  }
+}

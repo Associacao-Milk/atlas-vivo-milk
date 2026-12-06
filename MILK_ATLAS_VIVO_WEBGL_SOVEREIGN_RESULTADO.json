@@ -1,0 +1,49 @@
+{
+  "status": "ATLAS_VIVO_WEBGL_SOVEREIGN_CONFIRMED",
+  "renderer": "NATIVE_WEBGL2",
+  "local_server": {
+    "bind": "127.0.0.1",
+    "default_port": 8765,
+    "remote_dependencies": false,
+    "write_back": false
+  },
+  "constellation_test": {
+    "nodes": 18,
+    "edges": 6
+  },
+  "territorial_test": {
+    "municipalities": 536,
+    "generalized_anchors": 56,
+    "minimum_source_points": 3,
+    "rounding_degrees": 0.1,
+    "exact_points_sent_to_browser": false,
+    "raw_polygons_sent_to_browser": false
+  },
+  "privacy": {
+    "contacts_browser": false,
+    "exact_geometry_browser": false,
+    "raw_urls_browser": false,
+    "browser_geolocation_permission": false,
+    "browser_camera_permission": false,
+    "browser_microphone_permission": false
+  },
+  "corpus": {
+    "derived_documents": 3,
+    "chunks_before": 252213,
+    "chunks_after": 252218,
+    "chunk_delta": 5
+  },
+  "runtime": {
+    "M07": 31,
+    "M08_M14": true,
+    "multimodal": true,
+    "deep_motor": true,
+    "territorial_relational_memory": true,
+    "atlas_vivo_fala": true,
+    "fala_territorial_binding": true,
+    "learning_automatic": false,
+    "outreach_automatic": false
+  },
+  "network_used": false,
+  "backup": "C:\\Users\\Utilizador\\MILK_AI_STATE_CANONICO\\_MILK_BACKUPS\\ATLAS_VIVO_WEBGL_20260927_173748"
+}

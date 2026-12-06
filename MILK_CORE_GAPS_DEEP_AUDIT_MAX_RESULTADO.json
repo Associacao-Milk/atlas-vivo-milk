@@ -1,0 +1,2155 @@
+{
+  "schema": "milk.core_gaps_deep_audit.result.v1",
+  "mode": "READ_ONLY",
+  "canonical_state_mutation": false,
+  "network_used": false,
+  "static": {
+    "deep_relations": {
+      "exists": true,
+      "classes": [],
+      "imports": [
+        {
+          "module": "__future__",
+          "names": [
+            "annotations"
+          ]
+        },
+        {
+          "module": "depth_profile",
+          "names": [
+            "DeepRelation",
+            "RelevanceManifold"
+          ]
+        },
+        {
+          "module": "depth_registry",
+          "names": [
+            "DEPTH_PROFILES",
+            "RESEARCH_GAPS_REGISTRY"
+          ]
+        },
+        {
+          "module": "provenance",
+          "names": [
+            "CANONICAL_AUTHOR"
+          ]
+        },
+        {
+          "module": "hypergraph",
+          "names": [
+            "HyperNode",
+            "HyperEdge",
+            "EDGE_TYPES"
+          ]
+        },
+        {
+          "module": "method_repertoire",
+          "names": [
+            "_addendum_node"
+          ]
+        }
+      ],
+      "calls": [
+        "DeepRelation",
+        "DeepRelation",
+        "DeepRelation",
+        "DeepRelation",
+        "DeepRelation",
+        "DeepRelation",
+        "DeepRelation",
+        "DeepRelation",
+        "DeepRelation",
+        "DeepRelation",
+        "DeepRelation",
+        "DeepRelation",
+        "DeepRelation",
+        "DeepRelation",
+        "DeepRelation",
+        "DeepRelation",
+        "DeepRelation",
+        "DEPTH_PROFILES.items",
+        "RESEARCH_GAPS_REGISTRY.items",
+        "graph.get_node",
+        "graph.create_gap",
+        "len",
+        "len",
+        "len",
+        "RelevanceManifold",
+        "RelevanceManifold",
+        "RelevanceManifold",
+        "RelevanceManifold",
+        "RelevanceManifold",
+        "RelevanceManifold",
+        "RelevanceManifold",
+        "RelevanceManifold",
+        "RelevanceManifold",
+        "RelevanceManifold",
+        "RelevanceManifold",
+        "RelevanceManifold",
+        "RelevanceManifold",
+        "RelevanceManifold",
+        "RelevanceManifold",
+        "RelevanceManifold",
+        "RelevanceManifold",
+        "graph.get_node",
+        "graph.add_node",
+        "dp.to_dict",
+        "_addendum_node",
+        "gap_info.get",
+        "graph.get_node",
+        "graph.get_node",
+        "graph.add_edge",
+        "HyperEdge",
+        "dr.to_dict"
+      ]
+    },
+    "method_repertoire": {
+      "exists": true,
+      "classes": [],
+      "imports": [
+        {
+          "module": "__future__",
+          "names": [
+            "annotations"
+          ]
+        },
+        {
+          "module": "hypergraph",
+          "names": [
+            "SovereignHypergraph",
+            "HyperNode",
+            "HyperEdge"
+          ]
+        },
+        {
+          "module": "provenance",
+          "names": [
+            "CANONICAL_AUTHOR"
+          ]
+        },
+        {
+          "module": "hypergraph",
+          "names": [
+            "NODE_TYPES"
+          ]
+        },
+        {
+          "module": "hypergraph",
+          "names": [
+            "EDGE_TYPES"
+          ]
+        },
+        {
+          "module": "palavra_ritual_expansion",
+          "names": [
+            "load_palavra_ritual_expansion"
+          ]
+        }
+      ],
+      "calls": [
+        "CANONICAL_AUTHOR.get",
+        "CANONICAL_AUTHOR.get",
+        "HyperNode",
+        "meta.update",
+        "HyperNode",
+        "graph.add_edge",
+        "graph.add_edge",
+        "graph.add_edge",
+        "graph.register_contradiction",
+        "sum",
+        "_milk_base_load_method_repertory_palavra_ritual",
+        "load_palavra_ritual_expansion",
+        "graph.add_node",
+        "graph.add_node",
+        "graph.add_node",
+        "graph.add_node",
+        "graph.add_edge",
+        "graph.add_edge",
+        "graph.add_edge",
+        "HyperEdge",
+        "HyperEdge",
+        "HyperEdge",
+        "graph.add_edge",
+        "len",
+        "out.append",
+        "_node",
+        "_node",
+        "_node",
+        "HyperNode",
+        "HyperEdge",
+        "HyperEdge",
+        "HyperEdge",
+        "graph.add_node",
+        "HyperEdge",
+        "len",
+        "len",
+        "len",
+        "d.update",
+        "out.append",
+        "isinstance",
+        "dict",
+        "_addendum_node"
+      ]
+    },
+    "research_context": {
+      "exists": true,
+      "classes": [
+        {
+          "class": "ResearchTrace",
+          "methods": [
+            "__post_init__",
+            "to_dict"
+          ]
+        },
+        {
+          "class": "EvidenceBundle",
+          "methods": [
+            "to_dict"
+          ]
+        },
+        {
+          "class": "ResearchContextGate",
+          "methods": [
+            "__init__",
+            "retrieve_candidates",
+            "research",
+            "traces",
+            "metrics"
+          ]
+        }
+      ],
+      "imports": [
+        {
+          "module": "__future__",
+          "names": [
+            "annotations"
+          ]
+        },
+        {
+          "module": "hashlib",
+          "names": []
+        },
+        {
+          "module": "dataclasses",
+          "names": [
+            "dataclass",
+            "field"
+          ]
+        },
+        {
+          "module": "datetime",
+          "names": [
+            "datetime",
+            "timezone"
+          ]
+        },
+        {
+          "module": "typing",
+          "names": [
+            "Any",
+            "Callable"
+          ]
+        },
+        {
+          "module": "hypergraph",
+          "names": [
+            "SovereignHypergraph",
+            "ReferenceCapsule",
+            "ResearchGap"
+          ]
+        },
+        {
+          "module": "runtime_nomenclature",
+          "names": [
+            "RUNTIME_ROLES"
+          ]
+        }
+      ],
+      "calls": [
+        "dataclass",
+        "dataclass",
+        "isoformat",
+        "field",
+        "field",
+        "field",
+        "field",
+        "field",
+        "field",
+        "field",
+        "field",
+        "field",
+        "field",
+        "field",
+        "field",
+        "field",
+        "field",
+        "field",
+        "field",
+        "field",
+        "field",
+        "field",
+        "query.lower",
+        "_DOMAIN_SEEDS.items",
+        "query.lower",
+        "graph._nodes.values",
+        "scored.sort",
+        "hexdigest",
+        "any",
+        "self._retriever",
+        "detect_domains",
+        "ResearchTrace",
+        "self.retrieve_candidates",
+        "self.graph.capsules_for_context",
+        "EvidenceBundle",
+        "self._traces.append",
+        "self._bundles.append",
+        "list",
+        "lower",
+        "sum",
+        "float",
+        "scored.append",
+        "datetime.now",
+        "ValueError",
+        "list",
+        "list",
+        "list",
+        "dict",
+        "hits.append",
+        "self.graph.get_node",
+        "len",
+        "self.graph.path_between",
+        "self.graph.get_node",
+        "self.graph.neighbors",
+        "self.graph.create_gap",
+        "len",
+        "sum",
+        "q.split",
+        "hashlib.sha256",
+        "_uuid",
+        "r.to_dict",
+        "self.research_gap.to_dict",
+        "isinstance",
+        "scored.append",
+        "scored.append",
+        "rejected.append",
+        "rejected.append",
+        "bool",
+        "selected.append",
+        "rejected.append",
+        "self.graph.traverse",
+        "source_ids.append",
+        "evidence_ids.append",
+        "method_nodes.append",
+        "_uuid",
+        "len",
+        "bool",
+        "encode",
+        "len",
+        "multimodal_links.append",
+        "str",
+        "float",
+        "str",
+        "c.get",
+        "c.get",
+        "adj.get",
+        "_now"
+      ]
+    },
+    "runtime_bridge": {
+      "exists": true,
+      "classes": [
+        {
+          "class": "RuntimeResearchBridge",
+          "methods": [
+            "__init__",
+            "_graph_retriever",
+            "analyze_image_path",
+            "analyze_audio_path",
+            "_multimodal_deep_pipeline",
+            "analyze_image_relational_path",
+            "analyze_audio_relational_path",
+            "analyze_multimodal_event",
+            "lookup_territorial_interoperability",
+            "atlas_vivo_contribution_gate",
+            "atlas_vivo_export_readiness",
+            "atlas_vivo_territorial_projection",
+            "research",
+            "_persist_trace",
+            "_context_payload",
+            "contextualize_question",
+            "stats"
+          ]
+        }
+      ],
+      "imports": [
+        {
+          "module": "__future__",
+          "names": [
+            "annotations"
+          ]
+        },
+        {
+          "module": "hashlib",
+          "names": []
+        },
+        {
+          "module": "json",
+          "names": []
+        },
+        {
+          "module": "time",
+          "names": []
+        },
+        {
+          "module": "unicodedata",
+          "names": []
+        },
+        {
+          "module": "pathlib",
+          "names": [
+            "Path"
+          ]
+        },
+        {
+          "module": "typing",
+          "names": [
+            "Any"
+          ]
+        },
+        {
+          "module": "hypergraph",
+          "names": [
+            "SovereignHypergraph"
+          ]
+        },
+        {
+          "module": "method_repertoire",
+          "names": [
+            "load_method_repertory"
+          ]
+        },
+        {
+          "module": "deep_relations",
+          "names": [
+            "load_depth_profiles"
+          ]
+        },
+        {
+          "module": "research_context",
+          "names": [
+            "ResearchContextGate"
+          ]
+        },
+        {
+          "module": "m07_active_mesh",
+          "names": [
+            "M07ActiveMesh"
+          ]
+        },
+        {
+          "module": "m08_m14_relational_pipeline",
+          "names": [
+            "M08M14RelationalPipeline"
+          ]
+        },
+        {
+          "module": "m07_multimodal_event",
+          "names": [
+            "M07MultimodalEventComposer"
+          ]
+        },
+        {
+          "module": "deep_motor_continuity",
+          "names": [
+            "DeepMotorContinuity"
+          ]
+        },
+        {
+          "module": "territorial_interoperability",
+          "names": [
+            "TerritorialInteroperabilityStore"
+          ]
+        },
+        {
+          "module": "territorial_relational_memory",
+          "names": [
+            "TerritorialRelationalMemory"
+          ]
+        },
+        {
+          "module": "atlas_vivo_fala",
+          "names": [
+            "AtlasVivoFALA"
+          ]
+        },
+        {
+          "module": "fala_territorial_binding",
+          "names": [
+            "FALATerritorialBinding"
+          ]
+        },
+        {
+          "module": "atlas_vivo_visual_projection",
+          "names": [
+            "AtlasVivoVisualProjection"
+          ]
+        }
+      ],
+      "calls": [
+        "join",
+        "split",
+        "join",
+        "Path",
+        "SovereignHypergraph",
+        "load_method_repertory",
+        "load_depth_profiles",
+        "ResearchContextGate",
+        "M07ActiveMesh",
+        "M08M14RelationalPipeline",
+        "M07MultimodalEventComposer",
+        "DeepMotorContinuity",
+        "TerritorialInteroperabilityStore",
+        "TerritorialRelationalMemory",
+        "self.territorial_relational_memory.register_with_runtime",
+        "AtlasVivoFALA",
+        "self.atlas_vivo_fala.register_with_runtime",
+        "FALATerritorialBinding",
+        "AtlasVivoVisualProjection",
+        "_norm",
+        "_tokens",
+        "graph._nodes.values",
+        "ranked.sort",
+        "self.m07.analyze_image_path",
+        "self.m07.analyze_audio_path",
+        "strip",
+        "self.research",
+        "self._context_payload",
+        "self.m08_m14.run",
+        "self.analyze_image_path",
+        "self._multimodal_deep_pipeline",
+        "self.analyze_audio_path",
+        "self._multimodal_deep_pipeline",
+        "dict",
+        "strip",
+        "self.multimodal_event.fuse",
+        "self.multimodal_event.cross_modal_relations",
+        "self.research",
+        "self._context_payload",
+        "self.m08_m14.run",
+        "self.territorial_relational_memory.governed_lookup",
+        "self.atlas_vivo_fala.contribution_gate",
+        "self.atlas_vivo_fala.export_readiness",
+        "self.fala_territorial_binding.webgl_projection",
+        "self.gate.research",
+        "set",
+        "self._context_payload",
+        "self.m07.analyze",
+        "self.deep_motor_continuity.context_for",
+        "self.territorial_relational_memory.context_for",
+        "self.atlas_vivo_fala.context_for",
+        "self.fala_territorial_binding.context_for",
+        "self.m08_m14.run",
+        "json.dumps",
+        "replace",
+        "out.append",
+        "self.trace_dir.mkdir",
+        "_norm",
+        "_norm",
+        "_norm",
+        "_norm",
+        "join",
+        "float",
+        "ranked.append",
+        "facet_bundle.to_context_dict",
+        "strip",
+        "strip",
+        "strip",
+        "strip",
+        "self.multimodal_event.text_evidence_ref",
+        "self.m07.analyze",
+        "self.m07.analyze_image_path",
+        "self.m07.analyze_audio_path",
+        "ValueError",
+        "strip",
+        "strip",
+        "strip",
+        "strip",
+        "bundle.to_context_dict",
+        "sorted",
+        "fused.to_context_dict",
+        "self._persist_trace",
+        "hexdigest",
+        "len",
+        "path.open",
+        "handle.write",
+        "ref.to_dict",
+        "self.graph.get_node",
+        "get",
+        "self.graph.neighbors",
+        "facet_bundle.to_context_dict",
+        "payload.get",
+        "len",
+        "json.dumps",
+        "self.graph.stats",
+        "self.gate.metrics",
+        "unicodedata.normalize",
+        "len",
+        "json.dumps",
+        "len",
+        "len",
+        "str",
+        "facet_bundle.to_context_dict",
+        "str",
+        "str",
+        "str",
+        "source_bundles.items",
+        "sorted",
+        "fused.to_context_dict",
+        "hexdigest",
+        "depth_profiles.append",
+        "metadata.get",
+        "metadata.get",
+        "seen_relations.add",
+        "deep_relations.append",
+        "len",
+        "payload.get",
+        "payload.get",
+        "payload.get",
+        "payload.get",
+        "payload.get",
+        "payload.get",
+        "payload.get",
+        "payload.get",
+        "casefold",
+        "unicodedata.combining",
+        "replace",
+        "c.isalnum",
+        "str",
+        "str",
+        "str",
+        "str",
+        "str",
+        "str",
+        "str",
+        "str",
+        "str",
+        "str",
+        "hashlib.sha256",
+        "json.dumps",
+        "len",
+        "payload.items",
+        "ref.get",
+        "payload.get",
+        "hashlib.sha256",
+        "question.encode",
+        "str",
+        "replace",
+        "encode",
+        "payload.get",
+        "_norm",
+        "str",
+        "time.time_ns"
+      ]
+    },
+    "ingest": {
+      "exists": true,
+      "classes": [
+        {
+          "class": "CorpusStore",
+          "methods": [
+            "__init__",
+            "ingest",
+            "ingest_tree",
+            "update_governance",
+            "documents",
+            "chunks"
+          ]
+        }
+      ],
+      "imports": [
+        {
+          "module": "__future__",
+          "names": [
+            "annotations"
+          ]
+        },
+        {
+          "module": "json",
+          "names": []
+        },
+        {
+          "module": "os",
+          "names": []
+        },
+        {
+          "module": "posixpath",
+          "names": []
+        },
+        {
+          "module": "re",
+          "names": []
+        },
+        {
+          "module": "unicodedata",
+          "names": []
+        },
+        {
+          "module": "zipfile",
+          "names": []
+        },
+        {
+          "module": "dataclasses",
+          "names": [
+            "asdict"
+          ]
+        },
+        {
+          "module": "pathlib",
+          "names": [
+            "Path"
+          ]
+        },
+        {
+          "module": "typing",
+          "names": [
+            "Any",
+            "Iterable"
+          ]
+        },
+        {
+          "module": "xml.etree",
+          "names": [
+            "ElementTree"
+          ]
+        },
+        {
+          "module": "models",
+          "names": [
+            "Chunk",
+            "EpistemicState",
+            "SourceMetadata",
+            "Visibility"
+          ]
+        },
+        {
+          "module": "provenance",
+          "names": [
+            "atomic_json",
+            "sha256_bytes",
+            "sha256_file",
+            "utc_now"
+          ]
+        },
+        {
+          "module": "secret_scan",
+          "names": [
+            "redact_secrets",
+            "scan_secrets"
+          ]
+        },
+        {
+          "module": "pypdf",
+          "names": [
+            "PdfReader"
+          ]
+        }
+      ],
+      "calls": [
+        "re.compile",
+        "path.name.casefold",
+        "name.endswith",
+        "path.suffix.lower",
+        "sum",
+        "unicodedata.normalize",
+        "range",
+        "path.read_bytes",
+        "ValueError",
+        "ElementTree.fromstring",
+        "root.iter",
+        "PdfReader",
+        "effective_suffix",
+        "ValueError",
+        "flush",
+        "_quality",
+        "zipfile.ZipFile",
+        "archive.read",
+        "join",
+        "text.strip",
+        "join",
+        "path.open",
+        "str",
+        "strip",
+        "join",
+        "zipfile.ZipFile",
+        "ElementTree.fromstring",
+        "ElementTree.fromstring",
+        "list",
+        "join",
+        "zipfile.ZipFile",
+        "sorted",
+        "enumerate",
+        "join",
+        "_read_text",
+        "_read_docx",
+        "_read_pdf",
+        "_read_xlsx",
+        "_read_pptx",
+        "ValueError",
+        "line.rstrip",
+        "line.strip",
+        "bool",
+        "chunks.append",
+        "self.documents_dir.mkdir",
+        "self.quarantine_dir.mkdir",
+        "Path",
+        "sha256_file",
+        "target.exists",
+        "extract_text",
+        "scan_secrets",
+        "SourceMetadata",
+        "semantic_chunks",
+        "enumerate",
+        "atomic_json",
+        "Path",
+        "path.is_file",
+        "source_id.removeprefix",
+        "json.loads",
+        "update",
+        "document.get",
+        "append",
+        "atomic_json",
+        "self.documents",
+        "name.endswith",
+        "unicodedata.normalize",
+        "_quality",
+        "raw.decode",
+        "repair_mojibake",
+        "paragraphs.append",
+        "stream.read",
+        "RuntimeError",
+        "archive.read",
+        "archive.read",
+        "archive.namelist",
+        "ElementTree.fromstring",
+        "shared_root.iter",
+        "workbook.iter",
+        "sheet.attrib.get",
+        "targets.get",
+        "posixpath.normpath",
+        "ElementTree.fromstring",
+        "root.iter",
+        "ElementTree.fromstring",
+        "split",
+        "strip",
+        "paragraph.clear",
+        "flush",
+        "stripped.lstrip",
+        "len",
+        "range",
+        "strip",
+        "chunks.append",
+        "os.path.abspath",
+        "path.is_file",
+        "FileNotFoundError",
+        "effective_suffix",
+        "json.loads",
+        "existing.setdefault",
+        "quarantine_target.exists",
+        "ValueError",
+        "SENSITIVE_FILENAME.search",
+        "atomic_json",
+        "text.strip",
+        "atomic_json",
+        "redact_secrets",
+        "notes.append",
+        "set",
+        "extra_metadata.items",
+        "sha256_bytes",
+        "chunks.append",
+        "quarantine_target.unlink",
+        "len",
+        "os.path.abspath",
+        "Path",
+        "os.walk",
+        "sorted",
+        "PermissionError",
+        "ValueError",
+        "set",
+        "ValueError",
+        "target.exists",
+        "KeyError",
+        "target.read_text",
+        "get",
+        "update",
+        "utc_now",
+        "actor.strip",
+        "reason.strip",
+        "sorted",
+        "json.loads",
+        "document.get",
+        "text.count",
+        "suspicious.items",
+        "decode",
+        "notes.append",
+        "notes.append",
+        "text.strip",
+        "relationships.iter",
+        "archive.read",
+        "shared.append",
+        "posixpath.join",
+        "archive.read",
+        "row.iter",
+        "sections.append",
+        "archive.read",
+        "node.text.strip",
+        "slides.append",
+        "units.append",
+        "stripped.startswith",
+        "re.match",
+        "flush",
+        "paragraph.append",
+        "chunks.append",
+        "len",
+        "strip",
+        "lstrip",
+        "strip",
+        "str",
+        "target.read_text",
+        "str",
+        "provenance.append",
+        "atomic_json",
+        "str",
+        "utc_now",
+        "str",
+        "str",
+        "utc_now",
+        "len",
+        "str",
+        "utc_now",
+        "asdict",
+        "indexed_value.encode",
+        "to_dict",
+        "metadata.to_dict",
+        "os.path.abspath",
+        "Path",
+        "results.append",
+        "actor.strip",
+        "reason.strip",
+        "changes.items",
+        "document.setdefault",
+        "path.read_text",
+        "sorted",
+        "dict",
+        "str",
+        "repair_mojibake",
+        "result.append",
+        "paragraph.iter",
+        "page.extract_text",
+        "len",
+        "join",
+        "target.lstrip",
+        "archive.namelist",
+        "cell.attrib.get",
+        "cell.find",
+        "value.strip",
+        "rows.append",
+        "len",
+        "archive.namelist",
+        "re.fullmatch",
+        "int",
+        "root.iter",
+        "len",
+        "text.replace",
+        "join",
+        "stripped.isupper",
+        "chunks.append",
+        "len",
+        "str",
+        "path.stat",
+        "path.stat",
+        "finding.public_dict",
+        "path.stat",
+        "setattr",
+        "str",
+        "self.ingest",
+        "results.append",
+        "chunk.setdefault",
+        "self.documents_dir.glob",
+        "chunk.get",
+        "dict",
+        "metadata.update",
+        "current.encode",
+        "join",
+        "values.append",
+        "join",
+        "join",
+        "group",
+        "node.text.strip",
+        "join",
+        "len",
+        "len",
+        "Chunk",
+        "item.is_symlink",
+        "discovered.append",
+        "sorted",
+        "chunk.get",
+        "value.strip",
+        "part.strip",
+        "str",
+        "item.iter",
+        "int",
+        "sheet.attrib.get",
+        "re.search",
+        "part.strip",
+        "is_symlink",
+        "_same_or_parent",
+        "type",
+        "str",
+        "cell.iter",
+        "name.casefold",
+        "Path",
+        "len",
+        "os.path.abspath"
+      ]
+    },
+    "engine": {
+      "exists": true,
+      "classes": [
+        {
+          "class": "MilkAI",
+          "methods": [
+            "__init__",
+            "refresh",
+            "ingest",
+            "update_governance",
+            "query"
+          ]
+        }
+      ],
+      "imports": [
+        {
+          "module": "__future__",
+          "names": [
+            "annotations"
+          ]
+        },
+        {
+          "module": "os",
+          "names": []
+        },
+        {
+          "module": "pathlib",
+          "names": [
+            "Path"
+          ]
+        },
+        {
+          "module": "typing",
+          "names": [
+            "Any"
+          ]
+        },
+        {
+          "module": "ingest",
+          "names": [
+            "CorpusStore"
+          ]
+        },
+        {
+          "module": "mistral",
+          "names": [
+            "MistralClient",
+            "MistralAdapter"
+          ]
+        },
+        {
+          "module": "models",
+          "names": [
+            "Answer",
+            "Visibility"
+          ]
+        },
+        {
+          "module": "policies",
+          "names": [
+            "truth_claim_warnings"
+          ]
+        },
+        {
+          "module": "provider_adapter",
+          "names": [
+            "LocalAdapter",
+            "ProviderAdapter",
+            "select_provider"
+          ]
+        },
+        {
+          "module": "retrieval",
+          "names": [
+            "HybridRetriever"
+          ]
+        },
+        {
+          "module": "runtime_research_bridge",
+          "names": [
+            "RuntimeResearchBridge"
+          ]
+        },
+        {
+          "module": "reference_profiles",
+          "names": [
+            "registry_snapshot"
+          ]
+        }
+      ],
+      "calls": [
+        "_milk_registry_snapshot",
+        "CorpusStore",
+        "select_provider",
+        "HybridRetriever",
+        "RuntimeResearchBridge",
+        "HybridRetriever",
+        "self.store.ingest_tree",
+        "self.refresh",
+        "self.store.update_governance",
+        "self.refresh",
+        "isinstance",
+        "self.research_bridge.research",
+        "self.retriever.search",
+        "self.provider.grounded_answer",
+        "Answer",
+        "answer.warnings.extend",
+        "MistralAdapter",
+        "self.store.chunks",
+        "self.store.chunks",
+        "self.provider.set_channel",
+        "Answer",
+        "self.research_bridge.contextualize_question",
+        "self.provider.grounded_answer",
+        "Answer",
+        "answer.warnings.extend",
+        "Answer",
+        "truth_claim_warnings",
+        "str",
+        "self.provider.available",
+        "os.path.join",
+        "self.provider.available",
+        "os.path.join",
+        "max",
+        "truth_claim_warnings",
+        "hit.to_dict",
+        "str",
+        "str",
+        "list",
+        "list",
+        "list",
+        "list",
+        "list",
+        "getattr",
+        "str",
+        "str",
+        "hit.to_dict",
+        "str",
+        "str",
+        "list",
+        "list",
+        "list",
+        "list",
+        "list",
+        "payload.get",
+        "payload.get",
+        "payload.get",
+        "payload.get",
+        "payload.get",
+        "payload.get",
+        "payload.get",
+        "payload.get",
+        "payload.get",
+        "payload.get",
+        "payload.get",
+        "payload.get",
+        "payload.get",
+        "payload.get",
+        "hit.metadata.get",
+        "hit.metadata.get"
+      ]
+    }
+  },
+  "references": {
+    "deep_relations": [
+      {
+        "file": "src\\milk_ai\\deep_relations.py",
+        "hits": [
+          "deep_relations"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\m08_m14_relational_pipeline.py",
+        "hits": [
+          "deep_relations"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\runtime_research_bridge.py",
+        "hits": [
+          "deep_relations"
+        ]
+      }
+    ],
+    "method_repertoire": [
+      {
+        "file": "src\\milk_ai\\canoodle_delta.py",
+        "hits": [
+          "method_repertoire"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\deep_relations.py",
+        "hits": [
+          "method_repertoire"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\method_repertoire.py",
+        "hits": [
+          "method_repertoire"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\palavra_ritual_expansion.py",
+        "hits": [
+          "method_repertoire"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\runtime_research_bridge.py",
+        "hits": [
+          "method_repertoire"
+        ]
+      }
+    ],
+    "retrieval": [
+      {
+        "file": "src\\milk_ai\\cognitive_control_plane.py",
+        "hits": [
+          "retrieve"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\engine.py",
+        "hits": [
+          "HybridRetriever",
+          "retrieve",
+          "retriever"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\external_adapters.py",
+        "hits": [
+          "retrieve"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\falsification.py",
+        "hits": [
+          "retrieve"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\governance.py",
+        "hits": [
+          "retrieve"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\hardening.py",
+        "hits": [
+          "retrieve"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\provider_adapter.py",
+        "hits": [
+          "retrieve"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\research_context.py",
+        "hits": [
+          "retrieve",
+          "retriever"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\retrieval.py",
+        "hits": [
+          "HybridRetriever",
+          "retrieve",
+          "retriever"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\runtime_research_bridge.py",
+        "hits": [
+          "retrieve",
+          "retriever"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\webapp.py",
+        "hits": [
+          "HybridRetriever",
+          "retrieve",
+          "retriever"
+        ]
+      }
+    ],
+    "ingest": [
+      {
+        "file": "src\\milk_ai\\cli.py",
+        "hits": [
+          "CorpusStore",
+          "ingest"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\engine.py",
+        "hits": [
+          "CorpusStore",
+          "ingest_tree",
+          "ingest"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\gap_engine.py",
+        "hits": [
+          "ingest"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\ingest.py",
+        "hits": [
+          "CorpusStore",
+          "ingest_tree",
+          "ingest"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\knowledge_ingestion.py",
+        "hits": [
+          "ingest"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\learning_firewall.py",
+        "hits": [
+          "ingest"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\models.py",
+        "hits": [
+          "ingest"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\webapp.py",
+        "hits": [
+          "CorpusStore",
+          "ingest"
+        ]
+      }
+    ],
+    "agents": [
+      {
+        "file": "src\\milk_ai\\agent_catalog.py",
+        "hits": [
+          "agent"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\annotation.py",
+        "hits": [
+          "agent",
+          "cognitive_control_plane"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\cli.py",
+        "hits": [
+          "agent"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\cognitive_control_plane.py",
+        "hits": [
+          "agents",
+          "agent",
+          "cognitive_control_plane"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\complexity.py",
+        "hits": [
+          "agents",
+          "agent"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\execution_graph_and_compliance.py",
+        "hits": [
+          "agent"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\external_adapters.py",
+        "hits": [
+          "agents",
+          "agent"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\governance.py",
+        "hits": [
+          "agent"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\governance_models.py",
+        "hits": [
+          "agent"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\hardening.py",
+        "hits": [
+          "cognitive_control_plane"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\hypergraph.py",
+        "hits": [
+          "cognitive_control_plane"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\model_routing.py",
+        "hits": [
+          "agent"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\provider_adapter.py",
+        "hits": [
+          "agent"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\research.py",
+        "hits": [
+          "agent"
+        ]
+      }
+    ],
+    "KNOWLEDGE_DEEP": [],
+    "MILK_CAPABILITIES": []
+  },
+  "runtime_probe": {
+    "runtime_loaded": true,
+    "direct_attrs": [
+      "atlas_vivo_fala",
+      "atlas_vivo_visual",
+      "deep_motor_continuity",
+      "depth_load",
+      "fala_territorial_binding",
+      "gate",
+      "graph",
+      "last_bundle",
+      "m07",
+      "m08_m14",
+      "max_context_chars",
+      "multimodal_event",
+      "persist_traces",
+      "repertoire_load",
+      "state_dir",
+      "territorial_interoperability",
+      "territorial_relational_memory",
+      "trace_dir"
+    ],
+    "gate_type": "ResearchContextGate",
+    "gate_module": "milk_ai.research_context",
+    "gate_attrs": [
+      "graph",
+      "relevance_threshold"
+    ],
+    "gate_graph": {
+      "present": true,
+      "type": "SovereignHypergraph",
+      "module": "milk_ai.hypergraph",
+      "callable": false
+    },
+    "gate__retriever": {
+      "present": true,
+      "type": "method",
+      "module": "builtins",
+      "callable": true
+    },
+    "nested_components": [
+      {
+        "parent": "gate",
+        "name": "graph",
+        "type": "SovereignHypergraph",
+        "module": "milk_ai.hypergraph"
+      },
+      {
+        "parent": "m07",
+        "name": "visual",
+        "type": "M07VisualPerception",
+        "module": "milk_ai.m07_visual_perception"
+      },
+      {
+        "parent": "m07",
+        "name": "audio",
+        "type": "M07AudioPerception",
+        "module": "milk_ai.m07_audio_perception"
+      },
+      {
+        "parent": "multimodal_event",
+        "name": "mesh",
+        "type": "M07ActiveMesh",
+        "module": "milk_ai.m07_active_mesh"
+      },
+      {
+        "parent": "fala_territorial_binding",
+        "name": "territorial_memory",
+        "type": "TerritorialRelationalMemory",
+        "module": "milk_ai.territorial_relational_memory"
+      },
+      {
+        "parent": "fala_territorial_binding",
+        "name": "fala",
+        "type": "AtlasVivoFALA",
+        "module": "milk_ai.atlas_vivo_fala"
+      },
+      {
+        "parent": "atlas_vivo_visual",
+        "name": "binding",
+        "type": "FALATerritorialBinding",
+        "module": "milk_ai.fala_territorial_binding"
+      }
+    ],
+    "research_ok": true,
+    "research_type": "EvidenceBundle",
+    "research_bundle_shape": {
+      "references": 9,
+      "contradictions": 0
+    }
+  },
+  "retrieval_ingest": {
+    "engine_module_loaded": true,
+    "engine_symbols": [
+      "CorpusStore",
+      "HybridRetriever"
+    ],
+    "corpus_chunks": 252218,
+    "corpus_documents": 10908,
+    "corpus_operational": true
+  },
+  "agents": {
+    "file_count": 1,
+    "files": [
+      "agents\\milk-cpanel-nextcloud-operator.md"
+    ],
+    "python_files": [],
+    "referenced_from_src": [
+      {
+        "file": "src\\milk_ai\\agent_catalog.py",
+        "hits": [
+          "agent"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\annotation.py",
+        "hits": [
+          "agent",
+          "cognitive_control_plane"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\cli.py",
+        "hits": [
+          "agent"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\cognitive_control_plane.py",
+        "hits": [
+          "agents",
+          "agent",
+          "cognitive_control_plane"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\complexity.py",
+        "hits": [
+          "agents",
+          "agent"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\execution_graph_and_compliance.py",
+        "hits": [
+          "agent"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\external_adapters.py",
+        "hits": [
+          "agents",
+          "agent"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\governance.py",
+        "hits": [
+          "agent"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\governance_models.py",
+        "hits": [
+          "agent"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\hardening.py",
+        "hits": [
+          "cognitive_control_plane"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\hypergraph.py",
+        "hits": [
+          "cognitive_control_plane"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\model_routing.py",
+        "hits": [
+          "agent"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\provider_adapter.py",
+        "hits": [
+          "agent"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\research.py",
+        "hits": [
+          "agent"
+        ]
+      }
+    ]
+  },
+  "knowledge_deep": {
+    "files": [
+      {
+        "path": "KNOWLEDGE_DEEP\\engines\\deep_reasoning.rules",
+        "suffix": ".rules",
+        "bytes": 1720
+      },
+      {
+        "path": "KNOWLEDGE_DEEP\\graphs\\deep_relational_graph.json",
+        "suffix": ".json",
+        "bytes": 1589,
+        "preview": "{\n    \"edges\":  [\n                  \"PERCEIVES\",\n                  \"REMEMBERS\",\n                  \"EVOKES\",\n                  \"OCCURS_IN\",\n                  \"BELONGS_TO\",\n                  \"CROSSES\",\n                  \"PRECEDES\",\n                  \"SUCCEEDS\",\n                  \"EXPECTS\",\n                  \"BREAKS_EXPECTATION\",\n                  \"CONTRADICTS\",\n                  \"CONFIRMS\",\n                  \"TRANSFORMS\",\n                  \"RESONATES_WITH\",\n                  \"IS_ABSENT_FROM\",\n    "
+      },
+      {
+        "path": "KNOWLEDGE_DEEP\\library\\context_domains.json",
+        "suffix": ".json",
+        "bytes": 4803,
+        "preview": "{\n    \"SOUND\":  [\n                  \"sound object\",\n                  \"reduced listening\",\n                  \"soundscape\",\n                  \"acoustic ecology\",\n                  \"acousmatic perception\",\n                  \"rhythm\",\n                  \"silence\",\n                  \"spatial hearing\",\n                  \"sound memory\",\n                  \"territorial sound\"\n              ],\n    \"TIME\":  [\n                 \"retention\",\n                 \"present impression\",\n                 \"protention\""
+      },
+      {
+        "path": "KNOWLEDGE_DEEP\\MANIFEST.json",
+        "suffix": ".json",
+        "bytes": 1668,
+        "preview": "[\n    {\n        \"file\":  \"C:\\\\Users\\\\Utilizador\\\\MILK_AI_STATE_CANONICO\\\\KNOWLEDGE_DEEP\\\\engines\\\\deep_reasoning.rules\",\n        \"sha256\":  \"BAE8D557CE5851320DB6934DD4185A8F88AD8EF24F322D2C9A34F58EC81BE092\",\n        \"created\":  \"2026-09-26T04:12:54.7101863+01:00\"\n    },\n    {\n        \"file\":  \"C:\\\\Users\\\\Utilizador\\\\MILK_AI_STATE_CANONICO\\\\KNOWLEDGE_DEEP\\\\graphs\\\\deep_relational_graph.json\",\n        \"sha256\":  \"C31118BCD972FF91AE860A914509B24EB1FACC323EB67B88AE55729E799F3A28\",\n        \"created\":"
+      },
+      {
+        "path": "KNOWLEDGE_DEEP\\schemas\\deep_event.schema.json",
+        "suffix": ".json",
+        "bytes": 17986,
+        "preview": "{\n    \"title\":  \"MILK Deep Event\",\n    \"properties\":  {\n                       \"trace\":  {\n                                     \"type\":  \"array\"\n                                 },\n                       \"id\":  {\n                                  \"type\":  \"string\"\n                              },\n                       \"resonances\":  {\n                                          \"type\":  \"array\"\n                                      },\n                       \"body\":  {\n                            "
+      },
+      {
+        "path": "KNOWLEDGE_DEEP\\schemas\\milk_context_ontology.json",
+        "suffix": ".json",
+        "bytes": 6697,
+        "preview": "{\n    \"dimensions\":  [\n                       \"perceptual\",\n                       \"phenomenological\",\n                       \"temporal\",\n                       \"spatial\",\n                       \"territorial\",\n                       \"ecological\",\n                       \"geological\",\n                       \"biological\",\n                       \"anthropological\",\n                       \"ethnographic\",\n                       \"historical\",\n                       \"archaeological\",\n                    "
+      },
+      {
+        "path": "KNOWLEDGE_DEEP\\tests\\identity_regression.tests",
+        "suffix": ".tests",
+        "bytes": 986
+      }
+    ],
+    "referenced_from_src": []
+  },
+  "milk_capabilities": {
+    "files": [
+      {
+        "path": "MILK_CAPABILITIES\\00_CORE\\governance\\CORE_GOVERNANCE.json",
+        "suffix": ".json",
+        "bytes": 933,
+        "preview": "{\n    \"schema\":  \"milk.core.governance.v1\",\n    \"rules\":  [\n                  \"Secrets are never stored in neural context.\",\n                  \"Secrets are never stored in schemas.\",\n                  \"Secrets are never stored in capability documentation.\",\n                  \"Credentials and authority are separate concepts.\",\n                  \"Capability availability does not imply authority.\",\n                  \"External effect requires the applicable authority gate.\",\n                  \"Human"
+      },
+      {
+        "path": "MILK_CAPABILITIES\\00_CORE\\governance\\RISK_REGISTRY.json",
+        "suffix": ".json",
+        "bytes": 1202,
+        "preview": "{\n    \"schema\":  \"milk.risk.registry.v1\",\n    \"levels\":  {\n                   \"R0\":  {\n                              \"meaning\":  \"Read/local analysis without external effect\",\n                              \"approval\":  \"not normally required\"\n                          },\n                   \"R1\":  {\n                              \"meaning\":  \"Preparation or low-impact local operation\",\n                              \"approval\":  \"policy dependent\"\n                          },\n                   \"R2"
+      },
+      {
+        "path": "MILK_CAPABILITIES\\00_CORE\\library\\PROFILE_REGISTRY.json",
+        "suffix": ".json",
+        "bytes": 377,
+        "preview": "{\n    \"schema\":  \"milk.profile.registry.v1\",\n    \"profiles\":  [\n                     {\n                         \"id\":  \"00_CORE\",\n                         \"status\":  \"ACTIVE\",\n                         \"dependencies\":  [\n\n                                          ],\n                         \"external_access\":  false\n                     }\n                 ]\n}\n"
+      },
+      {
+        "path": "MILK_CAPABILITIES\\00_CORE\\neural_context\\CORE_CONTEXT.json",
+        "suffix": ".json",
+        "bytes": 2621,
+        "preview": "{\n    \"schema\":  \"milk.core.context.v1\",\n    \"profile\":  \"00_CORE\",\n    \"status\":  \"ACTIVE\",\n    \"identity\":  {\n                     \"system\":  \"MILK IA\",\n                     \"role\":  \"Sovereign capability orchestrator\"\n                 },\n    \"cognitive_model\":  {\n                            \"knowledge\":  \"What MILK knows\",\n                            \"capability\":  \"What MILK can technically perform\",\n                            \"credential\":  \"Secret or identity required for execution\",\n    "
+      },
+      {
+        "path": "MILK_CAPABILITIES\\00_CORE\\provenance\\INSTALL_MANIFEST.json",
+        "suffix": ".json",
+        "bytes": 1916,
+        "preview": "{\n    \"schema\":  \"milk.profile.install.manifest.v1\",\n    \"profile\":  \"00_CORE\",\n    \"transaction\":  \"20260925_201634\",\n    \"created_utc\":  \"2026-09-25T19:16:35.0598560Z\",\n    \"engine_sha256_before\":  \"8709dd5be5cbdd8ebeb067f96cef7aee5476d0ce60b64f4f151f3da233522eb8\",\n    \"files\":  [\n                  {\n                      \"relative_path\":  \"governance\\\\CORE_GOVERNANCE.json\",\n                      \"sha256\":  \"8244d79d106b7e3ebc6c9b08c7af72b00437b17b5796f0d848f5774f32c1f5a8\"\n                  },"
+      },
+      {
+        "path": "MILK_CAPABILITIES\\00_CORE\\schemas\\CAPABILITY.schema.json",
+        "suffix": ".json",
+        "bytes": 2210,
+        "preview": "{\n    \"$schema\":  \"https://json-schema.org/draft/2020-12/schema\",\n    \"$id\":  \"urn:milk:schema:capability:v1\",\n    \"title\":  \"MILK Capability\",\n    \"type\":  \"object\",\n    \"additionalProperties\":  false,\n    \"required\":  [\n                     \"id\",\n                     \"profile\",\n                     \"description\",\n                     \"risk\",\n                     \"external_effect\",\n                     \"requires_authority\",\n                     \"requires_credentials\"\n                 ],\n    \"pr"
+      },
+      {
+        "path": "MILK_CAPABILITIES\\00_CORE\\schemas\\KNOWLEDGE.schema.json",
+        "suffix": ".json",
+        "bytes": 2089,
+        "preview": "{\n    \"$schema\":  \"https://json-schema.org/draft/2020-12/schema\",\n    \"$id\":  \"urn:milk:schema:knowledge:v1\",\n    \"title\":  \"MILK Knowledge Object\",\n    \"type\":  \"object\",\n    \"required\":  [\n                     \"id\",\n                     \"kind\",\n                     \"status\",\n                     \"source\",\n                     \"payload\"\n                 ],\n    \"properties\":  {\n                       \"id\":  {\n                                  \"type\":  \"string\"\n                              },\n  "
+      },
+      {
+        "path": "MILK_CAPABILITIES\\00_CORE\\skills\\CORE_SKILLS.json",
+        "suffix": ".json",
+        "bytes": 1653,
+        "preview": "{\n    \"schema\":  \"milk.core.skills.v1\",\n    \"skills\":  [\n                   {\n                       \"id\":  \"core.resolve_capability\",\n                       \"purpose\":  \"Resolve intent to an installed capability profile\",\n                       \"risk\":  \"R0\"\n                   },\n                   {\n                       \"id\":  \"core.validate_schema\",\n                       \"purpose\":  \"Validate structured input/output before promotion\",\n                       \"risk\":  \"R0\"\n                  "
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\docs\\README.txt",
+        "suffix": ".txt",
+        "bytes": 828,
+        "preview": "MILK PROFILE 01 - PYDANTIC SCHEMA ENGINE\n\nPURPOSE\n-------\nProvide strict machine-verifiable contracts for MILK capability profiles.\n\nBOUNDARIES\n----------\nThis profile does not:\n- publish externally\n- contain API keys\n- grant authority\n- modify milk_neural.py\n- alter the canonical neural graph\n\nCORE PRINCIPLE\n--------------\nKnowledge != Capability != Credential != Authority.\n\nVALIDATION\n----------\nObjects that fail their declared Pydantic model must not be promoted\nas valid operational objects.\n"
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\governance\\SCHEMA_GOVERNANCE.json",
+        "suffix": ".json",
+        "bytes": 701,
+        "preview": "{\n    \"schema\":  \"milk.schema.governance.v1\",\n    \"rules\":  [\n                  \"Validation precedes promotion.\",\n                  \"Unknown fields are rejected by default.\",\n                  \"Raw secrets are forbidden in CredentialReference.\",\n                  \"Schema failure blocks dependent execution.\",\n                  \"Capability and authority remain separate.\",\n                  \"Validation does not itself grant execution authority.\",\n                  \"JSON Schema is generated from can"
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\library\\SCHEMA_REGISTRY.json",
+        "suffix": ".json",
+        "bytes": 949,
+        "preview": "{\n    \"schema\":  \"milk.schema.engine.registry.v1\",\n    \"profile\":  \"01_SCHEMA_ENGINE\",\n    \"runtime\":  {\n                    \"python\":  \"C:\\\\Users\\\\Utilizador\\\\Miniconda3\\\\python.exe\",\n                    \"pydantic\":  \"2.13.4\",\n                    \"pydantic_api\":  \"V2\"\n                },\n    \"models\":  [\n                   \"SourceReference\",\n                   \"ProvenanceRecord\",\n                   \"KnowledgeObject\",\n                   \"CapabilityDefinition\",\n                   \"CredentialRefere"
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\provenance\\INSTALL_MANIFEST.json",
+        "suffix": ".json",
+        "bytes": 4757,
+        "preview": "{\n    \"schema\":  \"milk.profile.install.manifest.v1\",\n    \"profile\":  \"01_SCHEMA_ENGINE\",\n    \"transaction\":  \"20260925_203246\",\n    \"created_utc\":  \"2026-09-25T19:32:47.4829624Z\",\n    \"runtime\":  {\n                    \"python\":  \"C:\\\\Users\\\\Utilizador\\\\Miniconda3\\\\python.exe\",\n                    \"pydantic\":  \"2.13.4\"\n                },\n    \"engine_sha256_before\":  \"8709dd5be5cbdd8ebeb067f96cef7aee5476d0ce60b64f4f151f3da233522eb8\",\n    \"security\":  {\n                     \"raw_secrets_installed\":"
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\schemas\\AuditEvent.schema.json",
+        "suffix": ".json",
+        "bytes": 1062,
+        "preview": "{\n  \"additionalProperties\": false,\n  \"properties\": {\n    \"event_id\": {\n      \"title\": \"Event Id\",\n      \"type\": \"string\"\n    },\n    \"action_id\": {\n      \"anyOf\": [\n        {\n          \"type\": \"string\"\n        },\n        {\n          \"type\": \"null\"\n        }\n      ],\n      \"default\": null,\n      \"title\": \"Action Id\"\n    },\n    \"capability_id\": {\n      \"title\": \"Capability Id\",\n      \"type\": \"string\"\n    },\n    \"event_type\": {\n      \"title\": \"Event Type\",\n      \"type\": \"string\"\n    },\n    \"result\":"
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\schemas\\AuthorityDecision.schema.json",
+        "suffix": ".json",
+        "bytes": 910,
+        "preview": "{\n  \"$defs\": {\n    \"AuthorityDecisionValue\": {\n      \"enum\": [\n        \"allow\",\n        \"deny\",\n        \"require_human\"\n      ],\n      \"title\": \"AuthorityDecisionValue\",\n      \"type\": \"string\"\n    }\n  },\n  \"additionalProperties\": false,\n  \"properties\": {\n    \"capability_id\": {\n      \"title\": \"Capability Id\",\n      \"type\": \"string\"\n    },\n    \"decision\": {\n      \"$ref\": \"#/$defs/AuthorityDecisionValue\"\n    },\n    \"reason\": {\n      \"title\": \"Reason\",\n      \"type\": \"string\"\n    },\n    \"human_actor_"
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\schemas\\CapabilityDefinition.schema.json",
+        "suffix": ".json",
+        "bytes": 1822,
+        "preview": "{\n  \"$defs\": {\n    \"RiskLevel\": {\n      \"enum\": [\n        \"R0\",\n        \"R1\",\n        \"R2\",\n        \"R3\",\n        \"R4\"\n      ],\n      \"title\": \"RiskLevel\",\n      \"type\": \"string\"\n    }\n  },\n  \"additionalProperties\": false,\n  \"properties\": {\n    \"id\": {\n      \"minLength\": 1,\n      \"title\": \"Id\",\n      \"type\": \"string\"\n    },\n    \"profile\": {\n      \"minLength\": 1,\n      \"title\": \"Profile\",\n      \"type\": \"string\"\n    },\n    \"description\": {\n      \"minLength\": 1,\n      \"title\": \"Description\",\n      "
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\schemas\\CredentialReference.schema.json",
+        "suffix": ".json",
+        "bytes": 989,
+        "preview": "{\n  \"additionalProperties\": false,\n  \"properties\": {\n    \"logical_name\": {\n      \"minLength\": 1,\n      \"title\": \"Logical Name\",\n      \"type\": \"string\"\n    },\n    \"provider\": {\n      \"minLength\": 1,\n      \"title\": \"Provider\",\n      \"type\": \"string\"\n    },\n    \"secret_ref\": {\n      \"minLength\": 1,\n      \"title\": \"Secret Ref\",\n      \"type\": \"string\"\n    },\n    \"required\": {\n      \"default\": true,\n      \"title\": \"Required\",\n      \"type\": \"boolean\"\n    },\n    \"scopes\": {\n      \"items\": {\n        \"typ"
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\schemas\\ExternalActionRequest.schema.json",
+        "suffix": ".json",
+        "bytes": 3271,
+        "preview": "{\n  \"$defs\": {\n    \"AuthorityDecision\": {\n      \"additionalProperties\": false,\n      \"properties\": {\n        \"capability_id\": {\n          \"title\": \"Capability Id\",\n          \"type\": \"string\"\n        },\n        \"decision\": {\n          \"$ref\": \"#/$defs/AuthorityDecisionValue\"\n        },\n        \"reason\": {\n          \"title\": \"Reason\",\n          \"type\": \"string\"\n        },\n        \"human_actor_required\": {\n          \"default\": false,\n          \"title\": \"Human Actor Required\",\n          \"type\": \"boo"
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\schemas\\KnowledgeObject.schema.json",
+        "suffix": ".json",
+        "bytes": 3321,
+        "preview": "{\n  \"$defs\": {\n    \"KnowledgeStatus\": {\n      \"enum\": [\n        \"candidate\",\n        \"validated\",\n        \"canonical\",\n        \"deprecated\",\n        \"blocked\"\n      ],\n      \"title\": \"KnowledgeStatus\",\n      \"type\": \"string\"\n    },\n    \"ProvenanceRecord\": {\n      \"additionalProperties\": false,\n      \"properties\": {\n        \"object_id\": {\n          \"minLength\": 1,\n          \"title\": \"Object Id\",\n          \"type\": \"string\"\n        },\n        \"sources\": {\n          \"items\": {\n            \"$ref\": \"#"
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\schemas\\ProvenanceRecord.schema.json",
+        "suffix": ".json",
+        "bytes": 2082,
+        "preview": "{\n  \"$defs\": {\n    \"SourceReference\": {\n      \"additionalProperties\": false,\n      \"properties\": {\n        \"source_id\": {\n          \"minLength\": 1,\n          \"title\": \"Source Id\",\n          \"type\": \"string\"\n        },\n        \"source_type\": {\n          \"minLength\": 1,\n          \"title\": \"Source Type\",\n          \"type\": \"string\"\n        },\n        \"uri\": {\n          \"anyOf\": [\n            {\n              \"type\": \"string\"\n            },\n            {\n              \"type\": \"null\"\n            }\n    "
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\schemas\\RiskAssessment.schema.json",
+        "suffix": ".json",
+        "bytes": 870,
+        "preview": "{\n  \"$defs\": {\n    \"RiskLevel\": {\n      \"enum\": [\n        \"R0\",\n        \"R1\",\n        \"R2\",\n        \"R3\",\n        \"R4\"\n      ],\n      \"title\": \"RiskLevel\",\n      \"type\": \"string\"\n    }\n  },\n  \"additionalProperties\": false,\n  \"properties\": {\n    \"capability_id\": {\n      \"title\": \"Capability Id\",\n      \"type\": \"string\"\n    },\n    \"level\": {\n      \"$ref\": \"#/$defs/RiskLevel\"\n    },\n    \"reasons\": {\n      \"items\": {\n        \"type\": \"string\"\n      },\n      \"title\": \"Reasons\",\n      \"type\": \"array\"\n  "
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\schemas\\SourceReference.schema.json",
+        "suffix": ".json",
+        "bytes": 1028,
+        "preview": "{\n  \"additionalProperties\": false,\n  \"properties\": {\n    \"source_id\": {\n      \"minLength\": 1,\n      \"title\": \"Source Id\",\n      \"type\": \"string\"\n    },\n    \"source_type\": {\n      \"minLength\": 1,\n      \"title\": \"Source Type\",\n      \"type\": \"string\"\n    },\n    \"uri\": {\n      \"anyOf\": [\n        {\n          \"type\": \"string\"\n        },\n        {\n          \"type\": \"null\"\n        }\n      ],\n      \"default\": null,\n      \"title\": \"Uri\"\n    },\n    \"sha256\": {\n      \"anyOf\": [\n        {\n          \"type\": \""
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\skills\\SCHEMA_SKILLS.json",
+        "suffix": ".json",
+        "bytes": 1460,
+        "preview": "{\n    \"schema\":  \"milk.schema.skills.v1\",\n    \"skills\":  [\n                   {\n                       \"external_effect\":  false,\n                       \"id\":  \"schema.validate_object\",\n                       \"risk\":  \"R0\"\n                   },\n                   {\n                       \"external_effect\":  false,\n                       \"id\":  \"schema.validate_json\",\n                       \"risk\":  \"R0\"\n                   },\n                   {\n                       \"external_effect\":  false,\n"
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\src\\__pycache__\\milk_models.cpython-314.pyc",
+        "suffix": ".pyc",
+        "bytes": 8051
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\src\\__pycache__\\schema_engine.cpython-314.pyc",
+        "suffix": ".pyc",
+        "bytes": 3225
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\src\\milk_models.py",
+        "suffix": ".py",
+        "bytes": 4511,
+        "preview": "from __future__ import annotations\n\nfrom datetime import datetime, timezone\nfrom enum import Enum\nfrom typing import Any, Dict, List, Optional\n\nfrom pydantic import (\n    BaseModel,\n    ConfigDict,\n    Field,\n    SecretStr,\n    field_validator,\n)\n\n\nclass StrictMilkModel(BaseModel):\n    model_config = ConfigDict(\n        extra=\"forbid\",\n        validate_assignment=True,\n        str_strip_whitespace=True,\n        use_enum_values=True,\n    )\n\n\nclass RiskLevel(str, Enum):\n    R0 = \"R0\"\n    R1 = \"R1\""
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\src\\schema_engine.py",
+        "suffix": ".py",
+        "bytes": 1430,
+        "preview": "from __future__ import annotations\n\nimport json\nfrom pathlib import Path\nfrom typing import Any, Dict\n\nfrom pydantic import ValidationError\n\nfrom milk_models import MODEL_REGISTRY\n\n\nclass MilkSchemaError(Exception):\n    pass\n\n\ndef validate_object(model_name: str, payload: Dict[str, Any]):\n    model = MODEL_REGISTRY.get(model_name)\n\n    if model is None:\n        raise MilkSchemaError(\n            f\"Unknown MILK schema/model: {model_name}\"\n        )\n\n    try:\n        return model.model_validate(pa"
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\tests\\__pycache__\\test_schema_engine.cpython-314.pyc",
+        "suffix": ".pyc",
+        "bytes": 4440
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\tests\\test_schema_engine.py",
+        "suffix": ".py",
+        "bytes": 3400,
+        "preview": "import json\nimport sys\nfrom pathlib import Path\n\nROOT = Path(__file__).resolve().parents[1]\nSRC = ROOT / \"src\"\n\nsys.path.insert(0, str(SRC))\n\nfrom pydantic import ValidationError\n\nfrom milk_models import (\n    AuditEvent,\n    AuthorityDecision,\n    CapabilityDefinition,\n    CredentialReference,\n    KnowledgeObject,\n    RiskAssessment,\n    SourceReference,\n)\n\nfrom schema_engine import (\n    MilkSchemaError,\n    export_schemas,\n    validate_object,\n)\n\n\npassed = 0\n\n\ndef ok(name):\n    global passed\n"
+      },
+      {
+        "path": "MILK_CAPABILITIES\\02_SECRET_REGISTRY\\audit\\ENVIRONMENT_INVENTORY.json",
+        "suffix": ".json",
+        "bytes": 3340,
+        "preview": "{\n    \"schema\":  \"milk.secret.environment.inventory.v1\",\n    \"generated_utc\":  \"2026-09-25T20:16:31.3658582Z\",\n    \"entries\":  [\n                    {\n                        \"logical_name\":  \"CODEBERG_TOKEN\",\n                        \"configured_in_current_process\":  false,\n                        \"value_recorded\":  false\n                    },\n                    {\n                        \"logical_name\":  \"TELEGRAM_BOT_TOKEN\",\n                        \"configured_in_current_process\":  false,\n   "
+      },
+      {
+        "path": "MILK_CAPABILITIES\\02_SECRET_REGISTRY\\docs\\README.txt",
+        "suffix": ".txt",
+        "bytes": 1374,
+        "preview": "MILK PROFILE 02\nSECRET / CREDENTIAL REGISTRY\n\nPURPOSE\n=======\n\nProvide a governed credential abstraction for MILK.\n\nTHIS PROFILE DOES NOT CONTAIN REAL SECRETS.\n\nSEPARATION\n==========\n\nKnowledge:\nwhat MILK knows.\n\nCapability:\nwhat MILK can technically perform.\n\nCredential:\nwhat identity/secret a capability may require.\n\nAuthority:\nwhether MILK is permitted to perform the action.\n\nPossession of a credential NEVER grants authority automatically.\n\nSECRET VALUES\n=============\n\nForbidden locations inc"
+      },
+      {
+        "path": "MILK_CAPABILITIES\\02_SECRET_REGISTRY\\governance\\SECRET_GOVERNANCE.json",
+        "suffix": ".json",
+        "bytes": 1418,
+        "preview": "{\n    \"schema\":  \"milk.secret.governance.v1\",\n    \"immutable_rules\":  [\n                            \"Never store raw API keys in capability profiles.\",\n                            \"Never store passwords in prompts or neural context.\",\n                            \"Never store private keys in versioned repositories.\",\n                            \"Never write secret values to audit logs.\",\n                            \"Never include secret values in exception messages.\",\n                            "
+      },
+      {
+        "path": "MILK_CAPABILITIES\\02_SECRET_REGISTRY\\library\\SECRET_BACKENDS.json",
+        "suffix": ".json",
+        "bytes": 1196,
+        "preview": "{\n    \"schema\":  \"milk.secret.backends.v1\",\n    \"backends\":  [\n                     {\n                         \"id\":  \"env\",\n                         \"enabled\":  true,\n                         \"stores_secret_in_registry\":  false,\n                         \"intended_use\":  \"runtime environment variables\"\n                     },\n                     {\n                         \"id\":  \"dpapi\",\n                         \"enabled\":  false,\n                         \"stores_secret_in_registry\":  false,\n  "
+      },
+      {
+        "path": "MILK_CAPABILITIES\\02_SECRET_REGISTRY\\library\\SECRET_CAPABILITIES.json",
+        "suffix": ".json",
+        "bytes": 1831,
+        "preview": "{\n    \"schema\":  \"milk.secret.capabilities.v1\",\n    \"capabilities\":  [\n                         {\n                             \"id\":  \"secret.reference.register\",\n                             \"risk\":  \"R1\",\n                             \"external_effect\":  false,\n                             \"exposes_secret\":  false\n                         },\n                         {\n                             \"id\":  \"secret.reference.validate\",\n                             \"risk\":  \"R0\",\n                   "
+      },
+      {
+        "path": "MILK_CAPABILITIES\\02_SECRET_REGISTRY\\provenance\\INSTALL_MANIFEST.json",
+        "suffix": ".json",
+        "bytes": 3748,
+        "preview": "{\n    \"schema\":  \"milk.profile.install.manifest.v1\",\n    \"profile\":  \"02_SECRET_REGISTRY\",\n    \"transaction\":  \"20260925_211630\",\n    \"created_utc\":  \"2026-09-25T20:16:31.4027448Z\",\n    \"engine_sha256_before\":  \"8709dd5be5cbdd8ebeb067f96cef7aee5476d0ce60b64f4f151f3da233522eb8\",\n    \"dependencies\":  [\n                         \"00_CORE\",\n                         \"01_SCHEMA_ENGINE\"\n                     ],\n    \"runtime\":  {\n                    \"python\":  \"C:\\\\Users\\\\Utilizador\\\\Miniconda3\\\\python.ex"
+      },
+      {
+        "path": "MILK_CAPABILITIES\\02_SECRET_REGISTRY\\providers\\PROVIDER_CATALOG.json",
+        "suffix": ".json",
+        "bytes": 8727,
+        "preview": "{\n    \"schema\":  \"milk.secret.provider.catalog.v1\",\n    \"policy\":  {\n                   \"real_secret_values\":  \"FORBIDDEN\",\n                   \"guessed_api_scopes\":  \"FORBIDDEN\",\n                   \"platform_profile_must_validate_scopes\":  true\n               },\n    \"providers\":  [\n                      {\n                          \"id\":  \"codeberg\",\n                          \"credentials\":  [\n                                              {\n                                                  \"logic"
+      },
+      {
+        "path": "MILK_CAPABILITIES\\02_SECRET_REGISTRY\\skills\\SECRET_SKILLS.json",
+        "suffix": ".json",
+        "bytes": 1553,
+        "preview": "{\n    \"schema\":  \"milk.secret.skills.v1\",\n    \"skills\":  [\n                   {\n                       \"id\":  \"secret.inventory\",\n                       \"purpose\":  \"Inventory credential references without values\"\n                   },\n                   {\n                       \"id\":  \"secret.validate_reference\",\n                       \"purpose\":  \"Validate secret reference syntax\"\n                   },\n                   {\n                       \"id\":  \"secret.detect_missing\",\n                "
+      },
+      {
+        "path": "MILK_CAPABILITIES\\02_SECRET_REGISTRY\\src\\__pycache__\\credential_models.cpython-314.pyc",
+        "suffix": ".pyc",
+        "bytes": 5135
+      },
+      {
+        "path": "MILK_CAPABILITIES\\02_SECRET_REGISTRY\\src\\__pycache__\\secret_resolver.cpython-314.pyc",
+        "suffix": ".pyc",
+        "bytes": 2942
+      },
+      {
+        "path": "MILK_CAPABILITIES\\02_SECRET_REGISTRY\\src\\credential_models.py",
+        "suffix": ".py",
+        "bytes": 2917,
+        "preview": "from __future__ import annotations\n\nfrom datetime import datetime\nfrom enum import Enum\nfrom typing import List, Optional\n\nfrom pydantic import (\n    BaseModel,\n    ConfigDict,\n    Field,\n    field_validator,\n)\n\n\nclass StrictModel(BaseModel):\n    model_config = ConfigDict(\n        extra=\"forbid\",\n        validate_assignment=True,\n        str_strip_whitespace=True,\n    )\n\n\nclass SecretBackend(str, Enum):\n    ENV = \"env\"\n    DPAPI = \"dpapi\"\n    VAULT = \"vault\"\n    EXTERNAL = \"external\"\n\n\nclass Cre"
+      },
+      {
+        "path": "MILK_CAPABILITIES\\02_SECRET_REGISTRY\\src\\secret_resolver.py",
+        "suffix": ".py",
+        "bytes": 1530,
+        "preview": "from __future__ import annotations\n\nimport os\nfrom typing import Optional\n\nfrom credential_models import CredentialDefinition\n\n\nclass SecretResolutionError(RuntimeError):\n    pass\n\n\ndef describe_reference(\n    credential: CredentialDefinition,\n) -> dict:\n\n    return {\n        \"credential_id\": credential.id,\n        \"provider\": credential.provider,\n        \"logical_name\": credential.logical_name,\n        \"backend\": credential.backend.value,\n        \"secret_ref\": credential.secret_ref,\n        \"st"
+      },
+      {
+        "path": "MILK_CAPABILITIES\\02_SECRET_REGISTRY\\tests\\__pycache__\\test_secret_registry.cpython-314.pyc",
+        "suffix": ".pyc",
+        "bytes": 4770
+      },
+      {
+        "path": "MILK_CAPABILITIES\\02_SECRET_REGISTRY\\tests\\test_secret_registry.py",
+        "suffix": ".py",
+        "bytes": 3561,
+        "preview": "import json\nimport os\nimport sys\nfrom datetime import datetime, timezone\nfrom pathlib import Path\n\nROOT = Path(__file__).resolve().parents[1]\nSRC = ROOT / \"src\"\n\nsys.path.insert(0, str(SRC))\n\nfrom pydantic import ValidationError\n\nfrom credential_models import (\n    CredentialAuditEvent,\n    CredentialDefinition,\n    CredentialUsePolicy,\n    SecretHealthResult,\n)\n\nfrom secret_resolver import (\n    SecretResolutionError,\n    describe_reference,\n    environment_is_configured,\n    resolve_environmen"
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\adapters\\__pycache__\\forgejo_adapter.cpython-314.pyc",
+        "suffix": ".pyc",
+        "bytes": 2641
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\adapters\\forgejo_adapter.py",
+        "suffix": ".py",
+        "bytes": 1146,
+        "preview": "from __future__ import annotations\n\nfrom dataclasses import dataclass\n\n\n@dataclass(frozen=True)\nclass ForgejoConfig:\n    base_url: str = \"https://codeberg.org\"\n    api_base: str = \"https://codeberg.org/api/v1\"\n    credential_ref: str = \"env://CODEBERG_TOKEN\"\n\n\nclass NetworkDisabled(RuntimeError):\n    pass\n\n\nclass ForgejoAdapter:\n    \"\"\"\n    Profile-03 installation adapter.\n\n    Network is intentionally disabled.\n\n    A later discovery gate will activate authenticated READ\n    operations only aft"
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\api\\API_REGISTRY.json",
+        "suffix": ".json",
+        "bytes": 919,
+        "preview": "{\n    \"platform\":  \"Codeberg\",\n    \"api_base\":  \"https://codeberg.org/api/v1\",\n    \"base_url\":  \"https://codeberg.org\",\n    \"endpoint_families\":  [\n                              \"user\",\n                              \"organizations\",\n                              \"repositories\",\n                              \"branches\",\n                              \"contents\",\n                              \"issues\",\n                              \"pull_requests\",\n                              \"releases\",\n        "
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\api\\CREDENTIAL_REQUIREMENTS.json",
+        "suffix": ".json",
+        "bytes": 540,
+        "preview": "{\n    \"schema\":  \"milk.codeberg.credentials.v1\",\n    \"credentials\":  [\n                        {\n                            \"id\":  \"codeberg.primary\",\n                            \"reference\":  \"env://CODEBERG_TOKEN\",\n                            \"raw_value_allowed_in_log\":  false,\n                            \"raw_value_allowed_in_profile\":  false,\n                            \"effective_permissions\":  \"DISCOVER_LATER\",\n                            \"status\":  \"UNVERIFIED\"\n                        }\n"
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\audit\\INSTALL_EVIDENCE.json",
+        "suffix": ".json",
+        "bytes": 448,
+        "preview": "{\n    \"network_requests\":  0,\n    \"branches_created\":  0,\n    \"remote_writes\":  0,\n    \"repositories_created\":  0,\n    \"schema\":  \"milk.codeberg.install_evidence.v1\",\n    \"remote_reads\":  0,\n    \"secret_values_logged\":  0,\n    \"authenticated_requests\":  0,\n    \"secrets_read\":  0,\n    \"repositories_modified\":  0,\n    \"pull_requests_created\":  0,\n    \"timestamp_utc\":  \"2026-09-25T20:44:59.7022911Z\",\n    \"releases_created\":  0\n}\n"
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\capabilities\\CAPABILITIES.json",
+        "suffix": ".json",
+        "bytes": 7485,
+        "preview": "{\n    \"capabilities\":  [\n                         {\n                             \"effect\":  \"READ\",\n                             \"authority\":  \"POLICY\",\n                             \"id\":  \"codeberg.identity.read\",\n                             \"risk\":  \"R0\"\n                         },\n                         {\n                             \"effect\":  \"READ\",\n                             \"authority\":  \"POLICY\",\n                             \"id\":  \"codeberg.organization.read\",\n                    "
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\docs\\README.txt",
+        "suffix": ".txt",
+        "bytes": 1659,
+        "preview": "MILK PROFILE 03 — CODEBERG / FORGEJO\n\nMISSION\n=======\n\nUnderstand and govern the Association's Codeberg ecosystem.\n\nThe profile is designed to:\n\nDISCOVER\nREAD\nUNDERSTAND\nRELATE\nDIAGNOSE\nPROPOSE\nAPPROVE\nMODIFY\nVERIFY\nEVIDENCE\n\nINSTALLATION MODE\n=================\n\nThis installation performs no network requests.\n\nIt does not read the CODEBERG_TOKEN value.\n\nIt does not create repositories.\n\nIt does not create branches.\n\nIt does not write files remotely.\n\nIt does not create pull requests.\n\nIt does no"
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\governance\\GOVERNANCE.json",
+        "suffix": ".json",
+        "bytes": 2268,
+        "preview": "{\n    \"schema\":  \"milk.codeberg.governance.v1\",\n    \"principles\":  [\n                       \"Capability is not authority.\",\n                       \"Credential is not authority.\",\n                       \"Discovery precedes modification.\",\n                       \"Read before write.\",\n                       \"Branch before pull request.\",\n                       \"Pull request before merge.\",\n                       \"Verify every external effect.\",\n                       \"Record evidence for every exte"
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\governance\\RELIABILITY.json",
+        "suffix": ".json",
+        "bytes": 915,
+        "preview": "{\n    \"policy\":  {\n                   \"retry_429\":  \"CONTROLLED\",\n                   \"numeric_rate_limit\":  \"DISCOVER_FROM_SERVER_WHEN_AVAILABLE\",\n                   \"exponential_backoff\":  \"REQUIRED\",\n                   \"unbounded_loops\":  \"FORBIDDEN\",\n                   \"retry_4xx_other_than_408_429\":  \"NO_AUTOMATIC_RETRY\",\n                   \"retry_5xx\":  \"BOUNDED\",\n                   \"conditional_requests\":  \"PREFERRED_WHEN_SUPPORTED\",\n                   \"concurrency\":  \"BOUNDED\",\n          "
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\knowledge\\KNOWLEDGE.json",
+        "suffix": ".json",
+        "bytes": 2220,
+        "preview": "{\n    \"schema\":  \"milk.codeberg.knowledge.v1\",\n    \"epistemic_rules\":  [\n                            \"Absence of evidence is not evidence of absence.\",\n                            \"Repository ownership must be observed, not inferred.\",\n                            \"Permissions must be discovered, not guessed.\",\n                            \"A token capability does not grant MILK authority.\",\n                            \"A repository name does not prove project identity.\",\n                         "
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\knowledge\\REPOSITORY_ASSESSMENT.json",
+        "suffix": ".json",
+        "bytes": 922,
+        "preview": "{\n    \"dimensions\":  [\n                       \"identity\",\n                       \"ownership\",\n                       \"purpose\",\n                       \"visibility\",\n                       \"documentation\",\n                       \"license\",\n                       \"citation\",\n                       \"metadata\",\n                       \"branches\",\n                       \"releases\",\n                       \"issues\",\n                       \"pull_requests\",\n                       \"maintenance_signals\",\n  "
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\PROFILE.json",
+        "suffix": ".json",
+        "bytes": 635,
+        "preview": "{\n    \"mode\":  \"OFFLINE_INSTALLATION\",\n    \"id\":  \"03_CODEBERG_FORGEJO\",\n    \"platform\":  \"Codeberg / Forgejo\",\n    \"purpose\":  [\n                    \"discover\",\n                    \"inventory\",\n                    \"understand\",\n                    \"relate\",\n                    \"diagnose\",\n                    \"propose\",\n                    \"govern\",\n                    \"audit\",\n                    \"prepare controlled actions\"\n                ],\n    \"remote_writes\":  false,\n    \"secret_values\":  "
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\provenance\\INSTALL_MANIFEST.json",
+        "suffix": ".json",
+        "bytes": 4745,
+        "preview": "{\n    \"security\":  {\n                     \"engine_modified\":  false,\n                     \"token_read\":  false,\n                     \"network_access\":  false,\n                     \"packages_installed\":  false,\n                     \"remote_write\":  false\n                 },\n    \"files\":  [\n                  {\n                      \"sha256\":  \"c8174e7d12f9938c6bd9b197e3bbc6b4d5127a22d43333dd24a96d142f5f158b\",\n                      \"path\":  \"PROFILE.json\"\n                  },\n                  {\n  "
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\skills\\SKILLS.json",
+        "suffix": ".json",
+        "bytes": 1465,
+        "preview": "{\n    \"skills\":  [\n                   \"discover_identity\",\n                   \"discover_organizations\",\n                   \"discover_repositories\",\n                   \"discover_repository_structure\",\n                   \"discover_branches\",\n                   \"discover_tags\",\n                   \"discover_releases\",\n                   \"discover_issues\",\n                   \"discover_pull_requests\",\n                   \"discover_permissions\",\n                   \"inspect_readme\",\n                   \"i"
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\src\\__pycache__\\models.cpython-314.pyc",
+        "suffix": ".pyc",
+        "bytes": 4602
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\src\\__pycache__\\policy.cpython-314.pyc",
+        "suffix": ".pyc",
+        "bytes": 2399
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\src\\models.py",
+        "suffix": ".py",
+        "bytes": 2315,
+        "preview": "from __future__ import annotations\n\nfrom datetime import datetime\nfrom enum import Enum\nfrom typing import Any\n\nfrom pydantic import BaseModel, ConfigDict, Field\n\n\nclass StrictModel(BaseModel):\n    model_config = ConfigDict(\n        extra=\"forbid\",\n        validate_assignment=True,\n        str_strip_whitespace=True,\n    )\n\n\nclass Effect(str, Enum):\n    READ = \"READ\"\n    LOCAL = \"LOCAL\"\n    WRITE = \"WRITE\"\n    ADMIN = \"ADMIN\"\n    DESTRUCTIVE = \"DESTRUCTIVE\"\n    SECURITY = \"SECURITY\"\n\n\nclass Autho"
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\src\\policy.py",
+        "suffix": ".py",
+        "bytes": 2013,
+        "preview": "from __future__ import annotations\n\nfrom models import Authority, CapabilityRequest, Effect\n\n\nABSOLUTE_DENY = {\n    \"codeberg.repository.delete\",\n    \"codeberg.repository.transfer\",\n    \"codeberg.force_push\",\n    \"codeberg.branch_protection.disable\",\n    \"codeberg.organization.owner.modify\",\n    \"codeberg.token.create\",\n    \"codeberg.token.delete\",\n}\n\nHUMAN_REQUIRED = {\n    \"codeberg.repository.create\",\n    \"codeberg.release.create\",\n    \"codeberg.pull_request.merge\",\n    \"codeberg.default_branc"
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\tests\\__pycache__\\test_profile03.cpython-314.pyc",
+        "suffix": ".pyc",
+        "bytes": 5396
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\tests\\test_profile03.py",
+        "suffix": ".py",
+        "bytes": 3591,
+        "preview": "import json\nimport sys\nfrom pathlib import Path\n\nROOT = Path(__file__).resolve().parents[1]\n\nsys.path.insert(0, str(ROOT / \"src\"))\nsys.path.insert(0, str(ROOT / \"adapters\"))\n\nfrom pydantic import ValidationError\n\nfrom models import (\n    Authority,\n    CapabilityRequest,\n    Effect,\n    RepositoryIdentity,\n)\n\nfrom policy import authorize\nfrom forgejo_adapter import ForgejoAdapter, NetworkDisabled\n\n\npassed = 0\n\n\ndef ok(name):\n    global passed\n    passed += 1\n    print(\"PASS:\", name)\n\n\nrepo = Rep"
+      }
+    ],
+    "referenced_from_src": []
+  },
+  "perceptio": {
+    "files": 15,
+    "referenced_from_src": [
+      {
+        "file": "src\\milk_ai\\canoodle_delta.py",
+        "hits": [
+          "PERCEPTIO"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\deep_relations.py",
+        "hits": [
+          "PERCEPTIO"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\depth_profile.py",
+        "hits": [
+          "PERCEPTIO"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\depth_registry.py",
+        "hits": [
+          "PERCEPTIO"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\m07_active_mesh.py",
+        "hits": [
+          "PERCEPTIO"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\m07_audio_perception.py",
+        "hits": [
+          "PERCEPTIO"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\m07_visual_perception.py",
+        "hits": [
+          "PERCEPTIO"
+        ]
+      },
+      {
+        "file": "src\\milk_ai\\runtime_research_bridge.py",
+        "hits": [
+          "PERCEPTIO"
+        ]
+      }
+    ]
+  },
+  "conclusions": [
+    {
+      "capability": "deep_relations",
+      "state": "STATIC_OR_UNVERIFIED"
+    },
+    {
+      "capability": "method_repertoire",
+      "state": "STATIC_OR_UNVERIFIED"
+    },
+    {
+      "capability": "retrieval",
+      "state": "OPERATIONAL_EVIDENCE",
+      "evidence_refs": 11
+    },
+    {
+      "capability": "ingest_corpus",
+      "state": "OPERATIONAL_STORAGE_LAYER",
+      "note": "Operational storage does not imply ingestion is invoked during every research query."
+    },
+    {
+      "capability": "agents",
+      "state": "NOT_FIRST_CLASS_RUNTIME",
+      "note": "Agent-related source references exist, but no first-class runtime agent orchestration is proven."
+    },
+    {
+      "capability": "KNOWLEDGE_DEEP",
+      "state": "PRESENT_NOT_RUNTIME_BOUND"
+    },
+    {
+      "capability": "MILK_CAPABILITIES",
+      "state": "PRESENT_NOT_RUNTIME_BOUND"
+    }
+  ],
+  "status": "MILK_CORE_GAPS_DEEP_AUDIT_MAX_CONFIRMED"
+}

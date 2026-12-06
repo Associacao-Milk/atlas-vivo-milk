@@ -1,0 +1,59 @@
+{
+    "schema":  "milk.maximization.patch.result.v1",
+    "timestamp":  "2026-09-26T20:20:02.5892737+01:00",
+    "status":  "APPLIED_AND_VALIDATED",
+    "author":  {
+                   "legal_name":  "Eduardo Mauricio Vieira Cabral e Araujo",
+                   "artistic_name":  "Eduardo Mauer",
+                   "orcid":  "0009-0007-6892-6570"
+               },
+    "backup":  "C:\\Users\\Utilizador\\MILK_AI_STATE_CANONICO\\_MILK_BACKUPS\\MAXIMIZACAO_20260926_201857",
+    "protections":  {
+                        "mistral_coauthor_removed":  false,
+                        "remote_git_push_default":  "blocked",
+                        "destructive_dedup":  "replaced_by_candidate_relation_log",
+                        "local_canonical_ingestion_preferred":  true,
+                        "ai_authorship_guard":  true,
+                        "git_commit_guard":  true,
+                        "git_push_guard":  true
+                    },
+    "architecture":  {
+                         "canonical_design_replaced":  false,
+                         "reference_profiles_added":  true,
+                         "reference_profiles_exposed_to_engine":  true,
+                         "ambiguous_references_auto_enabled":  false,
+                         "knowledge_evolution_contract_added":  true
+                     },
+    "runtime":  {
+                    "uvicorn_reload_default":  "off",
+                    "double_ingestion_guard_added":  true,
+                    "legacy_retriever_full_corpus":  true,
+                    "legacy_retriever_cache_restore_fixed":  true
+                },
+    "registry_test":  "{\"schema\": \"milk.reference.runtime.v1\", \"active_count\": 29, \"active_profiles\": [\"AI_RED_TEAMING\", \"ARPGU_PT\", \"CBPR\", \"CIDOC_CRM_ISO_21127\", \"CNMD_PT\", \"CULTURAL_PROBES\", \"DATA_COLLECTION_GATHERING\", \"DATA_EQUITY_FRAMEWORK\", \"DATA_FEMINISM\", \"EUNIC_FAIR_COLLABORATION\", \"EUROPEANA_EDM\", \"EUROSTACK\", \"FARO_CONVENTION\", \"FIWARE_NGSI_LD\", \"GEOJSON_RFC7946\", \"IAP_PT\", \"IIIF\", \"ISO_24495_1_2023\", \"ISO_IEC_42001_2023\", \"MOBILE_FRIENDLY\", \"OASC_MIMS\", \"RGPD\", \"THEORY_OF_CHANGE\", \"UNESCO_ICH_2003\", \"W3C_PROV_O\", \"W3C_SHACL\", \"W3C_WEB_ANNOTATION\", \"W3C_WOT_THING_DESCRIPTION\", \"WCAG_2_2\"], \"unresolved\": [\"ARPGV_USER_TERM\", \"OASR_USER_TERM\", \"PARTICIPAT_COMPARATIVE_MINIMUM_GUIDE\", \"GEMMA_AID_HCH\", \"THEORY_OF_CHARGE_FORMAL_USER_TERM\", \"MINLO_USER_TERM\"], \"canonical_invariant\": \"External standards are projections, validators, methods or adapters; never replacements for MILK canonical knowledge.\"}",
+    "remaining_forbidden_attribution_hits":  [
+                                                 "C:\\Users\\Utilizador\\MILK_AI_STATE_CANONICO\\_MILK_BACKUPS\\MAXIMIZACAO_20260926_201857\\orquestrador.py:298"
+                                             ],
+    "hashes":  [
+                   {
+                       "file":  "MILK_AI_START.ps1",
+                       "sha256":  "C82A6B1CC18BC7D6EFEC0E81BC830C1069722B3A1B687F77566AD39E0F67CAE4"
+                   },
+                   {
+                       "file":  "orquestrador.py",
+                       "sha256":  "81EBE48B504D12D9ABC3CC16F8E1B3FF9E064ED6E1FE1FE33691F1FD59160177"
+                   },
+                   {
+                       "file":  "milk_multiaxial.py",
+                       "sha256":  "00BF45A074B952D87A6815C2340B0D473DEDA76DB21158EFD8D5CC3A351632F5"
+                   },
+                   {
+                       "file":  "milk_fabric.py",
+                       "sha256":  "848EA7E954C2D99ED202B30A875DB82843E17C5B21495BE6EFA2BD1A1BBFA163"
+                   },
+                   {
+                       "file":  "src\\milk_ai\\engine.py",
+                       "sha256":  "6C0C15624716228A57DEA7BD73841F5177BA612E9E266574C82C8566CBFE6600"
+                   }
+               ]
+}

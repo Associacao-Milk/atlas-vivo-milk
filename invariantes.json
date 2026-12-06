@@ -1,0 +1,9 @@
+{
+  "raiz": "C:\\Users\\Utilizador\\MILK_AI_STATE_CANONICO",
+  "endpoints_encontrados": 111,
+  "endpoints_esperados": 92,
+  "bases_encontradas": 12,
+  "bases_esperadas": 18,
+  "veridito": "NAO_CONFORME",
+  "nota": "Contagem estática por decoradores; rotas registadas dinamicamente não aparecem e exigem reconciliação manual."
+}

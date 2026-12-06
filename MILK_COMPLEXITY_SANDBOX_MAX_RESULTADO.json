@@ -1,0 +1,162 @@
+{
+  "status": "MILK_COMPLEXITY_SANDBOX_MAX_CONFIRMED",
+  "native_signatures": {
+    "validated": true,
+    "observed": {
+      "Stock": [
+        "name",
+        "initial_value",
+        "current_value",
+        "unit"
+      ],
+      "Flow": [
+        "name",
+        "rate",
+        "source_stock",
+        "target_stock",
+        "delay"
+      ],
+      "FeedbackLoop": [
+        "loop_id",
+        "loop_type",
+        "stocks",
+        "flows",
+        "description",
+        "delay",
+        "polarity"
+      ],
+      "DelayRelation": [
+        "cause",
+        "effect",
+        "delay_units",
+        "description",
+        "is_estimated"
+      ],
+      "ObserverTrace": [
+        "observer_role",
+        "observation_context",
+        "distinctions_used",
+        "what_became_visible",
+        "what_remained_invisible",
+        "intervention",
+        "system_response",
+        "observer_changed",
+        "subsequent_observation_changed",
+        "epistemic_limit"
+      ],
+      "PolyphonicPhenomenon": [
+        "phenomenon_id",
+        "layers",
+        "contradictions",
+        "scales",
+        "observer_positions"
+      ],
+      "TerritorialDynamicHypothesis": [
+        "phenomenon",
+        "stocks",
+        "flows",
+        "reinforcing_loops",
+        "balancing_loops",
+        "delays",
+        "nonlinearities",
+        "exogenous_inputs",
+        "endogenous_mechanisms",
+        "measurement_status",
+        "data_requirements",
+        "uncertainties",
+        "possible_behaviour_modes",
+        "policy_levers",
+        "unintended_effects",
+        "human_validation_required"
+      ],
+      "ImprobableRelationalExperiment": [
+        "experiment_id",
+        "phenomenon",
+        "near_region",
+        "mid_distance_region",
+        "high_distance_region",
+        "bridge_attempt",
+        "mechanism",
+        "counterexample",
+        "outcome",
+        "non_equivalence",
+        "cosmicoxes_grammar"
+      ]
+    }
+  },
+  "graph": {
+    "previous_nodes": 6782,
+    "previous_edges": 8338,
+    "nodes": 6816,
+    "edges": 8375,
+    "complexity_nodes_manifest": 34,
+    "complexity_edges_manifest": 37,
+    "exact_accounting": true,
+    "idempotent": true
+  },
+  "queryable": {
+    "chunks": 83,
+    "context_items": 18,
+    "chunk_hits": 20,
+    "default_context": true
+  },
+  "native_primitives": {
+    "Stock": true,
+    "Flow": true,
+    "FeedbackLoop": true,
+    "DelayRelation": true,
+    "ObserverTrace": true,
+    "PolyphonicPhenomenon": true,
+    "TerritorialDynamicHypothesis": true,
+    "ImprobableRelationalExperiment": true
+  },
+  "applied": {
+    "structural_model_builder": true,
+    "observer_trace": true,
+    "polyphonic_phenomenon": true,
+    "territorial_hypothesis": true,
+    "improbable_relational_experiment": true,
+    "scenario_envelope": true,
+    "scenario_comparator": true,
+    "multimodal_evidence_bridge": true,
+    "automatic_dynamic_model_from_multimodal_event": false,
+    "scenario_graph_mutation": false,
+    "ranking": false,
+    "probabilities": false,
+    "winner": false
+  },
+  "governance": {
+    "scenario_not_prediction": true,
+    "simulation_not_fact": true,
+    "feedback_not_proven_causality": true,
+    "estimated_delay_not_measurement": true,
+    "unmeasured_preserved": true,
+    "human_validation_required": true,
+    "automatic_learning": false,
+    "automatic_outreach": false,
+    "network_used": false,
+    "external_execution": "DENY"
+  },
+  "surface_discovery": {
+    "cognitive_control_first_class_direct_attr": true,
+    "semantic_reasoning_selector_max_direct_attr": false,
+    "epistemic_fabric_max_direct_attr": true,
+    "semantic_selector_module_hook_installed": true
+  },
+  "preserved": {
+    "M07": 31,
+    "M08_M14": true,
+    "multimodal_event_composer": true,
+    "deep_motor": true,
+    "sonic_total_art": true,
+    "visual_perception_deep": true,
+    "relational_creation_image_time": true,
+    "multimodal_event_fusion_max": true,
+    "Atlas_FALA_application": true
+  },
+  "neural": {
+    "registered_candidates": 3,
+    "active_models": 0
+  },
+  "backup": "C:\\Users\\Utilizador\\MILK_AI_STATE_CANONICO\\_MILK_BACKUPS\\COMPLEXITY_SANDBOX_20260927_231809"
+}

@@ -1,0 +1,3061 @@
+{
+  "status": "MILK_SEMANTIC_SELECTOR_ECOLOGY_ULTRAAUDIT_CONFIRMED",
+  "mode": "READ_ONLY",
+  "canonical_state_modified": false,
+  "network_used": false,
+  "graph": {
+    "before": {
+      "nodes": 6816,
+      "edges": 8375
+    },
+    "after": {
+      "nodes": 6816,
+      "edges": 8375
+    },
+    "unchanged": true
+  },
+  "selector": {
+    "type": "milk_ai.semantic_reasoning_selector_max.SemanticReasoningSelectorMax",
+    "source_file": "C:\\Users\\Utilizador\\MILK_AI_STATE_CANONICO\\src\\milk_ai\\semantic_reasoning_selector_max.py",
+    "methods": [
+      {
+        "name": "__init__",
+        "signature": "(self, root: 'Path', runtime: 'Any')",
+        "line": 99,
+        "end_line": 190
+      },
+      {
+        "name": "_norm",
+        "signature": "(value: 'Any') -> 'str'",
+        "line": 193,
+        "end_line": 195
+      },
+      {
+        "name": "_tokens",
+        "signature": "(value: 'Any') -> 'set[str]'",
+        "line": 198,
+        "end_line": 202
+      },
+      {
+        "name": "_expanded_tokens",
+        "signature": "(text: 'Any') -> 'set[str]'",
+        "line": 205,
+        "end_line": 210
+      },
+      {
+        "name": "_stable_id",
+        "signature": "(namespace: 'str', key: 'str') -> 'str'",
+        "line": 213,
+        "end_line": 215
+      },
+      {
+        "name": "_plain",
+        "signature": "(obj: 'Any')",
+        "line": 218,
+        "end_line": 251
+      },
+      {
+        "name": "_parse_rules",
+        "signature": "(path: 'Path')",
+        "line": 254,
+        "end_line": 282
+      },
+      {
+        "name": "_ontology_domains",
+        "signature": "(self, question: 'str')",
+        "line": 284,
+        "end_line": 290
+      },
+      {
+        "name": "_query_semantics",
+        "signature": "(self, question: 'str')",
+        "line": 292,
+        "end_line": 298
+      },
+      {
+        "name": "_field_tokens",
+        "signature": "(value: 'Any') -> 'set[str]'",
+        "line": 301,
+        "end_line": 307
+      },
+      {
+        "name": "_graph_has_node",
+        "signature": "(self, node_id: 'str') -> 'bool'",
+        "line": 309,
+        "end_line": 310
+      },
+      {
+        "name": "select_methods",
+        "signature": "(self, question: 'str', limit: 'int' = 8)",
+        "line": 312,
+        "end_line": 374
+      },
+      {
+        "name": "select_deep_relations",
+        "signature": "(self, question: 'str', selected_methods: 'list[dict] | None' = None, limit: 'int' = 6)",
+        "line": 376,
+        "end_line": 456
+      },
+      {
+        "name": "select_depth_profiles",
+        "signature": "(self, question: 'str', selected_methods: 'list[dict] | None' = None, limit: 'int' = 6)",
+        "line": 458,
+        "end_line": 532
+      },
+      {
+        "name": "select_rules",
+        "signature": "(self, question: 'str', limit: 'int' = 12)",
+        "line": 534,
+        "end_line": 596
+      },
+      {
+        "name": "select",
+        "signature": "(self, question: 'str') -> 'dict[str, Any]'",
+        "line": 598,
+        "end_line": 700
+      }
+    ],
+    "interesting_source_lines": [
+      {
+        "line": 1,
+        "text": "\"\"\"MILK — Semantic Reasoning Selector MAX."
+      },
+      {
+        "line": 3,
+        "text": "Authoritative semantic selection over:"
+      },
+      {
+        "line": 4,
+        "text": "- method_repertoire.curatorial_method_nodes()"
+      },
+      {
+        "line": 5,
+        "text": "- deep_relations.DEEP_RELATIONS"
+      },
+      {
+        "line": 6,
+        "text": "- depth_registry.DEPTH_PROFILES"
+      },
+      {
+        "line": 22,
+        "text": "from .method_repertoire import curatorial_method_nodes, method_repertoire_count"
+      },
+      {
+        "line": 23,
+        "text": "from .deep_relations import DEEP_RELATIONS"
+      },
+      {
+        "line": 24,
+        "text": "from .depth_registry import DEPTH_PROFILES, RESEARCH_GAPS_REGISTRY"
+      },
+      {
+        "line": 33,
+        "text": "\"territorio\": {\"territory\", \"territorial\", \"place\", \"landscape\", \"toponymy\"},"
+      },
+      {
+        "line": 34,
+        "text": "\"territory\": {\"territorio\", \"lugar\", \"paisagem\", \"toponimia\"},"
+      },
+      {
+        "line": 86,
+        "text": "\"TERRITORY\": {\"territory\",\"place\",\"toponymy\",\"landscape\",\"mapping\"},"
+      },
+      {
+        "line": 96,
+        "text": "class SemanticReasoningSelectorMax:"
+      },
+      {
+        "line": 97,
+        "text": "marker = \"MILK_SEMANTIC_REASONING_SELECTOR_MAX_V1\""
+      },
+      {
+        "line": 103,
+        "text": "self.method_nodes = list(curatorial_method_nodes())"
+      },
+      {
+        "line": 105,
+        "text": "self.deep_relations = list(DEEP_RELATIONS)"
+      },
+      {
+        "line": 106,
+        "text": "self.depth_profiles = DEPTH_PROFILES"
+      },
+      {
+        "line": 109,
+        "text": "# MILK_COMPLEXITY_SANDBOX_MAX_SELECTOR_HOOK_V1"
+      },
+      {
+        "line": 111,
+        "text": "self.method_nodes.extend("
+      },
+      {
+        "line": 114,
+        "text": "self.deep_relations.extend("
+      },
+      {
+        "line": 120,
+        "text": "self.depth_profiles = {"
+      },
+      {
+        "line": 121,
+        "text": "**dict(self.depth_profiles),"
+      },
+      {
+        "line": 125,
+        "text": "# MILK_MULTIMODAL_EVENT_FUSION_MAX_SELECTOR_V1"
+      },
+      {
+        "line": 127,
+        "text": "self.method_nodes.extend("
+      },
+      {
+        "line": 130,
+        "text": "self.deep_relations.extend("
+      },
+      {
+        "line": 136,
+        "text": "self.depth_profiles = {"
+      },
+      {
+        "line": 137,
+        "text": "**dict(self.depth_profiles),"
+      },
+      {
+        "line": 141,
+        "text": "# MILK_RELATIONAL_CREATION_IMAGE_TIME_SELECTOR_V1"
+      },
+      {
+        "line": 143,
+        "text": "self.method_nodes.extend("
+      },
+      {
+        "line": 146,
+        "text": "self.deep_relations.extend("
+      },
+      {
+        "line": 152,
+        "text": "self.depth_profiles = {"
+      },
+      {
+        "line": 153,
+        "text": "**dict(self.depth_profiles),"
+      },
+      {
+        "line": 157,
+        "text": "# MILK_VISUAL_PERCEPTION_DEEP_SEMANTIC_SELECTOR_V1"
+      },
+      {
+        "line": 159,
+        "text": "self.method_nodes.extend("
+      },
+      {
+        "line": 162,
+        "text": "self.deep_relations.extend("
+      },
+      {
+        "line": 168,
+        "text": "self.depth_profiles = {"
+      },
+      {
+        "line": 169,
+        "text": "**dict(self.depth_profiles),"
+      },
+      {
+        "line": 173,
+        "text": "# MILK_SONIC_TOTAL_ART_SEMANTIC_SELECTOR_V1"
+      },
+      {
+        "line": 175,
+        "text": "self.method_nodes.extend("
+      },
+      {
+        "line": 178,
+        "text": "self.deep_relations.extend("
+      },
+      {
+        "line": 184,
+        "text": "self.depth_profiles = {"
+      },
+      {
+        "line": 185,
+        "text": "**dict(self.depth_profiles),"
+      },
+      {
+        "line": 198,
+        "text": "def _tokens(cls, value: Any) -> set[str]:"
+      },
+      {
+        "line": 205,
+        "text": "def _expanded_tokens(cls, text: Any) -> set[str]:"
+      },
+      {
+        "line": 206,
+        "text": "base = cls._tokens(text)"
+      },
+      {
+        "line": 208,
+        "text": "for token in list(base):"
+      },
+      {
+        "line": 209,
+        "text": "expanded |= CONCEPT_BRIDGE.get(token, set())"
+      },
+      {
+        "line": 227,
+        "text": "return [SemanticReasoningSelectorMax._plain(x) for x in obj]"
+      },
+      {
+        "line": 235,
+        "text": "\"activation_context\",\"lexical_overlap\",\"cosmicoxes_grammar\","
+      },
+      {
+        "line": 246,
+        "text": "out[name] = SemanticReasoningSelectorMax._plain("
+      },
+      {
+        "line": 266,
+        "text": "m = re.fullmatch(r\"RULE\\s+(\\d+)\", line, flags=re.I)"
+      },
+      {
+        "line": 287,
+        "text": "return self.runtime.epistemic_fabric_max.select_domains(question)"
+      },
+      {
+        "line": 292,
+        "text": "def _query_semantics(self, question: str):"
+      },
+      {
+        "line": 293,
+        "text": "tokens = self._expanded_tokens(question)"
+      },
+      {
+        "line": 297,
+        "text": "tokens |= DOMAIN_EXPANSION.get(domain, set())"
+      },
+      {
+        "line": 298,
+        "text": "return tokens, domains"
+      },
+      {
+        "line": 301,
+        "text": "def _field_tokens(cls, value: Any) -> set[str]:"
+      },
+      {
+        "line": 307,
+        "text": "return cls._expanded_tokens(value)"
+      },
+      {
+        "line": 312,
+        "text": "def select_methods(self, question: str, limit: int = 8):"
+      },
+      {
+        "line": 313,
+        "text": "qt, domains = self._query_semantics(question)"
+      },
+      {
+        "line": 316,
+        "text": "for item in self.method_nodes:"
+      },
+      {
+        "line": 318,
+        "text": "label_t = self._field_tokens(item.get(\"label\"))"
+      },
+      {
+        "line": 319,
+        "text": "operation_t = self._field_tokens("
+      },
+      {
+        "line": 322,
+        "text": "modality_t = self._field_tokens(item.get(\"modality\"))"
+      },
+      {
+        "line": 323,
+        "text": "type_t = self._field_tokens(item.get(\"type\"))"
+      },
+      {
+        "line": 324,
+        "text": "other_t = self._field_tokens({"
+      },
+      {
+        "line": 335,
+        "text": "score = ("
+      },
+      {
+        "line": 342,
+        "text": "if score <= 0:"
+      },
+      {
+        "line": 347,
+        "text": "\"selection_id\": self._stable_id(\"METHOD_SELECTION\", node_id),"
+      },
+      {
+        "line": 353,
+        "text": "\"score\": score,"
+      },
+      {
+        "line": 355,
+        "text": "\"matched\": {"
+      },
+      {
+        "line": 362,
+        "text": "\"selection_reason\": \"semantic compatibility across operation/label/modality/domain\","
+      },
+      {
+        "line": 367,
+        "text": "\"semantic_source\": \"milk_ai.method_repertoire.curatorial_method_nodes\","
+      },
+      {
+        "line": 373,
+        "text": "rows, key=lambda x: (-x[\"score\"], x[\"method_id\"])"
+      },
+      {
+        "line": 376,
+        "text": "def select_deep_relations("
+      },
+      {
+        "line": 379,
+        "text": "selected_methods: list[dict] | None = None,"
+      },
+      {
+        "line": 382,
+        "text": "qt, domains = self._query_semantics(question)"
+      },
+      {
+        "line": 384,
+        "text": "x.get(\"method_id\") for x in (selected_methods or [])"
+      },
+      {
+        "line": 389,
+        "text": "for rel in self.deep_relations:"
+      },
+      {
+        "line": 394,
+        "text": "\"activation_context\": self._field_tokens(data.get(\"activation_context\")),"
+      },
+      {
+        "line": 395,
+        "text": "\"basis_axes\": self._field_tokens(data.get(\"basis_axes\")),"
+      },
+      {
+        "line": 396,
+        "text": "\"relation_type\": self._field_tokens(data.get(\"relation_type\")),"
+      },
+      {
+        "line": 397,
+        "text": "\"bridge_explanation\": self._field_tokens(data.get(\"bridge_explanation\")),"
+      },
+      {
+        "line": 398,
+        "text": "\"productive_tension\": self._field_tokens(data.get(\"productive_tension\")),"
+      },
+      {
+        "line": 399,
+        "text": "\"non_equivalence\": self._field_tokens(data.get(\"non_equivalence\")),"
+      },
+      {
+        "line": 400,
+        "text": "\"source_nodes\": self._field_tokens(data.get(\"source_nodes\")),"
+      },
+      {
+        "line": 401,
+        "text": "\"target_nodes\": self._field_tokens(data.get(\"target_nodes\")),"
+      },
+      {
+        "line": 404,
+        "text": "score = ("
+      },
+      {
+        "line": 405,
+        "text": "9*len(hits[\"activation_context\"])"
+      },
+      {
+        "line": 420,
+        "text": "score += 12*len(method_endpoint_hits)"
+      },
+      {
+        "line": 422,
+        "text": "if score <= 0:"
+      },
+      {
+        "line": 426,
+        "text": "\"selection_id\": self._stable_id(\"DEEP_RELATION_SELECTION\", rel_id),"
+      },
+      {
+        "line": 429,
+        "text": "\"score\": score,"
+      },
+      {
+        "line": 433,
+        "text": "\"activation_context\": data.get(\"activation_context\"),"
+      },
+      {
+        "line": 444,
+        "text": "\"matched\": {"
+      },
+      {
+        "line": 447,
+        "text": "\"selection_reason\": \"semantic compatibility with activation context/axes/tension plus selected-method endpoint overlap\","
+      },
+      {
+        "line": 449,
+        "text": "\"semantic_source\": \"milk_ai.deep_relations.DEEP_RELATIONS\","
+      },
+      {
+        "line": 455,
+        "text": "rows, key=lambda x: (-x[\"score\"], x[\"relation_id\"])"
+      },
+      {
+        "line": 458,
+        "text": "def select_depth_profiles("
+      },
+      {
+        "line": 461,
+        "text": "selected_methods: list[dict] | None = None,"
+      },
+      {
+        "line": 464,
+        "text": "qt, domains = self._query_semantics(question)"
+      },
+      {
+        "line": 466,
+        "text": "x.get(\"method_id\") for x in (selected_methods or [])"
+      },
+      {
+        "line": 470,
+        "text": "if isinstance(self.depth_profiles, dict):"
+      },
+      {
+        "line": 471,
+        "text": "iterable = list(self.depth_profiles.items())"
+      },
+      {
+        "line": 474,
+        "text": "iterable = [(str(i), x) for i, x in enumerate(self.depth_profiles)]"
+      },
+      {
+        "line": 482,
+        "text": "\"nucleus\": self._field_tokens(data.get(\"conceptual_nucleus\")),"
+      },
+      {
+        "line": 483,
+        "text": "\"definition\": self._field_tokens(data.get(\"extended_definition\")),"
+      },
+      {
+        "line": 484,
+        "text": "\"axes\": self._field_tokens(data.get(\"axes\")),"
+      },
+      {
+        "line": 485,
+        "text": "\"changes\": self._field_tokens(data.get(\"what_it_changes\")),"
+      },
+      {
+        "line": 486,
+        "text": "\"resists\": self._field_tokens(data.get(\"what_it_resists\")),"
+      },
+      {
+        "line": 487,
+        "text": "\"not\": self._field_tokens(data.get(\"what_it_is_not\")),"
+      },
+      {
+        "line": 488,
+        "text": "\"neighbors\": self._field_tokens(data.get(\"conceptual_neighbors\")),"
+      },
+      {
+        "line": 491,
+        "text": "score = ("
+      },
+      {
+        "line": 503,
+        "text": "score += 8*len(neighbors & method_ids)"
+      },
+      {
+        "line": 505,
+        "text": "if score <= 0:"
+      },
+      {
+        "line": 509,
+        "text": "\"selection_id\": self._stable_id(\"DEPTH_PROFILE_SELECTION\", str(key)),"
+      },
+      {
+        "line": 511,
+        "text": "\"score\": score,"
+      },
+      {
+        "line": 522,
+        "text": "\"matched\": {k: sorted(v) for k, v in hits.items() if v},"
+      },
+      {
+        "line": 523,
+        "text": "\"selection_reason\": \"semantic compatibility with profile nucleus/axes/definition\","
+      },
+      {
+        "line": 525,
+        "text": "\"semantic_source\": \"milk_ai.depth_registry.DEPTH_PROFILES\","
+      },
+      {
+        "line": 531,
+        "text": "rows, key=lambda x: (-x[\"score\"], x[\"profile_key\"])"
+      },
+      {
+        "line": 534,
+        "text": "def select_rules(self, question: str, limit: int = 12):"
+      },
+      {
+        "line": 535,
+        "text": "qt, domains = self._query_semantics(question)"
+      },
+      {
+        "line": 539,
+        "text": "rt = self._field_tokens(rule[\"text\"])"
+      },
+      {
+        "line": 542,
+        "text": "score = 100 if always else 5*len(hits)"
+      },
+      {
+        "line": 544,
+        "text": "# Contextual conceptual triggers for rules whose wording is English."
+      },
+      {
+        "line": 568,
+        "text": "contextual = qt & triggers.get(rid, set())"
+      },
+      {
+        "line": 569,
+        "text": "score += 6*len(contextual)"
+      },
+      {
+        "line": 571,
+        "text": "if score <= 0:"
+      },
+      {
+        "line": 577,
+        "text": "\"score\": score,"
+      },
+      {
+        "line": 579,
+        "text": "\"matched_terms\": sorted(hits | contextual),"
+      },
+      {
+        "line": 580,
+        "text": "\"selection_reason\": ("
+      },
+      {
+        "line": 591,
+        "text": "rows.sort(key=lambda x: (-x[\"score\"], x[\"rule_id\"]))"
+      },
+      {
+        "line": 592,
+        "text": "# Guarantee all core rules even if contextual results fill the limit."
+      },
+      {
+        "line": 594,
+        "text": "contextual = [x for x in rows if not x[\"always_on\"]]"
+      },
+      {
+        "line": 595,
+        "text": "selected = core + contextual[:max(0, limit-len(core))]"
+      },
+      {
+        "line": 596,
+        "text": "return selected"
+      },
+      {
+        "line": 598,
+        "text": "def select(self, question: str) -> dict[str, Any]:"
+      },
+      {
+        "line": 604,
+        "text": "qt, domains = self._query_semantics(question)"
+      },
+      {
+        "line": 605,
+        "text": "methods = self.select_methods(question)"
+      },
+      {
+        "line": 606,
+        "text": "deep = self.select_deep_relations(question, methods)"
+      },
+      {
+        "line": 607,
+        "text": "profiles = self.select_depth_profiles(question, methods)"
+      },
+      {
+        "line": 608,
+        "text": "rules = self.select_rules(question)"
+      },
+      {
+        "line": 619,
+        "text": "\"kind\": \"DEEP_REASONING_RULE_SELECTED\","
+      },
+      {
+        "line": 621,
+        "text": "\"reason\": r[\"selection_reason\"],"
+      },
+      {
+        "line": 626,
+        "text": "\"kind\": \"METHOD_SELECTED\","
+      },
+      {
+        "line": 628,
+        "text": "\"reason\": m[\"selection_reason\"],"
+      },
+      {
+        "line": 633,
+        "text": "\"kind\": \"DEEP_RELATION_SELECTED\","
+      },
+      {
+        "line": 635,
+        "text": "\"reason\": d[\"selection_reason\"],"
+      },
+      {
+        "line": 640,
+        "text": "\"kind\": \"DEPTH_PROFILE_SELECTED\","
+      },
+      {
+        "line": 642,
+        "text": "\"reason\": p[\"selection_reason\"],"
+      },
+      {
+        "line": 647,
+        "text": "unknowns.append(\"no_semantic_method_selected\")"
+      },
+      {
+        "line": 649,
+        "text": "unknowns.append(\"no_semantic_deep_relation_selected\")"
+      },
+      {
+        "line": 652,
+        "text": "\"schema\": \"milk.semantic_reasoning_selector.context.v1\","
+      },
+      {
+        "line": 654,
+        "text": "\"query_domains\": domains,"
+      },
+      {
+        "line": 655,
+        "text": "\"expanded_query_terms\": sorted(qt)[:150],"
+      },
+      {
+        "line": 657,
+        "text": "\"method_nodes\": len(self.method_nodes),"
+      },
+      {
+        "line": 659,
+        "text": "\"deep_relations\": len(self.deep_relations),"
+      },
+      {
+        "line": 660,
+        "text": "\"depth_profiles\": ("
+      },
+      {
+        "line": 661,
+        "text": "len(self.depth_profiles)"
+      },
+      {
+        "line": 662,
+        "text": "if hasattr(self.depth_profiles, \"__len__\") else None"
+      },
+      {
+        "line": 670,
+        "text": "\"selected\": {"
+      },
+      {
+        "line": 673,
+        "text": "\"deep_relations\": deep,"
+      },
+      {
+        "line": 674,
+        "text": "\"depth_profiles\": profiles,"
+      },
+      {
+        "line": 676,
+        "text": "\"planner_directives\": {"
+      },
+      {
+        "line": 677,
+        "text": "\"selected_method_ids\": [x[\"method_id\"] for x in methods],"
+      },
+      {
+        "line": 678,
+        "text": "\"selected_deep_relation_ids\": [x[\"relation_id\"] for x in deep],"
+      },
+      {
+        "line": 679,
+        "text": "\"selected_depth_profile_keys\": [x[\"profile_key\"] for x in profiles],"
+      },
+      {
+        "line": 680,
+        "text": "\"selected_rule_ids\": [x[\"rule_id\"] for x in rules],"
+      },
+      {
+        "line": 691,
+        "text": "\"mutated_by_selector\": graph_before != graph_after,"
+      }
+    ]
+  },
+  "inventory": {
+    "methods": 140,
+    "families": {
+      "method": 34,
+      "work": 11,
+      "device": 4,
+      "temporal": 7,
+      "sound": 7,
+      "listening": 3,
+      "milk": 2,
+      "neuro": 2,
+      "reading": 5,
+      "zine": 2,
+      "seed": 5,
+      "complexity": 13,
+      "fusion": 12,
+      "cross": 13,
+      "visual": 20
+    },
+    "field_coverage": {
+      "id": 140,
+      "label": 140,
+      "type": 140,
+      "operation": 140,
+      "modality": 140,
+      "source_pointer": 140,
+      "epistemic_status": 140,
+      "author": 99,
+      "phase": 7,
+      "note": 7,
+      "antecedent": 3,
+      "orcid": 2,
+      "publication_year": 1,
+      "venue": 1,
+      "current_validation_required": 1,
+      "source_type": 1,
+      "external_attributions": 1,
+      "derived_from": 1,
+      "scientific_guardrail": 66
+    },
+    "deep_relations": 273,
+    "depth_profiles": 251,
+    "methods_with_depth_profile": 83,
+    "methods_without_depth_profile": 57,
+    "method_ids_without_depth_profile": [
+      "device:corpo_performatico",
+      "device:escuta_sonora",
+      "device:mapping_territorial",
+      "device:memoria_oral",
+      "listening:reduced",
+      "method:adorno",
+      "method:beckett",
+      "method:chaos_complexity",
+      "method:geracao_mimeografo",
+      "method:gluckman",
+      "method:guattari",
+      "method:habermas",
+      "method:husserl",
+      "method:ionesco",
+      "method:marcuse",
+      "method:mauss",
+      "method:mead",
+      "method:oral_traditions",
+      "method:plínio_marcos",
+      "method:poesia_concreta",
+      "method:schaeffer",
+      "method:toponymy",
+      "method:wabi_sabi",
+      "neuro:dopaminergic_response",
+      "neuro:reward_prediction_error",
+      "reading:bottom_up",
+      "reading:linguistic_levels",
+      "reading:scliar_2013",
+      "reading:top_down",
+      "reading:working_memory",
+      "seed:eu_lembrei",
+      "seed:eu_ri",
+      "seed:juntos_sempre",
+      "seed:um_abraco",
+      "seed:vem_me_reencontrar",
+      "sound:acousmatic_reduction",
+      "sound:comprendre",
+      "sound:ecouter",
+      "sound:entendre",
+      "sound:ouir",
+      "sound:sound_object",
+      "temporal:expectation",
+      "temporal:melody_continuity",
+      "temporal:surprise",
+      "temporal:temporal_object",
+      "work:arteria",
+      "work:cosmic_flow",
+      "work:dado_100lado",
+      "work:falarte",
+      "work:fuco",
+      "work:galeria_diletante",
+      "work:nos",
+      "work:ode_ao_possivel",
+      "work:reizinho_sainha",
+      "work:remetente_ausente",
+      "zine:identity_revisable",
+      "zine:verdade_outra_tribo"
+    ]
+  },
+  "ecology": {
+    "zero_degree_methods": [
+      "device:corpo_performatico",
+      "method:adorno",
+      "method:bakhtin",
+      "method:bourdieu",
+      "method:chaos_complexity",
+      "method:geracao_mimeografo",
+      "method:gluckman",
+      "method:guattari",
+      "method:habermas",
+      "method:ionesco",
+      "method:marcuse",
+      "method:mauss",
+      "method:mead",
+      "method:plínio_marcos",
+      "seed:eu_ri",
+      "seed:juntos_sempre",
+      "seed:um_abraco",
+      "sound:comprendre",
+      "sound:ouir",
+      "temporal:temporal_object",
+      "work:arteria",
+      "work:dado_100lado",
+      "work:fuco",
+      "work:galeria_diletante",
+      "work:nos",
+      "work:ode_ao_possivel",
+      "work:reizinho_sainha",
+      "work:remetente_ausente"
+    ],
+    "zero_degree_count": 28,
+    "missing_label": [],
+    "missing_operation": [],
+    "missing_guardrail": [
+      "device:corpo_performatico",
+      "device:escuta_sonora",
+      "device:mapping_territorial",
+      "device:memoria_oral",
+      "listening:causal",
+      "listening:reduced",
+      "listening:semantic",
+      "method:adorno",
+      "method:bakhtin",
+      "method:beckett",
+      "method:boal",
+      "method:bourdieu",
+      "method:camus",
+      "method:chaos_complexity",
+      "method:deleuze",
+      "method:foucault",
+      "method:freire",
+      "method:geracao_mimeografo",
+      "method:gluckman",
+      "method:guattari",
+      "method:habermas",
+      "method:husserl",
+      "method:ionesco",
+      "method:marcuse",
+      "method:mauss",
+      "method:mead",
+      "method:oral_traditions",
+      "method:plínio_marcos",
+      "method:poesia_concreta",
+      "method:schaeffer",
+      "method:schafer",
+      "method:toponymy",
+      "method:wabi_sabi",
+      "milk:dopafania",
+      "milk:escuta_identitaria",
+      "neuro:dopaminergic_response",
+      "neuro:reward_prediction_error",
+      "reading:bottom_up",
+      "reading:linguistic_levels",
+      "reading:scliar_2013",
+      "reading:top_down",
+      "reading:working_memory",
+      "seed:eu_lembrei",
+      "seed:eu_ri",
+      "seed:juntos_sempre",
+      "seed:um_abraco",
+      "seed:vem_me_reencontrar",
+      "sound:acousmatic_reduction",
+      "sound:comprendre",
+      "sound:ecouter",
+      "sound:entendre",
+      "sound:ouir",
+      "sound:reduced_listening",
+      "sound:sound_object",
+      "temporal:expectation",
+      "temporal:melody_continuity",
+      "temporal:primal_impression",
+      "temporal:protention",
+      "temporal:retention",
+      "temporal:surprise",
+      "temporal:temporal_object",
+      "work:arteria",
+      "work:cosmic_flow",
+      "work:dado_100lado",
+      "work:falarte",
+      "work:fuco",
+      "work:galeria_diletante",
+      "work:nos",
+      "work:ode_ao_possivel",
+      "work:palavra_ritual",
+      "work:reizinho_sainha",
+      "work:remetente_ausente",
+      "zine:identity_revisable",
+      "zine:verdade_outra_tribo"
+    ],
+    "methods": [
+      {
+        "id": "method:schafer",
+        "family": "method",
+        "degree": 6,
+        "outgoing": 3,
+        "incoming": 3,
+        "neighbor_families": {
+          "work": 1,
+          "device": 1,
+          "milk": 1,
+          "sound": 1,
+          "person": 1,
+          "method": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "method:schaeffer",
+        "family": "method",
+        "degree": 1,
+        "outgoing": 1,
+        "incoming": 0,
+        "neighbor_families": {
+          "work": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "method:husserl",
+        "family": "method",
+        "degree": 1,
+        "outgoing": 0,
+        "incoming": 1,
+        "neighbor_families": {
+          "visual": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "method:boal",
+        "family": "method",
+        "degree": 1,
+        "outgoing": 1,
+        "incoming": 0,
+        "neighbor_families": {
+          "work": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "method:freire",
+        "family": "method",
+        "degree": 3,
+        "outgoing": 2,
+        "incoming": 1,
+        "neighbor_families": {
+          "work": 1,
+          "device": 1,
+          "person": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "method:beckett",
+        "family": "method",
+        "degree": 1,
+        "outgoing": 1,
+        "incoming": 0,
+        "neighbor_families": {
+          "work": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "method:ionesco",
+        "family": "method",
+        "degree": 0,
+        "outgoing": 0,
+        "incoming": 0,
+        "neighbor_families": {},
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "method:camus",
+        "family": "method",
+        "degree": 1,
+        "outgoing": 1,
+        "incoming": 0,
+        "neighbor_families": {
+          "clown": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "method:deleuze",
+        "family": "method",
+        "degree": 1,
+        "outgoing": 1,
+        "incoming": 0,
+        "neighbor_families": {
+          "work": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "method:guattari",
+        "family": "method",
+        "degree": 0,
+        "outgoing": 0,
+        "incoming": 0,
+        "neighbor_families": {},
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "method:bakhtin",
+        "family": "method",
+        "degree": 0,
+        "outgoing": 0,
+        "incoming": 0,
+        "neighbor_families": {},
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "method:bourdieu",
+        "family": "method",
+        "degree": 0,
+        "outgoing": 0,
+        "incoming": 0,
+        "neighbor_families": {},
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "method:foucault",
+        "family": "method",
+        "degree": 1,
+        "outgoing": 0,
+        "incoming": 1,
+        "neighbor_families": {
+          "zine": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "method:adorno",
+        "family": "method",
+        "degree": 0,
+        "outgoing": 0,
+        "incoming": 0,
+        "neighbor_families": {},
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "method:marcuse",
+        "family": "method",
+        "degree": 0,
+        "outgoing": 0,
+        "incoming": 0,
+        "neighbor_families": {},
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "method:habermas",
+        "family": "method",
+        "degree": 0,
+        "outgoing": 0,
+        "incoming": 0,
+        "neighbor_families": {},
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "method:mead",
+        "family": "method",
+        "degree": 0,
+        "outgoing": 0,
+        "incoming": 0,
+        "neighbor_families": {},
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "method:gluckman",
+        "family": "method",
+        "degree": 0,
+        "outgoing": 0,
+        "incoming": 0,
+        "neighbor_families": {},
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "method:mauss",
+        "family": "method",
+        "degree": 0,
+        "outgoing": 0,
+        "incoming": 0,
+        "neighbor_families": {},
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "method:plínio_marcos",
+        "family": "method",
+        "degree": 0,
+        "outgoing": 0,
+        "incoming": 0,
+        "neighbor_families": {},
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "method:poesia_concreta",
+        "family": "method",
+        "degree": 1,
+        "outgoing": 1,
+        "incoming": 0,
+        "neighbor_families": {
+          "work": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "method:geracao_mimeografo",
+        "family": "method",
+        "degree": 0,
+        "outgoing": 0,
+        "incoming": 0,
+        "neighbor_families": {},
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "method:wabi_sabi",
+        "family": "method",
+        "degree": 1,
+        "outgoing": 0,
+        "incoming": 1,
+        "neighbor_families": {
+          "method": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "method:chaos_complexity",
+        "family": "method",
+        "degree": 0,
+        "outgoing": 0,
+        "incoming": 0,
+        "neighbor_families": {},
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "method:toponymy",
+        "family": "method",
+        "degree": 2,
+        "outgoing": 2,
+        "incoming": 0,
+        "neighbor_families": {
+          "device": 1,
+          "milk": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "method:oral_traditions",
+        "family": "method",
+        "degree": 3,
+        "outgoing": 1,
+        "incoming": 2,
+        "neighbor_families": {
+          "device": 1,
+          "temporal": 1,
+          "milk": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "work:falarte",
+        "family": "work",
+        "degree": 2,
+        "outgoing": 0,
+        "incoming": 2,
+        "neighbor_families": {
+          "method": 2
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "work:cosmic_flow",
+        "family": "work",
+        "degree": 3,
+        "outgoing": 0,
+        "incoming": 3,
+        "neighbor_families": {
+          "method": 3
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "work:dado_100lado",
+        "family": "work",
+        "degree": 0,
+        "outgoing": 0,
+        "incoming": 0,
+        "neighbor_families": {},
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "work:galeria_diletante",
+        "family": "work",
+        "degree": 0,
+        "outgoing": 0,
+        "incoming": 0,
+        "neighbor_families": {},
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "work:fuco",
+        "family": "work",
+        "degree": 0,
+        "outgoing": 0,
+        "incoming": 0,
+        "neighbor_families": {},
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "work:reizinho_sainha",
+        "family": "work",
+        "degree": 0,
+        "outgoing": 0,
+        "incoming": 0,
+        "neighbor_families": {},
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "work:remetente_ausente",
+        "family": "work",
+        "degree": 0,
+        "outgoing": 0,
+        "incoming": 0,
+        "neighbor_families": {},
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "work:nos",
+        "family": "work",
+        "degree": 0,
+        "outgoing": 0,
+        "incoming": 0,
+        "neighbor_families": {},
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "work:arteria",
+        "family": "work",
+        "degree": 0,
+        "outgoing": 0,
+        "incoming": 0,
+        "neighbor_families": {},
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "work:palavra_ritual",
+        "family": "work",
+        "degree": 5,
+        "outgoing": 2,
+        "incoming": 3,
+        "neighbor_families": {
+          "method": 2,
+          "listening": 1,
+          "milk": 1,
+          "visual": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "work:ode_ao_possivel",
+        "family": "work",
+        "degree": 0,
+        "outgoing": 0,
+        "incoming": 0,
+        "neighbor_families": {},
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "device:mapping_territorial",
+        "family": "device",
+        "degree": 3,
+        "outgoing": 0,
+        "incoming": 3,
+        "neighbor_families": {
+          "method": 2,
+          "person": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "device:escuta_sonora",
+        "family": "device",
+        "degree": 2,
+        "outgoing": 1,
+        "incoming": 1,
+        "neighbor_families": {
+          "method": 1,
+          "milk": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "device:corpo_performatico",
+        "family": "device",
+        "degree": 0,
+        "outgoing": 0,
+        "incoming": 0,
+        "neighbor_families": {},
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "device:memoria_oral",
+        "family": "device",
+        "degree": 1,
+        "outgoing": 0,
+        "incoming": 1,
+        "neighbor_families": {
+          "method": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "temporal:retention",
+        "family": "temporal",
+        "degree": 3,
+        "outgoing": 3,
+        "incoming": 0,
+        "neighbor_families": {
+          "temporal": 2,
+          "method": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "temporal:primal_impression",
+        "family": "temporal",
+        "degree": 2,
+        "outgoing": 1,
+        "incoming": 1,
+        "neighbor_families": {
+          "temporal": 2
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "temporal:protention",
+        "family": "temporal",
+        "degree": 9,
+        "outgoing": 4,
+        "incoming": 5,
+        "neighbor_families": {
+          "temporal": 3,
+          "milk": 1,
+          "seed": 1,
+          "method": 1,
+          "person": 1,
+          "cross": 1,
+          "concept": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "temporal:temporal_object",
+        "family": "temporal",
+        "degree": 0,
+        "outgoing": 0,
+        "incoming": 0,
+        "neighbor_families": {},
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "temporal:melody_continuity",
+        "family": "temporal",
+        "degree": 2,
+        "outgoing": 0,
+        "incoming": 2,
+        "neighbor_families": {
+          "temporal": 2
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "temporal:expectation",
+        "family": "temporal",
+        "degree": 2,
+        "outgoing": 1,
+        "incoming": 1,
+        "neighbor_families": {
+          "temporal": 2
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "temporal:surprise",
+        "family": "temporal",
+        "degree": 2,
+        "outgoing": 1,
+        "incoming": 1,
+        "neighbor_families": {
+          "temporal": 1,
+          "milk": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "sound:sound_object",
+        "family": "sound",
+        "degree": 1,
+        "outgoing": 0,
+        "incoming": 1,
+        "neighbor_families": {
+          "sound": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "sound:acousmatic_reduction",
+        "family": "sound",
+        "degree": 1,
+        "outgoing": 1,
+        "incoming": 0,
+        "neighbor_families": {
+          "sound": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "sound:reduced_listening",
+        "family": "sound",
+        "degree": 5,
+        "outgoing": 2,
+        "incoming": 3,
+        "neighbor_families": {
+          "sound": 2,
+          "listening": 1,
+          "method": 1,
+          "person": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "sound:ecouter",
+        "family": "sound",
+        "degree": 1,
+        "outgoing": 0,
+        "incoming": 1,
+        "neighbor_families": {
+          "listening": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "sound:ouir",
+        "family": "sound",
+        "degree": 0,
+        "outgoing": 0,
+        "incoming": 0,
+        "neighbor_families": {},
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "sound:entendre",
+        "family": "sound",
+        "degree": 1,
+        "outgoing": 0,
+        "incoming": 1,
+        "neighbor_families": {
+          "listening": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "sound:comprendre",
+        "family": "sound",
+        "degree": 0,
+        "outgoing": 0,
+        "incoming": 0,
+        "neighbor_families": {},
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "listening:causal",
+        "family": "listening",
+        "degree": 2,
+        "outgoing": 1,
+        "incoming": 1,
+        "neighbor_families": {
+          "sound": 1,
+          "milk": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "listening:semantic",
+        "family": "listening",
+        "degree": 2,
+        "outgoing": 1,
+        "incoming": 1,
+        "neighbor_families": {
+          "sound": 1,
+          "work": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "listening:reduced",
+        "family": "listening",
+        "degree": 1,
+        "outgoing": 1,
+        "incoming": 0,
+        "neighbor_families": {
+          "sound": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "milk:escuta_identitaria",
+        "family": "milk",
+        "degree": 9,
+        "outgoing": 3,
+        "incoming": 6,
+        "neighbor_families": {
+          "listening": 1,
+          "method": 5,
+          "device": 1,
+          "work": 1,
+          "seed": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "milk:dopafania",
+        "family": "milk",
+        "degree": 7,
+        "outgoing": 1,
+        "incoming": 6,
+        "neighbor_families": {
+          "temporal": 2,
+          "neuro": 1,
+          "visual": 1,
+          "cross": 2,
+          "concept": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "neuro:reward_prediction_error",
+        "family": "neuro",
+        "degree": 2,
+        "outgoing": 1,
+        "incoming": 1,
+        "neighbor_families": {
+          "milk": 1,
+          "neuro": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "neuro:dopaminergic_response",
+        "family": "neuro",
+        "degree": 1,
+        "outgoing": 0,
+        "incoming": 1,
+        "neighbor_families": {
+          "neuro": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "reading:scliar_2013",
+        "family": "reading",
+        "degree": 1,
+        "outgoing": 1,
+        "incoming": 0,
+        "neighbor_families": {
+          "reading": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "reading:linguistic_levels",
+        "family": "reading",
+        "degree": 4,
+        "outgoing": 0,
+        "incoming": 4,
+        "neighbor_families": {
+          "reading": 4
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "reading:bottom_up",
+        "family": "reading",
+        "degree": 1,
+        "outgoing": 1,
+        "incoming": 0,
+        "neighbor_families": {
+          "reading": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "reading:top_down",
+        "family": "reading",
+        "degree": 1,
+        "outgoing": 1,
+        "incoming": 0,
+        "neighbor_families": {
+          "reading": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "reading:working_memory",
+        "family": "reading",
+        "degree": 1,
+        "outgoing": 1,
+        "incoming": 0,
+        "neighbor_families": {
+          "reading": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "zine:verdade_outra_tribo",
+        "family": "zine",
+        "degree": 1,
+        "outgoing": 1,
+        "incoming": 0,
+        "neighbor_families": {
+          "zine": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "zine:identity_revisable",
+        "family": "zine",
+        "degree": 2,
+        "outgoing": 1,
+        "incoming": 1,
+        "neighbor_families": {
+          "zine": 1,
+          "method": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "seed:eu_lembrei",
+        "family": "seed",
+        "degree": 1,
+        "outgoing": 1,
+        "incoming": 0,
+        "neighbor_families": {
+          "milk": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "seed:juntos_sempre",
+        "family": "seed",
+        "degree": 0,
+        "outgoing": 0,
+        "incoming": 0,
+        "neighbor_families": {},
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "seed:eu_ri",
+        "family": "seed",
+        "degree": 0,
+        "outgoing": 0,
+        "incoming": 0,
+        "neighbor_families": {},
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "seed:vem_me_reencontrar",
+        "family": "seed",
+        "degree": 1,
+        "outgoing": 1,
+        "incoming": 0,
+        "neighbor_families": {
+          "temporal": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "seed:um_abraco",
+        "family": "seed",
+        "degree": 0,
+        "outgoing": 0,
+        "incoming": 0,
+        "neighbor_families": {},
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": false
+      },
+      {
+        "id": "complexity:method:sandbox_model_builder",
+        "family": "complexity",
+        "degree": 4,
+        "outgoing": 4,
+        "incoming": 0,
+        "neighbor_families": {
+          "complexity": 4
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "complexity:method:scenario_envelope",
+        "family": "complexity",
+        "degree": 4,
+        "outgoing": 4,
+        "incoming": 0,
+        "neighbor_families": {
+          "complexity": 3,
+          "cross": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "complexity:method:scenario_comparator",
+        "family": "complexity",
+        "degree": 1,
+        "outgoing": 1,
+        "incoming": 0,
+        "neighbor_families": {
+          "complexity": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "complexity:method:observer_gate",
+        "family": "complexity",
+        "degree": 2,
+        "outgoing": 2,
+        "incoming": 0,
+        "neighbor_families": {
+          "complexity": 2
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "complexity:method:polyphonic_complexity_gate",
+        "family": "complexity",
+        "degree": 2,
+        "outgoing": 2,
+        "incoming": 0,
+        "neighbor_families": {
+          "complexity": 2
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "complexity:method:delay_uncertainty_gate",
+        "family": "complexity",
+        "degree": 1,
+        "outgoing": 1,
+        "incoming": 0,
+        "neighbor_families": {
+          "complexity": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "complexity:method:feedback_hypothesis_gate",
+        "family": "complexity",
+        "degree": 1,
+        "outgoing": 1,
+        "incoming": 0,
+        "neighbor_families": {
+          "complexity": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "complexity:method:multimodal_evidence_bridge",
+        "family": "complexity",
+        "degree": 2,
+        "outgoing": 2,
+        "incoming": 0,
+        "neighbor_families": {
+          "complexity": 1,
+          "fusion": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "complexity:method:territorial_hypothesis_builder",
+        "family": "complexity",
+        "degree": 5,
+        "outgoing": 5,
+        "incoming": 0,
+        "neighbor_families": {
+          "complexity": 4,
+          "cross": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "complexity:method:improbable_relation_lab",
+        "family": "complexity",
+        "degree": 3,
+        "outgoing": 3,
+        "incoming": 0,
+        "neighbor_families": {
+          "complexity": 2,
+          "cross": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "complexity:method:epistemic_scenario_trace",
+        "family": "complexity",
+        "degree": 3,
+        "outgoing": 3,
+        "incoming": 0,
+        "neighbor_families": {
+          "complexity": 2,
+          "fusion": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "complexity:method:friction_registry",
+        "family": "complexity",
+        "degree": 2,
+        "outgoing": 1,
+        "incoming": 1,
+        "neighbor_families": {
+          "complexity": 1,
+          "visual": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "complexity:method:human_scenario_gate",
+        "family": "complexity",
+        "degree": 3,
+        "outgoing": 3,
+        "incoming": 0,
+        "neighbor_families": {
+          "complexity": 2,
+          "fusion": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "fusion:method:multimodal_event_fusion_max",
+        "family": "fusion",
+        "degree": 8,
+        "outgoing": 7,
+        "incoming": 1,
+        "neighbor_families": {
+          "fusion": 4,
+          "method": 1,
+          "visual": 1,
+          "cross": 1,
+          "complexity": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "fusion:method:modality_sovereignty_gate",
+        "family": "fusion",
+        "degree": 1,
+        "outgoing": 1,
+        "incoming": 0,
+        "neighbor_families": {
+          "fusion": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "fusion:method:crossmodal_relation_gate",
+        "family": "fusion",
+        "degree": 4,
+        "outgoing": 4,
+        "incoming": 0,
+        "neighbor_families": {
+          "fusion": 3,
+          "cross": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "fusion:method:queryable_context_fusion",
+        "family": "fusion",
+        "degree": 1,
+        "outgoing": 1,
+        "incoming": 0,
+        "neighbor_families": {
+          "fusion": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "fusion:method:native_m07_delegate",
+        "family": "fusion",
+        "degree": 2,
+        "outgoing": 2,
+        "incoming": 0,
+        "neighbor_families": {
+          "fusion": 2
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "fusion:method:epistemic_trace_fusion",
+        "family": "fusion",
+        "degree": 3,
+        "outgoing": 2,
+        "incoming": 1,
+        "neighbor_families": {
+          "fusion": 2,
+          "complexity": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "fusion:method:sonic_visual_constellation",
+        "family": "fusion",
+        "degree": 3,
+        "outgoing": 3,
+        "incoming": 0,
+        "neighbor_families": {
+          "fusion": 1,
+          "method": 1,
+          "visual": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "fusion:method:temporal_reverberant_fusion",
+        "family": "fusion",
+        "degree": 4,
+        "outgoing": 4,
+        "incoming": 0,
+        "neighbor_families": {
+          "fusion": 1,
+          "concept": 1,
+          "visual": 1,
+          "cross": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "fusion:method:event_signal_fusion",
+        "family": "fusion",
+        "degree": 3,
+        "outgoing": 3,
+        "incoming": 0,
+        "neighbor_families": {
+          "fusion": 1,
+          "cross": 1,
+          "concept": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "fusion:method:multimodal_memory_ledger",
+        "family": "fusion",
+        "degree": 3,
+        "outgoing": 3,
+        "incoming": 0,
+        "neighbor_families": {
+          "fusion": 1,
+          "visual": 1,
+          "cross": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "fusion:method:multimodal_counterfactual_opening",
+        "family": "fusion",
+        "degree": 3,
+        "outgoing": 3,
+        "incoming": 0,
+        "neighbor_families": {
+          "fusion": 1,
+          "cross": 2
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "fusion:method:human_punctum_testimony_gate",
+        "family": "fusion",
+        "degree": 2,
+        "outgoing": 2,
+        "incoming": 0,
+        "neighbor_families": {
+          "fusion": 1,
+          "visual": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "cross:method:bell_relationality",
+        "family": "cross",
+        "degree": 2,
+        "outgoing": 2,
+        "incoming": 0,
+        "neighbor_families": {
+          "cross": 2
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "cross:method:war_witness_nonromantic",
+        "family": "cross",
+        "degree": 2,
+        "outgoing": 2,
+        "incoming": 0,
+        "neighbor_families": {
+          "cross": 2
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "cross:method:dorian_temporal_portrait",
+        "family": "cross",
+        "degree": 5,
+        "outgoing": 5,
+        "incoming": 0,
+        "neighbor_families": {
+          "cross": 4,
+          "visual": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "cross:method:steiner_grammar_creation",
+        "family": "cross",
+        "degree": 6,
+        "outgoing": 5,
+        "incoming": 1,
+        "neighbor_families": {
+          "cross": 6
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "cross:method:milk_counterfactual_opening",
+        "family": "cross",
+        "degree": 4,
+        "outgoing": 2,
+        "incoming": 2,
+        "neighbor_families": {
+          "cross": 1,
+          "concept": 1,
+          "fusion": 1,
+          "complexity": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "cross:method:jardi_visual_rhetoric",
+        "family": "cross",
+        "degree": 18,
+        "outgoing": 17,
+        "incoming": 1,
+        "neighbor_families": {
+          "cross": 15,
+          "visual": 3
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "cross:method:hcb_imaginaire_nature",
+        "family": "cross",
+        "degree": 3,
+        "outgoing": 3,
+        "incoming": 0,
+        "neighbor_families": {
+          "cross": 3
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "cross:method:hcb_moment_configuration",
+        "family": "cross",
+        "degree": 4,
+        "outgoing": 3,
+        "incoming": 1,
+        "neighbor_families": {
+          "cross": 4
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "cross:method:milk_relational_signal_event",
+        "family": "cross",
+        "degree": 3,
+        "outgoing": 2,
+        "incoming": 1,
+        "neighbor_families": {
+          "cross": 2,
+          "fusion": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "cross:method:milk_temporal_image_ledger",
+        "family": "cross",
+        "degree": 2,
+        "outgoing": 1,
+        "incoming": 1,
+        "neighbor_families": {
+          "cross": 1,
+          "fusion": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "cross:method:milk_creation_possibility_gate",
+        "family": "cross",
+        "degree": 2,
+        "outgoing": 2,
+        "incoming": 0,
+        "neighbor_families": {
+          "cross": 2
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "cross:method:milk_visual_rhetoric_candidate_gate",
+        "family": "cross",
+        "degree": 3,
+        "outgoing": 2,
+        "incoming": 1,
+        "neighbor_families": {
+          "cross": 2,
+          "fusion": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "cross:method:milk_moment_configuration",
+        "family": "cross",
+        "degree": 3,
+        "outgoing": 2,
+        "incoming": 1,
+        "neighbor_families": {
+          "cross": 2,
+          "fusion": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "visual:method:melo_castro_limit_things",
+        "family": "visual",
+        "degree": 1,
+        "outgoing": 1,
+        "incoming": 0,
+        "neighbor_families": {
+          "visual": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "visual:method:melo_castro_videopoetry",
+        "family": "visual",
+        "degree": 5,
+        "outgoing": 3,
+        "incoming": 2,
+        "neighbor_families": {
+          "visual": 3,
+          "work": 1,
+          "fusion": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "visual:method:kunzru_antiessentialist_surface",
+        "family": "visual",
+        "degree": 3,
+        "outgoing": 2,
+        "incoming": 1,
+        "neighbor_families": {
+          "visual": 2,
+          "cross": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "visual:method:kundera_counterarchive_memory",
+        "family": "visual",
+        "degree": 3,
+        "outgoing": 2,
+        "incoming": 1,
+        "neighbor_families": {
+          "visual": 3
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "visual:method:phenomenological_suspension",
+        "family": "visual",
+        "degree": 5,
+        "outgoing": 5,
+        "incoming": 0,
+        "neighbor_families": {
+          "visual": 4,
+          "method": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "visual:method:merleau_embodied_vision",
+        "family": "visual",
+        "degree": 4,
+        "outgoing": 3,
+        "incoming": 1,
+        "neighbor_families": {
+          "visual": 2,
+          "method": 1,
+          "complexity": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "visual:method:flusser_apparatus_audit",
+        "family": "visual",
+        "degree": 3,
+        "outgoing": 3,
+        "incoming": 0,
+        "neighbor_families": {
+          "visual": 3
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "visual:method:warburg_mnemosyne_constellation",
+        "family": "visual",
+        "degree": 4,
+        "outgoing": 3,
+        "incoming": 1,
+        "neighbor_families": {
+          "visual": 4
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "visual:method:didi_open_image",
+        "family": "visual",
+        "degree": 8,
+        "outgoing": 5,
+        "incoming": 3,
+        "neighbor_families": {
+          "visual": 3,
+          "method": 1,
+          "concept": 1,
+          "cross": 2,
+          "complexity": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "visual:method:barthes_studium_punctum",
+        "family": "visual",
+        "degree": 3,
+        "outgoing": 3,
+        "incoming": 0,
+        "neighbor_families": {
+          "visual": 3
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "visual:method:gibson_ecological_vision",
+        "family": "visual",
+        "degree": 4,
+        "outgoing": 4,
+        "incoming": 0,
+        "neighbor_families": {
+          "visual": 4
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "visual:method:marr_multilevel_vision",
+        "family": "visual",
+        "degree": 3,
+        "outgoing": 3,
+        "incoming": 0,
+        "neighbor_families": {
+          "visual": 3
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "visual:method:julesz_cyclopean_depth",
+        "family": "visual",
+        "degree": 4,
+        "outgoing": 3,
+        "incoming": 1,
+        "neighbor_families": {
+          "visual": 4
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "visual:method:saint_martin_coloreme",
+        "family": "visual",
+        "degree": 3,
+        "outgoing": 2,
+        "incoming": 1,
+        "neighbor_families": {
+          "visual": 2,
+          "cross": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "visual:method:bertin_visual_variables",
+        "family": "visual",
+        "degree": 2,
+        "outgoing": 1,
+        "incoming": 1,
+        "neighbor_families": {
+          "visual": 1,
+          "cross": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "visual:method:groupe_mu_iconic_plastic",
+        "family": "visual",
+        "degree": 4,
+        "outgoing": 3,
+        "incoming": 1,
+        "neighbor_families": {
+          "visual": 3,
+          "cross": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "visual:method:milk_low_level_structural_observation",
+        "family": "visual",
+        "degree": 5,
+        "outgoing": 2,
+        "incoming": 3,
+        "neighbor_families": {
+          "visual": 4,
+          "fusion": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "visual:method:milk_visual_constellation_reasoning",
+        "family": "visual",
+        "degree": 6,
+        "outgoing": 3,
+        "incoming": 3,
+        "neighbor_families": {
+          "visual": 3,
+          "concept": 1,
+          "cross": 1,
+          "fusion": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "visual:method:milk_technical_image_provenance_gate",
+        "family": "visual",
+        "degree": 3,
+        "outgoing": 1,
+        "incoming": 2,
+        "neighbor_families": {
+          "visual": 2,
+          "fusion": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "visual:method:milk_visual_memory_trace",
+        "family": "visual",
+        "degree": 7,
+        "outgoing": 4,
+        "incoming": 3,
+        "neighbor_families": {
+          "visual": 4,
+          "cross": 2,
+          "fusion": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "method:wagner_total_art",
+        "family": "method",
+        "degree": 6,
+        "outgoing": 5,
+        "incoming": 1,
+        "neighbor_families": {
+          "method": 2,
+          "concept": 4
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "method:wagner_endless_melody",
+        "family": "method",
+        "degree": 2,
+        "outgoing": 1,
+        "incoming": 1,
+        "neighbor_families": {
+          "method": 1,
+          "concept": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "method:schafer_thinking_ear",
+        "family": "method",
+        "degree": 3,
+        "outgoing": 2,
+        "incoming": 1,
+        "neighbor_families": {
+          "concept": 1,
+          "method": 1,
+          "milk": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "method:schafer_soundwalk",
+        "family": "method",
+        "degree": 1,
+        "outgoing": 1,
+        "incoming": 0,
+        "neighbor_families": {
+          "method": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "method:schafer_soundscape_design",
+        "family": "method",
+        "degree": 7,
+        "outgoing": 4,
+        "incoming": 3,
+        "neighbor_families": {
+          "method": 1,
+          "concept": 4,
+          "fusion": 1,
+          "complexity": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "method:room_impulse_response",
+        "family": "method",
+        "degree": 2,
+        "outgoing": 1,
+        "incoming": 1,
+        "neighbor_families": {
+          "concept": 1,
+          "method": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "method:milk_reverberation_geometry",
+        "family": "method",
+        "degree": 4,
+        "outgoing": 4,
+        "incoming": 0,
+        "neighbor_families": {
+          "method": 1,
+          "concept": 3
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      },
+      {
+        "id": "method:milk_total_event_composition",
+        "family": "method",
+        "degree": 5,
+        "outgoing": 4,
+        "incoming": 1,
+        "neighbor_families": {
+          "method": 1,
+          "concept": 3,
+          "fusion": 1
+        },
+        "label_present": true,
+        "operation_present": true,
+        "guardrail_present": true
+      }
+    ]
+  },
+  "family_probes": {
+    "complexity": {
+      "members": 13,
+      "probe": "complexity MILK — Complexity Model Builder MILK — Scenario Envelope MILK — Scenario Comparator MILK — Observer Position Gate MILK — Polyphonic Complexity Gate MILK — Delay / Uncertainty Gate construir modelo tipado apenas a partir de stocks, flows, loops e delays explicitamente fornecidos empacotar hipótese, evidência, suposições, incertezas, intervenções e horizonte como cenário não factual comparar cenários por diferenças declaradas sem escolher vencedor ou produzir probabilidade exigir observador explícito quando distinções/intervenções influenciam o cenário",
+      "selected_total": 8,
+      "selected_own_family": 8,
+      "selected_own_ids": [
+        "complexity:method:sandbox_model_builder",
+        "complexity:method:scenario_envelope",
+        "complexity:method:scenario_comparator",
+        "complexity:method:observer_gate",
+        "complexity:method:delay_uncertainty_gate",
+        "complexity:method:multimodal_evidence_bridge",
+        "complexity:method:polyphonic_complexity_gate",
+        "complexity:method:feedback_hypothesis_gate"
+      ]
+    },
+    "cross": {
+      "members": 13,
+      "probe": "cross Hemingway/Donne — Sino como Sinal Relacional Hemingway — Testemunho sem Romantização Wilde — Retrato como Memória Temporal Steiner — Gramática da Criação MILK — Abertura Contrafactual Governada Jardí — Retórica Visual Aplicada deslocar acontecimento individual para relação coletiva de mortalidade/responsabilidade manter conflito, ambivalência, solidariedade e falha humana em paralelo ler retrato como suporte que acumula transformação temporal/narrativa investigar criação por futuro, subjuntivo, contrafactual e começo",
+      "selected_total": 8,
+      "selected_own_family": 4,
+      "selected_own_ids": [
+        "cross:method:dorian_temporal_portrait",
+        "cross:method:bell_relationality",
+        "cross:method:milk_relational_signal_event",
+        "cross:method:war_witness_nonromantic"
+      ]
+    },
+    "device": {
+      "members": 4,
+      "probe": "device Mapeamento Territorial Escuta Sonora Corpo Performatico Memoria Oral percurso / recolha / topónimo paisagem sonora / gravacao gesto / presença testemunho / oral history",
+      "selected_total": 8,
+      "selected_own_family": 1,
+      "selected_own_ids": [
+        "device:corpo_performatico"
+      ]
+    },
+    "fusion": {
+      "members": 12,
+      "probe": "fusion MILK — Multimodal Event Fusion MAX MILK — Modality Sovereignty Gate MILK — Cross-Modal Relation Gate MILK — Queryable Context Fusion MILK — Native M07 Multimodal Delegate MILK — Multimodal Epistemic Trace compor evento multimodal preservando texto, imagem, áudio, lugar, tempo, memória e relação como camadas não equivalentes impedir que uma modalidade substitua outra ou seja convertida automaticamente em semântica de outra criar relações semânticas entre modalidades somente com âncora contextual explícita ou evidência relacional documentada consultar conjuntamente Sonic Total Art, Visual Perception Deep, Relational Creation/Image/Time e chunks associados",
+      "selected_total": 8,
+      "selected_own_family": 4,
+      "selected_own_ids": [
+        "fusion:method:multimodal_event_fusion_max",
+        "fusion:method:queryable_context_fusion",
+        "fusion:method:sonic_visual_constellation",
+        "fusion:method:crossmodal_relation_gate"
+      ]
+    },
+    "listening": {
+      "members": 3,
+      "probe": "listening Chion Causal Listening Chion Semantic Listening Chion Reduced Listening sound -> infer source/cause sound -> decode sign/code/language sound -> attend to sound itself",
+      "selected_total": 8,
+      "selected_own_family": 3,
+      "selected_own_ids": [
+        "listening:semantic",
+        "listening:causal",
+        "listening:reduced"
+      ]
+    },
+    "method": {
+      "members": 34,
+      "probe": "method R. Murray Schafer Pierre Schaeffer Husserl Augusto Boal Paulo Freire Beckett soundscape ecology / paisagem sonora musique concretee / objeto sonoro fenomenologia / noema teatro do oprimido / corpo",
+      "selected_total": 8,
+      "selected_own_family": 3,
+      "selected_own_ids": [
+        "method:boal",
+        "method:schafer_soundwalk",
+        "method:schafer_soundscape_design"
+      ]
+    },
+    "milk": {
+      "members": 2,
+      "probe": "milk Escuta Identitaria Dopafania sound/voice/word/rhythm/silence -> autobiographical or territorial resonance -> recognition -> affective association -> identity trace expectation -> interruption/unexpected relation -> recognition or discovery -> sudden subjective salience -> experienced epiphany",
+      "selected_total": 8,
+      "selected_own_family": 2,
+      "selected_own_ids": [
+        "milk:escuta_identitaria",
+        "milk:dopafania"
+      ]
+    },
+    "neuro": {
+      "members": 2,
+      "probe": "neuro Reward Prediction Error Dopaminergic Response expected_reward vs actual_reward -> prediction error learning_signal from unexpected_reward",
+      "selected_total": 8,
+      "selected_own_family": 2,
+      "selected_own_ids": [
+        "neuro:reward_prediction_error",
+        "neuro:dopaminergic_response"
+      ]
+    },
+    "reading": {
+      "members": 5,
+      "probe": "reading Scliar-Cabral 2013 — Desmistificacao do Metodo Global Linguistic Levels (Reading Architecture) Bottom-Up Processing (Reading) Top-Down Processing (Reading) Working Memory (Reading Integration) academic article on reading architecture / linguistic levels parallel_processing of visual_features, graphemes, phonological_relations features -> graphemic units -> lexical access -> semantic activation prior_knowledge -> cognitive_schemas -> top-down modulation",
+      "selected_total": 8,
+      "selected_own_family": 5,
+      "selected_own_ids": [
+        "reading:scliar_2013",
+        "reading:working_memory",
+        "reading:bottom_up",
+        "reading:top_down",
+        "reading:linguistic_levels"
+      ]
+    },
+    "seed": {
+      "members": 5,
+      "probe": "seed eu lembrei juntos sempre eu ri vem me reencontrar um abraco affective memory / recognition proximity / togetherness affect / joy / surprise return / encounter / absence and presence",
+      "selected_total": 8,
+      "selected_own_family": 2,
+      "selected_own_ids": [
+        "seed:vem_me_reencontrar",
+        "seed:eu_lembrei"
+      ]
+    },
+    "sound": {
+      "members": 7,
+      "probe": "sound Schaeffer Sound Object Schaeffer Acousmatic Reduction Schaeffer Reduced Listening Schaeffer Ecouter Schaeffer Ouir Schaeffer Entendre objet sonore — the sound as perceived in reduced listening bracketing source/cause to attend to sonic properties attention to sonic qualities while bracketing source and ordinary meaning listening mode: hear and listen",
+      "selected_total": 8,
+      "selected_own_family": 5,
+      "selected_own_ids": [
+        "sound:sound_object",
+        "sound:reduced_listening",
+        "sound:ouir",
+        "sound:acousmatic_reduction",
+        "sound:ecouter"
+      ]
+    },
+    "temporal": {
+      "members": 7,
+      "probe": "temporal Husserl Retention Husserl Primal Impression Husserl Protention Husserl Temporal Object Husserl Melody Continuity Husserl Expectation consciousness of the just-elapsed phase narrowly present phase openness/anticipation toward the about-to-occur phase perceived temporal whole (e.g. melody continuity)",
+      "selected_total": 8,
+      "selected_own_family": 2,
+      "selected_own_ids": [
+        "temporal:protention",
+        "temporal:temporal_object"
+      ]
+    },
+    "visual": {
+      "members": 20,
+      "probe": "visual Melo e Castro — Limite das Coisas Melo e Castro — Videopoesia Espaço-Temporal Kunzru — Superfície e Identidade Não Essencial Kundera — Memória, Esquecimento e Contra-Arquivo Suspensão Fenomenológica Visual — Tradução MILK Merleau-Ponty — Visão Corpórea e Espacial investigar fronteiras entre palavra, imagem, som, espaço, movimento, objeto e pensamento ler imagem, palavra, movimento, cor, som e tempo como materiais intersemióticos questionar categorias coloniais, aparência, nome e papel social como construções narrativas revisáveis distinguir ausência, apagamento documentado, memória pessoal, versão e esquecimento",
+      "selected_total": 8,
+      "selected_own_family": 4,
+      "selected_own_ids": [
+        "visual:method:melo_castro_videopoetry",
+        "visual:method:melo_castro_limit_things",
+        "visual:method:kundera_counterarchive_memory",
+        "visual:method:kunzru_antiessentialist_surface"
+      ]
+    },
+    "work": {
+      "members": 11,
+      "probe": "work FALArte / falARTE Cosmic Flow / COSMICOXES DADO 100LADO Galeria Diletante Fuco Reizinho Sainha nucleo artistico / dispositivo curatorial fluxo cosmico / dispositivo sonoro dado de cem lados / dispositivo generativo galeria / curadoria",
+      "selected_total": 8,
+      "selected_own_family": 6,
+      "selected_own_ids": [
+        "work:galeria_diletante",
+        "work:dado_100lado",
+        "work:falarte",
+        "work:cosmic_flow",
+        "work:fuco",
+        "work:reizinho_sainha"
+      ]
+    },
+    "zine": {
+      "members": 2,
+      "probe": "zine Zine: A Verdade Esta Em Outra Tribo Identity Is Not Fixed Label curatorial/philosophical source on identity, gender_performance, devenir identity -> historical_context -> performed_relation -> lived_experience -> revisable_self_description",
+      "selected_total": 8,
+      "selected_own_family": 2,
+      "selected_own_ids": [
+        "zine:verdade_outra_tribo",
+        "zine:identity_revisable"
+      ]
+    }
+  },
+  "interpretation": {
+    "all_methods_are_triggerable_from_prior_audit": true,
+    "safe_selector_reweighting_authorized": false,
+    "safe_graph_mutation_authorized": false,
+    "next_design_target": "derive ecological activation substrate only from observed selector fields, graph neighborhoods, depth profiles, deep relations, provenance and guardrails"
+  }
+}

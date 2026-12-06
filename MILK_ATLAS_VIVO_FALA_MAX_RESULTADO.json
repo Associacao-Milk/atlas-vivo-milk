@@ -1,0 +1,50 @@
+{
+  "status": "ATLAS_VIVO_FALA_MAX_CONFIRMED",
+  "source": {
+    "pdf_sha256": "01dfaf5334e18c2df85d600ea38e4c07e6b5b9e72d839f471a67093112566d5a",
+    "pages": 10,
+    "references_accounted": 58,
+    "collection_phases": 7,
+    "ancestral_technologies": 10,
+    "ritual_domains": 7,
+    "pdf_connectors": 15,
+    "roadmap_phases": 7,
+    "open_questions": 5
+  },
+  "scientific_and_institutional_review": {
+    "corrections_and_limits": 10,
+    "web_verified_standards": 12,
+    "automatic_mental_state_inference": false,
+    "automatic_emotion_inference": false,
+    "matrizpci_claim_corrected": true,
+    "care_scope_qualified": true
+  },
+  "runtime": {
+    "graph_nodes_registered": 29,
+    "graph_edges_registered": 24,
+    "context_active": true,
+    "M07": 31,
+    "M08_M14": true,
+    "multimodal": true,
+    "deep_motor": true,
+    "territorial_relational_memory": true
+  },
+  "corpus": {
+    "derived_documents": 5,
+    "chunks_before": 252200,
+    "chunks_after": 252210,
+    "chunk_delta": 10
+  },
+  "gates": {
+    "sensitive_knowledge_fail_closed": true,
+    "consent_versioned_revocable": true,
+    "exact_geometry_internal_only": true,
+    "external_network_default": "DENY",
+    "automatic_zenodo_publish": false,
+    "automatic_matrizpci_submission": false,
+    "automatic_outreach": false,
+    "automatic_learning": false
+  },
+  "network_used": false,
+  "backup": "C:\\Users\\Utilizador\\MILK_AI_STATE_CANONICO\\_MILK_BACKUPS\\ATLAS_VIVO_FALA_FIX2_20260927_172226"
+}

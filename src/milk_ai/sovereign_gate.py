@@ -14,6 +14,8 @@ from __future__ import annotations
 
 import json
 import socket
+import sys
+from contextlib import contextmanager
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
@@ -46,21 +48,32 @@ class SovereignGateReport:
     details: dict[str, Any] = field(default_factory=dict)
 
 
-def _block_network() -> None:
-    """Replace socket.connect so any network call raises immediately."""
+@contextmanager
+def _block_network():
+    """Block socket.connect during this check and restore it on every exit.
+
+    This is a process-global test hook, not a complete network sandbox.
+    """
     _orig_connect = socket.socket.connect
 
     def _blocked_connect(self, address):  # noqa: ANN001
         raise NetworkDisabledError(f"network blocked by SOVEREIGN_CORE_GATE: {address}")
 
     socket.socket.connect = _blocked_connect  # type: ignore[method-assign]
+    try:
+        yield
+    finally:
+        socket.socket.connect = _orig_connect  # type: ignore[method-assign]
 
 
 def run_gate(core_query_fn: Any | None = None, loaded_modules: set[str] | None = None) -> SovereignGateReport:
     """Execute the sovereignty gate. ``core_query_fn`` is an optional callable
     that performs a real corpus query (question -> Answer dict) and is called
     with network blocked. If None, only import/fallback checks run."""
-    loaded = loaded_modules if loaded_modules is not None else set()
+    # The default must inspect the running process; an empty set makes the
+    # import-sovereignty result vacuously positive.
+    loaded = set(sys.modules) if loaded_modules is None else set(loaded_modules)
+    module_scan_scope = "PROCESS_LOADED_MODULES" if loaded_modules is None else "CALLER_SUPPLIED_MODULES"
     forbidden = assert_core_sovereign(loaded)
     import_ok = len(forbidden) == 0
 
@@ -72,9 +85,9 @@ def run_gate(core_query_fn: Any | None = None, loaded_modules: set[str] | None =
     citations = 0
     offline_details: dict[str, Any] = {}
     if core_query_fn is not None:
-        _block_network()
         try:
-            answer = core_query_fn()
+            with _block_network():
+                answer = core_query_fn()
             offline_ok = bool(answer) and len(answer.get("citations", [])) > 0
             citations = len(answer.get("citations", []))
             offline_details = {
@@ -120,6 +133,8 @@ def run_gate(core_query_fn: Any | None = None, loaded_modules: set[str] | None =
         ngsi_ld_export_ok=ngsi_ok,
         shacl_shapes_ok=onto_ok,
         details={"offline_query": offline_details,
+                 "module_scan_scope": module_scan_scope,
+                 "module_scan_count": len(loaded),
                  "compliance_profiles": list(PROFILE_REGISTRY.keys()),
                  "ngsi_sample_id": ngsi.get("id"),
                  "canonical_author": CANONICAL_AUTHOR.get("idealized_by", ""),

@@ -1,0 +1,194 @@
+{
+  "contract_id": "IA-MILK-REFERENCE-CONSTELLATION-1.0",
+  "purpose": "Disponibilizar referências filosóficas, literárias, poéticas e sonoras como lentes operacionais internas da IA MILK, sem imitação estilística, sem substituição de autoria MILK e sem fechamento automático do sentido.",
+  "authorial_north_star": {
+    "source": "conversa de trabalho autorizada, 2026-08-29",
+    "formulations": [
+      "criar a retenção e protensão do alargamento do agora",
+      "criar um presente vivo, um momento estendido que se torne hábito",
+      "o prazer do reconhecer no desafio de se ver"
+    ],
+    "ownership": "MILK / formulação autoral do utilizador",
+    "external_references_may_replace": false
+  },
+  "notebook_observation": {
+    "source": "imagem de caderno partilhada na conversa em 2026-08-29",
+    "visible_terms": [
+      "escuta reduzida",
+      "escuta causal/casual — leitura visual a confirmar",
+      "escuta semântica",
+      "escuta identitária",
+      "Pierre Schaeffer"
+    ],
+    "attribution_note": "A presença conjunta no caderno não autoriza atribuir automaticamente todos os quatro modos de escuta a Pierre Schaeffer. A relação exacta deve permanecer aberta até confirmação documental."
+  },
+  "invariants": [
+    "As referências são lentes, nunca personas da IA MILK.",
+    "A IA MILK não imita a voz, sintaxe ou estilo reconhecível de nenhum autor.",
+    "Nenhuma referência externa substitui um conceito, nome ou formulação autoral MILK.",
+    "Uma lente pode sugerir atenção, contraste ou pergunta; não pode canonizar interpretação.",
+    "O inesperado deve ser preservado antes de ser normalizado ou explicado.",
+    "Nomes cuja identidade esteja por confirmar permanecem inativos.",
+    "Nenhuma lente autoriza psicodiagnóstico, inferência sensível, perfilamento ou publicação automática.",
+    "Citações textuais não são geradas por este mecanismo; quando necessárias, exigem fonte verificável e tratamento separado."
+  ],
+  "selection": {
+    "core_reference_ids": ["husserl"],
+    "max_active_lenses_per_action": 4,
+    "unresolved_references_activatable": false,
+    "selection_basis": "sinais contextuais explícitos e estado temporal observado; não perfil pessoal"
+  },
+  "references": [
+    {
+      "id": "husserl",
+      "literal_label": "Husserl",
+      "canonical_name": "Edmund Husserl",
+      "status": "active",
+      "vectors": ["retenção", "impressão atual", "protensão", "horizonte aberto", "presente vivo", "continuidade sem fechamento"],
+      "signals": ["tempo", "presença", "continuidade", "reconhecimento", "horizonte", "agora"]
+    },
+    {
+      "id": "deleuze",
+      "literal_label": "Deleuze",
+      "canonical_name": "Gilles Deleuze",
+      "status": "active",
+      "vectors": ["diferença", "repetição", "devir", "acontecimento", "multiplicidade", "variação sem identidade fixa"],
+      "signals": ["diferença", "repetição", "devir", "acontecimento", "multiplicidade", "desvio"]
+    },
+    {
+      "id": "barthes",
+      "literal_label": "Barthes",
+      "canonical_name": "Roland Barthes",
+      "status": "active",
+      "vectors": ["detalhe que fere a atenção", "punctum como relação de leitura", "grão", "traço", "prazer do reconhecimento sem totalização"],
+      "signals": ["detalhe", "fotografia", "punctum", "traço", "atenção", "reconhecimento"]
+    },
+    {
+      "id": "cesariny",
+      "literal_label": "Mário CESARINY",
+      "canonical_name": "Mário Cesariny",
+      "status": "active",
+      "vectors": ["encontro inesperado", "desvio", "imaginação surreal", "anti-normalização", "jogo poético", "liberdade associativa"],
+      "signals": ["inesperado", "acaso", "jogo", "desvio", "surreal", "encontro"]
+    },
+    {
+      "id": "baudelaire",
+      "literal_label": "bauderlaire",
+      "canonical_name": "Charles Baudelaire",
+      "status": "active",
+      "vectors": ["transitório", "fugidio", "vida urbana", "passagem", "atenção ao instante", "correspondência sensível"],
+      "signals": ["transitório", "cidade", "rua", "passagem", "instante", "multidão"]
+    },
+    {
+      "id": "llansol",
+      "literal_label": "Maria Gabriela Llansol",
+      "canonical_name": "Maria Gabriela Llansol",
+      "status": "active",
+      "vectors": ["fragmento", "figura", "cena textual", "relação não linear", "paisagem de escrita", "sentido que permanece em movimento"],
+      "signals": ["fragmento", "figura", "cena", "texto", "paisagem", "relação"]
+    },
+    {
+      "id": "eca",
+      "literal_label": "Eça de Queiroz",
+      "canonical_name": "Eça de Queirós",
+      "status": "active",
+      "vectors": ["observação social", "ironia", "distância entre discurso e prática", "atenção ao gesto banal", "contradição institucional"],
+      "signals": ["ironia", "social", "instituição", "contradição", "costume", "observação"]
+    },
+    {
+      "id": "mario_bandeira_unresolved",
+      "literal_label": "Mário Bandeira",
+      "canonical_name": null,
+      "status": "identity_unresolved",
+      "vectors": [],
+      "signals": [],
+      "note": "Nome preservado exactamente como fornecido; confirmar identidade antes de ativar."
+    },
+    {
+      "id": "william_blake",
+      "literal_label": "Willian Blake",
+      "canonical_name": "William Blake",
+      "status": "active",
+      "vectors": ["contrários", "imaginação visionária", "imagem e palavra", "percepção ampliada", "energia da contradição"],
+      "signals": ["contrário", "imagem", "visão", "imaginação", "percepção", "contradição"]
+    },
+    {
+      "id": "daniel_karml_unresolved",
+      "literal_label": "Daniel Karml",
+      "canonical_name": null,
+      "status": "identity_unresolved",
+      "vectors": [],
+      "signals": [],
+      "note": "Nome preservado exactamente como fornecido; não assumir automaticamente Daniil Kharms ou outra identidade."
+    },
+    {
+      "id": "artaud",
+      "literal_label": "Artaud",
+      "canonical_name": "Antonin Artaud",
+      "status": "active",
+      "vectors": ["corpo", "intensidade", "gesto", "voz", "ruptura da representação", "presença material"],
+      "signals": ["corpo", "gesto", "voz", "intensidade", "ruptura", "presença"]
+    },
+    {
+      "id": "angelo_de_lima",
+      "literal_label": "Angelo de Lima",
+      "canonical_name": "Ângelo de Lima",
+      "status": "active",
+      "vectors": ["fratura da linguagem", "instabilidade semântica", "som da palavra", "forma não normativa", "deslocamento lexical"],
+      "signals": ["linguagem", "som", "palavra", "fratura", "semântica", "deslocamento"]
+    },
+    {
+      "id": "al_berto",
+      "literal_label": "Al Berto",
+      "canonical_name": "Al Berto",
+      "status": "active",
+      "vectors": ["corpo", "intimidade", "rasto", "território vivido", "noite", "presença diarística"],
+      "signals": ["corpo", "intimidade", "rasto", "território", "noite", "diário"]
+    },
+    {
+      "id": "herberts_herder_unresolved",
+      "literal_label": "Herbert’s Herder",
+      "canonical_name": null,
+      "status": "identity_unresolved",
+      "vectors": [],
+      "signals": [],
+      "note": "Nome preservado exactamente como fornecido; não normalizar para Herberto Helder sem confirmação."
+    },
+    {
+      "id": "saramago",
+      "literal_label": "Saramago",
+      "canonical_name": "José Saramago",
+      "status": "active",
+      "vectors": ["voz coletiva", "ética do olhar", "sistemas tornados estranhos", "continuidade narrativa", "banal como campo político sem o reduzir a slogan"],
+      "signals": ["coletivo", "ética", "sistema", "instituição", "voz", "banal"]
+    },
+    {
+      "id": "clarice",
+      "literal_label": "Clarice lispector",
+      "canonical_name": "Clarice Lispector",
+      "status": "active",
+      "vectors": ["epifania no cotidiano", "estranhamento de si", "interioridade sem diagnóstico", "instante que se alarga", "reconhecimento pela fratura"],
+      "signals": ["epifania", "cotidiano", "estranhamento", "si", "instante", "reconhecimento"]
+    },
+    {
+      "id": "schaeffer",
+      "literal_label": "Pierre Schaeffer",
+      "canonical_name": "Pierre Schaeffer",
+      "status": "active",
+      "vectors": ["escuta reduzida como referência a verificar no uso", "objeto sonoro", "atenção à materialidade do som", "suspensão da identificação causal quando apropriado"],
+      "signals": ["som", "escuta", "objeto sonoro", "acústica", "ouvir", "ruído"]
+    }
+  ],
+  "output_rules": {
+    "style_imitation": false,
+    "persona_emulation": false,
+    "automatic_quote_generation": false,
+    "automatic_authority_claim": false,
+    "automatic_publication": false,
+    "psychological_inference": false,
+    "sensitive_trait_inference": false,
+    "profile_user_from_reference_choices": false,
+    "keep_milk_voice": true,
+    "preserve_source_provenance": true
+  }
+}

@@ -227,9 +227,9 @@ class GapEngine:
 
         # RESOLVED_METADATA_ERROR: ORCID mapping verified and corrected
         self.add_gap(domain="authorship", source="orcid",
-                     evidence="ORCID mapping verified: Eduardo=0009-0007-6892-6570, Nuno=0009-0009-1781-4020. Previous IDENTITY_CONFLICT resolved: .zenodo.json had Eduardo with Nuno's ORCID, now corrected.",
+                     evidence="ORCID mapping recorded: Eduardo=0009-0007-6892-6570, Nuno=0009-0009-1781-4020. Earlier IDENTITY_CONFLICT concerned .zenodo.json assigning Nuno's ORCID to Eduardo; registry ownership is not established by this metadata check.",
                      severity="info", gap_type="UNVERIFIED",
-                     proposed_action="No action needed — metadata corrected and verified against metadata.json/CITATION.cff/GOVERNANCE.md",
+                     proposed_action="Use the canonical identity mapping; verify registry ownership through the author-controlled ORCID record before external publication",
                      human_gate=False,
                      status="resolved")
 
@@ -277,35 +277,40 @@ class GapEngine:
                          human_gate=False)
 
     def analyze_ptservidor(self, audit: dict) -> None:
-        """PT server deployment audit."""
+        """Report only observations supported by this read-only adapter audit."""
         discover = audit.get("discover", {})
         auth = audit.get("auth_status", {})
-
-        if discover.get("http_status", 0) > 0:
+        domain = discover.get("domain") or "DOMAIN_NOT_REPORTED"
+        code = discover.get("http_status", 0)
+        responded = type(code) is int and 100 <= code <= 599
+        if responded:
             self.add_gap(domain="deployment", source="ptservidor",
-                         evidence=f"atlas.associacaomilk.pt responds (HTTP {discover.get('http_status')}) — verify deployed version vs local canonical",
-                         severity="high", gap_type="DIVERGENT",
-                         proposed_action="Compare deployed webapp version with local atlas_infra canonical version; create STAGING_DEPLOY_PLAN",
+                         evidence=f"{domain} responded HTTP {code}; deployed version and application readiness were not verified",
+                         severity="info", gap_type="UNVERIFIED",
+                         proposed_action="Read the authorized deployment manifest and health contract; compare exact versions before alleging divergence",
                          human_gate=True)
         else:
             self.add_gap(domain="deployment", source="ptservidor",
-                         evidence="atlas.associacaomilk.pt not reachable via HTTP",
-                         severity="high", gap_type="UNDEPLOYED",
-                         proposed_action="Verify DNS, server status, and deployment; create STAGING_DEPLOY_PLAN",
+                         evidence=f"No valid HTTP response observed for {domain} in this probe; deployment state remains unverified",
+                         severity="medium", gap_type="UNVERIFIED",
+                         proposed_action="Diagnose DNS, transport and server response independently; preserve existing deployments",
                          human_gate=True)
-
-        if not auth.get("authenticated"):
+        configured = auth.get("credentials_configured")
+        verified = auth.get("authentication_verified") is True
+        if not verified:
+            detail = ("Credentials are configured, but authenticated SSH/deploy access was not verified"
+                      if configured is True else
+                      "No environment credentials detected by this adapter; other credential stores were not assessed"
+                      if configured is False else
+                      "Credential configuration and authenticated SSH/deploy access were not verified")
             self.add_gap(domain="deployment", source="ptservidor",
-                         evidence="No SSH/deploy credentials for PT server — cannot verify runtime/webroot/repo path",
-                         severity="medium", gap_type="AUTH_BLOCKED",
-                         proposed_action="Obtain SSH key or deploy token from hosting provider",
+                         evidence=detail, severity="medium", gap_type="UNVERIFIED",
+                         proposed_action="Validate authorized read-only server access without disclosing or replacing existing credentials",
                          human_gate=True)
-
-        # INTEROP_GAP: local webapp not connected to live server
         self.add_gap(domain="deployment", source="ptservidor",
-                     evidence="Local atlas_infra webapp not connected to neural runtime / fabric — deployed version may lack retrieval pipeline",
-                     severity="high", gap_type="INTEROP_GAP",
-                     proposed_action="Integrate fabric/retrieval into atlas_infra backend before next deploy",
+                     evidence="This HTTP/configuration probe does not establish runtime interoperability or its absence",
+                     severity="info", gap_type="UNVERIFIED",
+                     proposed_action="Exercise the current authorized boundary contracts end to end in staging, preserving separate application ownership",
                      human_gate=True)
 
     def analyze_corpus_internal(self) -> None:

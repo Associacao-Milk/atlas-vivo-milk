@@ -1,0 +1,50 @@
+{
+  "schema": "milk.deep_motor_continuity.integration_result.v2",
+  "status": "DEEP_MOTOR_CONTINUITY_MAX_CONFIRMED",
+  "source": {
+    "snapshot": "MILK-IA-20260925-A",
+    "bootstrap_sha256": "ea13b24cd63fad3f31074ebbd389013c08d7e149015a4b0efd1b86a6b82c2207",
+    "embedded_payload_sha256": "026b107ea64ac21133a734c08267271068c2b2faca04040f3777e0d772e07d2a",
+    "artifacts_accounted_for": 61,
+    "source_archive_preserved": true,
+    "legacy_bootstrap_executed": false
+  },
+  "active_continuity": {
+    "public_engines": 8,
+    "public_devices": 6,
+    "territorial_conditions": 4,
+    "archive_absurd_records": 100,
+    "authorial_artifact_reference": true,
+    "territorial_living_privacy": true,
+    "publication_gate_fail_closed": true,
+    "graph_projection_available": true,
+    "runtime_context_active": true
+  },
+  "current_runtime": {
+    "M07_operators": 31,
+    "M08_M14_present": true,
+    "multimodal_runtime_preserved": true,
+    "automatic_learning": false
+  },
+  "privacy": {
+    "internal_exact_geometry_policy": true,
+    "raw_polygon_public_default": false,
+    "raw_exact_geometry_public_default": false,
+    "private_geometry_browser_exposure": false,
+    "living_relations_preserved_in_public_projection": true
+  },
+  "not_reactivated": {
+    "Google_Apps_Script": true,
+    "Leaflet_CARTO_external_runtime": true,
+    "legacy_pip_install": true,
+    "legacy_parallel_MILK_IA_root": true,
+    "legacy_neural_state_as_current_authority": true,
+    "automatic_ranking_authority": true,
+    "automatic_publication": true
+  },
+  "corpus_modified": false,
+  "learning_modified": false,
+  "network_used": false,
+  "remote_push": false,
+  "backup": "C:\\Users\\Utilizador\\MILK_AI_STATE_CANONICO\\_MILK_BACKUPS\\DEEP_MOTOR_CONTINUITY_20260927_155846"
+}

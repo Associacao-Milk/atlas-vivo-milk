@@ -1,0 +1,82 @@
+{
+  "schema": "milk.malha.biblio.integration.v1",
+  "status": "MALHA_BIBLIO_INTEGRATION_CONFIRMED",
+  "references": 60,
+  "analytic_axes": 31,
+  "files_ingested": 9,
+  "axis_reference_mapping_entries": 186,
+  "results": [
+    {
+      "file": "10_VARREDURA_CONCEITUAL.json",
+      "status": "indexado",
+      "sha256": "fda96adf750f4c5f893db0d1b7c707759748254ab51fd2f26543175a0af6eb80",
+      "source_id": "sha256:fda96adf750f4c5f893db0d1b7c707759748254ab51fd2f26543175a0af6eb80",
+      "chunks": 7
+    },
+    {
+      "file": "20_BIBLIOTECA_CIENTIFICA_60_REFERENCIAS.json",
+      "status": "indexado",
+      "sha256": "f35a087fcf25917583157390c93f52a389e51f7e4cc52a523bb61e59d6c742c3",
+      "source_id": "sha256:f35a087fcf25917583157390c93f52a389e51f7e4cc52a523bb61e59d6c742c3",
+      "chunks": 39
+    },
+    {
+      "file": "21_BIBLIOTECA_CIENTIFICA_LEITURA.md",
+      "status": "indexado",
+      "sha256": "e9265da968119e2c33fabe366d46ae04d2e3ab379a6fe44756d989dc58414daf",
+      "source_id": "sha256:e9265da968119e2c33fabe366d46ae04d2e3ab379a6fe44756d989dc58414daf",
+      "chunks": 22
+    },
+    {
+      "file": "22_COBERTURA_3MAIS3_POR_EIXO.json",
+      "status": "indexado",
+      "sha256": "98036061265c572a7d996cca04ebfce7b883080e544b4ab8fce07a20f9bd32ce",
+      "source_id": "sha256:98036061265c572a7d996cca04ebfce7b883080e544b4ab8fce07a20f9bd32ce",
+      "chunks": 16
+    },
+    {
+      "file": "23_SINTESES_CIENTIFICAS_OPERACIONAIS.json",
+      "status": "indexado",
+      "sha256": "05dbaf320dfd146ce45f0398e422b2ae64bfe297016c3ddf5f29b7e3b5eadee3",
+      "source_id": "sha256:05dbaf320dfd146ce45f0398e422b2ae64bfe297016c3ddf5f29b7e3b5eadee3",
+      "chunks": 8
+    },
+    {
+      "file": "30_M07_MALHA_ANALITICA_OPERADORES.json",
+      "status": "indexado",
+      "sha256": "4587e1a6b846d7f78ba5140325eb89fd06c82c3729d80f99f348f6b56ebf4656",
+      "source_id": "sha256:4587e1a6b846d7f78ba5140325eb89fd06c82c3729d80f99f348f6b56ebf4656",
+      "chunks": 3
+    },
+    {
+      "file": "40_KNOWLEDGE_RELATION_CHUNKS.json",
+      "status": "indexado",
+      "sha256": "07468c08d57879dbb85300256beb902fc23b3fbce674073a754d17224edb406d",
+      "source_id": "sha256:07468c08d57879dbb85300256beb902fc23b3fbce674073a754d17224edb406d",
+      "chunks": 1
+    },
+    {
+      "file": "50_PLANO_INTEGRACAO_M07_M14.md",
+      "status": "indexado",
+      "sha256": "36ca861d666fd4d10ba180355e1633ad949b30e07eff6e095839f5d02566a6a5",
+      "source_id": "sha256:36ca861d666fd4d10ba180355e1633ad949b30e07eff6e095839f5d02566a6a5",
+      "chunks": 7
+    },
+    {
+      "file": "60_METRICAS_VALIDACAO.json",
+      "status": "indexado",
+      "sha256": "cf5b3470ced91e88c36e8e33bc2097dc14d509113f164c25bc50e7ab7679fc7b",
+      "source_id": "sha256:cf5b3470ced91e88c36e8e33bc2097dc14d509113f164c25bc50e7ab7679fc7b",
+      "chunks": 1
+    }
+  ],
+  "corpus_chunks_after": 251316,
+  "source_ids_present": true,
+  "network_used_by_installer": false,
+  "automatic_learning": false,
+  "learning_firewall_bypassed": false,
+  "M01_M19_modified": false,
+  "source_primary_modified": false,
+  "visibility": "restricted",
+  "note": "Fase bibliogrÃ¡fica/metodolÃ³gica. NÃ£o declara M07 tecnologicamente implementado."
+}

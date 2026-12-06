@@ -1,0 +1,24 @@
+{
+  "schema": "milk.sovereign.runtime.policy.v1",
+  "mode": "LOCAL_ONLY",
+  "model_provider": "OLLAMA_LOCAL",
+  "allowed_runtime_endpoints": [
+    "127.0.0.1:8000",
+    "127.0.0.1:8010",
+    "127.0.0.1:8020",
+    "127.0.0.1:8030",
+    "127.0.0.1:11434"
+  ],
+  "external_provider_credentials": "REMOVED_FROM_CHILD_ENVIRONMENT",
+  "python_non_loopback_egress": "BLOCKED",
+  "training": false,
+  "reindexing": false,
+  "publication": false,
+  "architecture": {
+    "MILK_not_MAIS": true,
+    "M1MA_internal_to_MILK": true,
+    "Bodger_Badger_native_to_MILK": true,
+    "CDP_separate": true,
+    "Atlas_separate_domain": true
+  }
+}

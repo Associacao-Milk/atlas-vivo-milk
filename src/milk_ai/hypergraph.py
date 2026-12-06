@@ -24,6 +24,8 @@ provenance, evidence_bundles, retrieval, ontology, export_ngsi.
 """
 from __future__ import annotations
 
+from uuid import uuid4
+
 import hashlib
 import time
 from dataclasses import dataclass, field
@@ -88,7 +90,7 @@ def _now() -> str:
 
 
 def _uuid() -> str:
-    return hashlib.sha256(f"{_now()}{time.time_ns()}".encode()).hexdigest()[:16]
+    return uuid4().hex[:16]
 
 
 # ---------------------------------------------------------------------------

@@ -139,9 +139,9 @@
       "status": "TESTED",
       "notes": "RTX 3080 10GB, torch 2.6.0+cu124, CUDA confirmed"
     },
-    "gpt_oss": {
-      "status": "ONLINE",
-      "notes": "llama.cpp :8009, gpt-oss-20b-MXFP4, -ngl 10, health=200, local reasoning confirmed"
+    "ollama_mistral": {
+      "status": "CONFIGURED",
+      "notes": "Mistral via Ollama local; disponibilidade verificada em execução"
     },
     "retrieval_pipeline": {
       "status": "TESTED",

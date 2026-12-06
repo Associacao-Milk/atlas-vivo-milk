@@ -1,0 +1,6 @@
+{
+  "status": "ROLLED_BACK",
+  "error_type": "RuntimeError",
+  "error": "Controlo negativo produziu resultados indevidos.",
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\UTILIZ~1\\AppData\\Local\\Temp\\milk_rare_exact_recall.py\", line 275, in <module>\n    raise RuntimeError(\n        \"Controlo negativo produziu resultados indevidos.\"\n    )\nRuntimeError: Controlo negativo produziu resultados indevidos.\n"
+}

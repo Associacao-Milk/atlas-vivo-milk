@@ -1,0 +1,13 @@
+{
+  "status": "GROUNDED_RELATIONAL_LATTICE_CONFIRMED",
+  "positive_relations": 8,
+  "grounded_relations": 8,
+  "distinct_relation_types": 3,
+  "scientific_links": 78,
+  "provenance_complete": true,
+  "non_equivalence_preserved": true,
+  "negative_relations": 0,
+  "automatic_learning": false,
+  "corpus_modified": false,
+  "network_used": false
+}

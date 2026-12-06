@@ -1,0 +1,148 @@
+id: mistral_blind_nextcloud_organizer
+version: 1
+owner: ASSOCIACAO_MILK
+purpose: >-
+  Organizar a estrutura operacional do Nextcloud do Atlas Vivo MILK sem expor
+  o conteudo, nomes, texto, imagens, audio, miniaturas ou documentos ao modelo.
+
+execution_mode:
+  stateless: true
+  persistent_memory: false
+  vector_store: false
+  embeddings: false
+  conversation_history: false
+  training_corpus_export: false
+  cache_model_payloads: false
+
+privacy_boundary:
+  model_may_receive:
+    - opaque_object_id
+    - opaque_parent_id
+    - mime_family
+    - size_bucket
+    - sha256
+    - created_time_bucket
+    - modified_time_bucket
+    - structural_flags
+    - rights_layer
+    - validation_state
+  model_must_never_receive:
+    - file_name
+    - folder_name
+    - path_text
+    - document_body
+    - extracted_text
+    - image_pixels
+    - thumbnails
+    - audio
+    - video
+    - comments
+    - contact_data
+    - personal_data
+    - credentials
+    - tokens
+    - email_addresses
+    - raw_metadata_values_capable_of_identifying_people
+
+projection:
+  local_only: true
+  rule: >-
+    A projection layer running inside MILK-controlled infrastructure converts
+    real Nextcloud/Drive objects into opaque structural descriptors before any
+    Mistral call. The reverse map never leaves the local executor.
+  opaque_id:
+    source: local_random_uuid_or_hmac
+    reversible_only_locally: true
+  size_buckets:
+    - tiny
+    - small
+    - medium
+    - large
+    - very_large
+  time_precision: month_only
+
+allowed_decisions:
+  - propose_collection_assignment
+  - propose_parent_child_structure
+  - propose_processing_priority
+  - propose_duplicate_candidate_group_by_hash
+  - propose_access_layer_from_preclassified_flag
+  - propose_validation_queue
+  - propose_retention_work_queue
+  - propose_transport_batch
+
+forbidden_decisions:
+  - read_content
+  - infer_content
+  - infer_identity
+  - infer_sensitive_attributes
+  - rename_from_semantics
+  - publish
+  - delete
+  - overwrite
+  - move_original
+  - change_rights
+  - change_consent
+  - alter_source_hash
+  - create_public_share
+
+output_contract:
+  format: json
+  fields:
+    - opaque_object_id
+    - proposed_collection_code
+    - proposed_parent_opaque_id
+    - processing_priority
+    - duplicate_group
+    - validation_required
+    - transport_batch
+    - reason_code
+  reason_codes:
+    - MIME_FAMILY
+    - SIZE_BUCKET
+    - HASH_EQUALITY
+    - EXISTING_STRUCTURAL_FLAG
+    - PRECLASSIFIED_LAYER
+    - VALIDATION_STATE
+  free_text_reasoning: false
+
+human_gate:
+  required_for:
+    - move
+    - rename
+    - delete
+    - overwrite
+    - publish
+    - rights_change
+    - consent_change
+  metadata_only_queueing_without_source_mutation: allowed
+
+transport:
+  target: nextcloud_private
+  source_mutation: forbidden
+  transfer_mode: copy_only
+  verify_after_copy:
+    sha256: required
+    byte_count: required
+    receipt: required
+  destructive_cleanup_after_copy: forbidden
+
+provenance:
+  required: true
+  receipt_fields:
+    - opaque_object_id
+    - source_hash
+    - destination_hash
+    - byte_count
+    - timestamp
+    - operation
+    - result
+  secret_values_in_receipt: forbidden
+
+invariants:
+  - "A identidade do objecto permanece unica. As relacoes multiplicam-se."
+  - "Nenhum objecto e semanticamente reinterpretado pelo organizador cego."
+  - "Nenhum conteudo do corpus entra no payload do modelo."
+  - "Nenhuma memoria persistente do corpus e criada pelo agente."
+  - "Originais permanecem intactos."
+  - "Toda transferencia exige verificacao criptografica no destino."

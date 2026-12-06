@@ -1,0 +1,8 @@
+{"carimbo": "2026-09-24T01:49:32.003917+00:00", "evento": "bateria_testes", "cadeia": "E0-E3", "revisao_humana": true, "aprovados": "8/8"}
+{"carimbo": "2026-09-24T01:49:50.109099+00:00", "evento": "arranque", "cadeia": "E0-E3", "revisao_humana": true, "porta": 8447}
+{"carimbo": "2026-09-24T01:51:28.748633+00:00", "evento": "request", "cadeia": "E0-E3", "revisao_humana": true, "rota": "/", "codigo": 404}
+{"carimbo": "2026-09-24T01:51:28.818353+00:00", "evento": "request", "cadeia": "E0-E3", "revisao_humana": true, "rota": "/favicon.ico", "codigo": 404}
+{"carimbo": "2026-09-24T01:54:26.342382+00:00", "evento": "request", "cadeia": "E0-E3", "revisao_humana": true, "rota": "/about", "codigo": 200}
+{"carimbo": "2026-09-24T01:58:26.217355+00:00", "evento": "request", "cadeia": "E0-E3", "revisao_humana": true, "rota": "/entities", "codigo": 200}
+{"carimbo": "2026-09-24T02:15:13.897835+00:00", "evento": "arranque", "cadeia": "E0-E3", "revisao_humana": true, "porta": 8447}
+{"carimbo": "2026-09-24T02:20:16.451669+00:00", "evento": "request", "cadeia": "E0-E3", "revisao_humana": true, "rota": "/entities", "codigo": 200}

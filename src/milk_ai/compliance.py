@@ -2,9 +2,10 @@
 
 Each profile is a deterministic, auditable data structure (no external SDK)
 declaring the standard, its jurisdiction, mandatory controls, evidence
-requirements and an evaluation function over a MILK artifact's governance
-metadata. Profiles are versioned; the registry is the single source of
-truth used by the sovereign core to emit compliance claims.
+requirements and an evaluation function over governance metadata. Declared
+profile versions are preserved; results describe only the listed internal
+metadata checks. Normative applicability, documentary evidence and legal
+certification require separate verification.
 
 Standards covered:
 - EIF / Mosaico-RNID / iAP   (interoperability, digital identity, Portugal)
@@ -71,7 +72,7 @@ class ComplianceProfile:
             overall = ComplianceVerdict.NON_CONFORMANT
         elif any(r["verdict"] == ComplianceVerdict.PARTIAL.value for r in results):
             overall = ComplianceVerdict.PARTIAL
-        elif all(
+        elif any(r["mandatory"] for r in results) and all(
             r["verdict"] == ComplianceVerdict.CONFORMANT.value
             for r in results if r["mandatory"]
         ):
@@ -82,9 +83,10 @@ class ComplianceProfile:
             profile_id=self.profile_id,
             standard=self.standard,
             version=self.version,
-            overall=overall.value,
+            overall=ComplianceVerdict.NOT_ASSESSED.value,
             controls=results,
             assessed_at=datetime.now(timezone.utc).isoformat(),
+            metadata_overall=overall.value,
         )
 
 
@@ -96,6 +98,13 @@ class ComplianceAssessment:
     overall: str
     controls: list[dict[str, Any]]
     assessed_at: str
+    metadata_overall: str = ComplianceVerdict.NOT_ASSESSED.value
+    assessment_kind: str = "INTERNAL_METADATA_CHECKLIST"
+    assessment_scope: str = "Only the declared metadata controls; not full legal or standard conformity"
+    evidence_truth_verified: bool = False
+    standard_version_verified: bool = False
+    legal_certification: bool = False
+    production_authority: bool = False
 
 
 # ---------------------------------------------------------------------------
@@ -116,8 +125,13 @@ def _bool_field(key: str) -> ControlEvaluator:
 def _present_field(key: str) -> ControlEvaluator:
     def evaluate(g: dict[str, Any]) -> tuple[ComplianceVerdict, list[str], str]:
         val = g.get(key)
+        if isinstance(val, bool):
+            return ComplianceVerdict.NOT_ASSESSED, [key], "Boolean flag is not a documentary reference"
+        if key == "sha256" and val:
+            if not isinstance(val, str) or len(val)!=64 or any(c not in "0123456789abcdefABCDEF" for c in val):
+                return ComplianceVerdict.NOT_ASSESSED, [key], "Malformed SHA256; original metadata retained by caller"
         if val:
-            return ComplianceVerdict.CONFORMANT, [key], f"{key} definido"
+            return ComplianceVerdict.CONFORMANT, [key], f"{key} definido; presence alone does not verify evidence"
         return ComplianceVerdict.NON_CONFORMANT, [key], f"{key} em falta"
     return evaluate
 

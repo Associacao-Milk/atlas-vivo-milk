@@ -1,0 +1,62 @@
+{
+  "status": "MILK_EPISTEMIC_FABRIC_MAX_CONFIRMED",
+  "runtime_graph": {
+    "nodes": 6601,
+    "edges": 8107,
+    "mutated_by_fabric": false
+  },
+  "knowledge_deep": {
+    "files": 7,
+    "provenance_complete": true,
+    "domains_selected": 6,
+    "rules_selected": 0,
+    "ontology_runtime_queryable": true
+  },
+  "method_repertoire": {
+    "loaded_count": 8,
+    "reloaded": false,
+    "selected": 0,
+    "planner_visible_via_fabric": true
+  },
+  "deep_relations": {
+    "loaded_count": 6,
+    "reloaded": false,
+    "selected": 0,
+    "planner_visible_via_fabric": true
+  },
+  "graph_selection": {
+    "candidates": 16,
+    "restricted_fields_excluded": true
+  },
+  "epistemic_trace": {
+    "entries": 24,
+    "labels": [
+      "A ANÁLISE DETECTOU",
+      "A CURADORIA PROPÕE",
+      "A PESSOA DISSE",
+      "NÃO SABEMOS",
+      "O DOCUMENTO MOSTRA"
+    ],
+    "unknowns": [
+      "no_method_selected",
+      "no_deep_relation_profile_selected"
+    ]
+  },
+  "default_context": true,
+  "preserved": {
+    "cognitive_control_first_class": true,
+    "M07": 31,
+    "M08_M14": true,
+    "multimodal": true,
+    "deep_motor": true,
+    "Atlas_FALA_application": true
+  },
+  "governance": {
+    "ontology_is_single_truth_authority": false,
+    "external_execution": "DENY",
+    "automatic_learning": false,
+    "automatic_outreach": false,
+    "network_used": false
+  },
+  "backup": "C:\\Users\\Utilizador\\MILK_AI_STATE_CANONICO\\_MILK_BACKUPS\\EPISTEMIC_FABRIC_20260927_195301"
+}

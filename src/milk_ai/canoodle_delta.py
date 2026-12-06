@@ -858,6 +858,29 @@ def load_canoodle_delta(graph) -> dict:
     new_edges = 0
     profiles_added = 0
 
+    # Preserve the authored PERSON endpoint separately from its METHOD reference.
+    # Attribution comes from the existing canonical depth registry, not inference
+    # about a participant or identity equivalence between person and method.
+    bibliographic_persons_added = 0
+    profile = DEPTH_PROFILES.get("method:foucault")
+    method = graph.get_node("method:foucault")
+    if (graph.get_node("person:michel_foucault") is None and method is not None
+            and profile is not None and profile.author == "Michel Foucault"
+            and profile.source_pointer):
+        graph.add_node(HyperNode(
+            id="person:michel_foucault", type="PERSON", label=profile.author,
+            source_pointer=profile.source_pointer, validation_state="pending",
+            metadata={
+                "reference_scope": "BIBLIOGRAPHIC_AUTHOR_IN_CANONICAL_REGISTRY",
+                "derived_from": "method:foucault",
+                "work_reference": profile.work,
+                "not_a_participant_profile": True,
+                "person_is_not_method": True,
+                "external_attribution_verification": "UNVERIFIED",
+            },
+        ))
+        bibliographic_persons_added = 1
+
     # Add new person nodes
     for person_id, info in NEW_REFERENCES.items():
         if graph.get_node(person_id) is None:
@@ -989,7 +1012,17 @@ def load_canoodle_delta(graph) -> dict:
          0.5, "Fanon and Mbembe: colonial violence and its afterlives"),
     ]
 
+    unresolved_relations = []
     for src, etype, tgt, conf, desc in micelial_edges:
+        missing = [nid for nid in (src, tgt) if graph.get_node(nid) is None]
+        if missing:
+            unresolved_relations.append({
+                "source": src, "target": tgt, "relation": etype,
+                "description": desc, "missing_nodes": missing,
+                "state": "PRESERVED_PENDING_TARGET_RECONCILIATION",
+                "source_ref": _ADDENDUM,
+            })
+            continue
         if graph.get_node(src) and graph.get_node(tgt):
             edge_id = f"micelial:{src}->{tgt}"
             graph.add_edge(HyperEdge(
@@ -1007,6 +1040,8 @@ def load_canoodle_delta(graph) -> dict:
 
     return {
         "new_persons": new_persons,
+        "bibliographic_persons_added": bibliographic_persons_added,
+        "unresolved_relations": unresolved_relations,
         "new_concepts": new_concepts,
         "new_edges": new_edges,
         "profiles_added": profiles_added,

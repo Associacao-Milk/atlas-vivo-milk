@@ -4,7 +4,7 @@
 Executes a real task that:
 - Decides autonomously between 2 strategies/capabilities
 - Performs retrieval/evidence gathering
-- Uses local reasoning worker (GPT-OSS or heuristic fallback)
+- Uses local reasoning worker (Mistral via Ollama or heuristic fallback)
 - Produces decision with EvidenceBundle
 - Crosses Sovereign Action Gate in reversible/dry-safe mode
 - Saves episode+outcome to operational memory

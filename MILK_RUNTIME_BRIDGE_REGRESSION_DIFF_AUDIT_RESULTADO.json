@@ -1,0 +1,4974 @@
+{
+  "status": "MILK_RUNTIME_BRIDGE_REGRESSION_DIFF_AUDIT_CONFIRMED",
+  "mode": "READ_ONLY",
+  "canonical_state_modified": false,
+  "network_used": false,
+  "current": {
+    "sha256": "f9865ce3f98361d2a973d498cf3c6469109129e5cb8afdb602cadb204b25f11a",
+    "bytes": 36989,
+    "target_presence": {
+      "cognitive_control_first_class": false,
+      "epistemic_fabric_max": false,
+      "multimodal_event_fusion_max": true,
+      "complexity_sandbox_max": true
+    },
+    "assignments": {
+      "state_dir": {
+        "line": 112,
+        "end_line": 112
+      },
+      "core_orchestration": {
+        "line": 114,
+        "end_line": 114
+      },
+      "persist_traces": {
+        "line": 115,
+        "end_line": 115
+      },
+      "max_context_chars": {
+        "line": 116,
+        "end_line": 116
+      },
+      "graph": {
+        "line": 118,
+        "end_line": 118
+      },
+      "repertoire_load": {
+        "line": 121,
+        "end_line": 123
+      },
+      "depth_load": {
+        "line": 126,
+        "end_line": 128
+      },
+      "visual_perception_deep_memory": {
+        "line": 130,
+        "end_line": 132
+      },
+      "relational_creation_image_time_memory": {
+        "line": 134,
+        "end_line": 136
+      },
+      "sonic_total_art_memory": {
+        "line": 138,
+        "end_line": 140
+      },
+      "gate": {
+        "line": 143,
+        "end_line": 147
+      },
+      "m07": {
+        "line": 150,
+        "end_line": 150
+      },
+      "m08_m14": {
+        "line": 152,
+        "end_line": 152
+      },
+      "multimodal_event": {
+        "line": 154,
+        "end_line": 154
+      },
+      "multimodal_event_fusion_max": {
+        "line": 156,
+        "end_line": 158
+      },
+      "complexity_sandbox_max": {
+        "line": 160,
+        "end_line": 162
+      },
+      "deep_motor_continuity": {
+        "line": 164,
+        "end_line": 164
+      },
+      "territorial_interoperability": {
+        "line": 166,
+        "end_line": 166
+      },
+      "territorial_relational_memory": {
+        "line": 168,
+        "end_line": 168
+      },
+      "atlas_vivo_fala": {
+        "line": 171,
+        "end_line": 171
+      },
+      "fala_territorial_binding": {
+        "line": 174,
+        "end_line": 178
+      },
+      "atlas_vivo_visual": {
+        "line": 180,
+        "end_line": 183
+      },
+      "last_bundle": {
+        "line": 184,
+        "end_line": 184
+      },
+      "trace_dir": {
+        "line": 186,
+        "end_line": 190
+      }
+    },
+    "imports": [
+      {
+        "line": 37,
+        "text": "from .cognitive_control_first_class import CognitiveControlFirstClass"
+      },
+      {
+        "line": 38,
+        "text": "from .epistemic_fabric_max import EpistemicFabricMax"
+      },
+      {
+        "line": 96,
+        "text": "from .multimodal_event_fusion_max import MultimodalEventFusionMax"
+      },
+      {
+        "line": 98,
+        "text": "from .complexity_sandbox_max import ComplexitySandboxMax"
+      },
+      {
+        "line": 156,
+        "text": "self.multimodal_event_fusion_max = MultimodalEventFusionMax("
+      },
+      {
+        "line": 160,
+        "text": "self.complexity_sandbox_max = ComplexitySandboxMax("
+      },
+      {
+        "line": 1173,
+        "text": "self.cognitive_control_first_class = CognitiveControlFirstClass(self.state_dir, self)"
+      },
+      {
+        "line": 1178,
+        "text": "self.epistemic_fabric_max = EpistemicFabricMax(self.state_dir, self)"
+      }
+    ],
+    "slice": [
+      {
+        "line": 32,
+        "text": "from .territorial_interoperability import TerritorialInteroperabilityStore"
+      },
+      {
+        "line": 33,
+        "text": "from .territorial_relational_memory import TerritorialRelationalMemory"
+      },
+      {
+        "line": 34,
+        "text": "from .atlas_vivo_fala import AtlasVivoFALA"
+      },
+      {
+        "line": 35,
+        "text": "from .fala_territorial_binding import FALATerritorialBinding"
+      },
+      {
+        "line": 36,
+        "text": "from .core_orchestration import CoreOrchestrationLayer"
+      },
+      {
+        "line": 37,
+        "text": "from .cognitive_control_first_class import CognitiveControlFirstClass"
+      },
+      {
+        "line": 38,
+        "text": "from .epistemic_fabric_max import EpistemicFabricMax"
+      },
+      {
+        "line": 39,
+        "text": "from .atlas_vivo_visual_projection import AtlasVivoVisualProjection"
+      },
+      {
+        "line": 40,
+        "text": ""
+      },
+      {
+        "line": 41,
+        "text": ""
+      },
+      {
+        "line": 42,
+        "text": "_RUNTIME_MARKER = \"MILK_RESEARCH_RUNTIME_BRIDGE_V1\""
+      },
+      {
+        "line": 43,
+        "text": ""
+      },
+      {
+        "line": 44,
+        "text": ""
+      },
+      {
+        "line": 45,
+        "text": "_STOPWORDS = {"
+      },
+      {
+        "line": 46,
+        "text": "    \"a\", \"o\", \"as\", \"os\", \"de\", \"da\", \"do\", \"das\", \"dos\","
+      },
+      {
+        "line": 47,
+        "text": "    \"e\", \"em\", \"um\", \"uma\", \"para\", \"por\", \"com\", \"que\","
+      },
+      {
+        "line": 48,
+        "text": "    \"como\", \"no\", \"na\", \"nos\", \"nas\", \"ao\", \"aos\","
+      },
+      {
+        "line": 49,
+        "text": "}"
+      },
+      {
+        "line": 50,
+        "text": ""
+      },
+      {
+        "line": 51,
+        "text": ""
+      },
+      {
+        "line": 52,
+        "text": "def _norm(value: str) -> str:"
+      },
+      {
+        "line": 53,
+        "text": "    return \"\".join("
+      },
+      {
+        "line": 54,
+        "text": "        c"
+      },
+      {
+        "line": 55,
+        "text": "        for c in unicodedata.normalize("
+      },
+      {
+        "line": 56,
+        "text": "            \"NFKD\","
+      },
+      {
+        "line": 57,
+        "text": "            str(value).casefold(),"
+      },
+      {
+        "line": 58,
+        "text": "        )"
+      },
+      {
+        "line": 59,
+        "text": "        if not unicodedata.combining(c)"
+      },
+      {
+        "line": 60,
+        "text": "    )"
+      },
+      {
+        "line": 61,
+        "text": ""
+      },
+      {
+        "line": 62,
+        "text": ""
+      },
+      {
+        "line": 63,
+        "text": "def _tokens(value: str) -> list[str]:"
+      },
+      {
+        "line": 64,
+        "text": "    out = []"
+      },
+      {
+        "line": 65,
+        "text": ""
+      },
+      {
+        "line": 66,
+        "text": "    for token in _norm(value).replace("
+      },
+      {
+        "line": 67,
+        "text": "        \"/\","
+      },
+      {
+        "line": 68,
+        "text": "        \" \","
+      },
+      {
+        "line": 69,
+        "text": "    ).replace("
+      },
+      {
+        "line": 70,
+        "text": "        \"_\","
+      },
+      {
+        "line": 71,
+        "text": "        \" \","
+      },
+      {
+        "line": 72,
+        "text": "    ).replace("
+      },
+      {
+        "line": 73,
+        "text": "        \"-\","
+      },
+      {
+        "line": 74,
+        "text": "        \" \","
+      },
+      {
+        "line": 75,
+        "text": "    ).split():"
+      },
+      {
+        "line": 76,
+        "text": "        token = \"\".join("
+      },
+      {
+        "line": 77,
+        "text": "            c for c in token"
+      },
+      {
+        "line": 78,
+        "text": "            if c.isalnum()"
+      },
+      {
+        "line": 79,
+        "text": "        )"
+      },
+      {
+        "line": 80,
+        "text": ""
+      },
+      {
+        "line": 81,
+        "text": "        if ("
+      },
+      {
+        "line": 82,
+        "text": "            len(token) >= 3"
+      },
+      {
+        "line": 83,
+        "text": "            and token not in _STOPWORDS"
+      },
+      {
+        "line": 84,
+        "text": "        ):"
+      },
+      {
+        "line": 85,
+        "text": "            out.append(token)"
+      },
+      {
+        "line": 86,
+        "text": ""
+      },
+      {
+        "line": 87,
+        "text": "    return out"
+      },
+      {
+        "line": 88,
+        "text": ""
+      },
+      {
+        "line": 89,
+        "text": ""
+      },
+      {
+        "line": 90,
+        "text": "from .sonic_total_art_memory import SonicTotalArtMemory"
+      },
+      {
+        "line": 91,
+        "text": ""
+      },
+      {
+        "line": 92,
+        "text": "from .visual_perception_deep_memory import VisualPerceptionDeepMemory"
+      },
+      {
+        "line": 93,
+        "text": ""
+      },
+      {
+        "line": 94,
+        "text": "from .relational_creation_image_time_memory import RelationalCreationImageTimeMemory"
+      },
+      {
+        "line": 95,
+        "text": ""
+      },
+      {
+        "line": 96,
+        "text": "from .multimodal_event_fusion_max import MultimodalEventFusionMax"
+      },
+      {
+        "line": 97,
+        "text": ""
+      },
+      {
+        "line": 98,
+        "text": "from .complexity_sandbox_max import ComplexitySandboxMax"
+      },
+      {
+        "line": 99,
+        "text": ""
+      },
+      {
+        "line": 100,
+        "text": "class RuntimeResearchBridge:"
+      },
+      {
+        "line": 101,
+        "text": "    \"\"\"Contexto relacional bounded antes da síntese local.\"\"\""
+      },
+      {
+        "line": 102,
+        "text": ""
+      },
+      {
+        "line": 103,
+        "text": "    marker = _RUNTIME_MARKER"
+      },
+      {
+        "line": 104,
+        "text": ""
+      },
+      {
+        "line": 105,
+        "text": "    def __init__("
+      },
+      {
+        "line": 106,
+        "text": "        self,"
+      },
+      {
+        "line": 107,
+        "text": "        state_dir: Path,"
+      },
+      {
+        "line": 108,
+        "text": "        *,"
+      },
+      {
+        "line": 109,
+        "text": "        persist_traces: bool = True,"
+      },
+      {
+        "line": 110,
+        "text": "        max_context_chars: int = 7000,"
+      },
+      {
+        "line": 111,
+        "text": "    ):"
+      },
+      {
+        "line": 112,
+        "text": "        self.state_dir = Path(state_dir)"
+      },
+      {
+        "line": 113,
+        "text": "        # MILK_CORE_CONSOLIDATION_ORCHESTRATION_MAX_RUNTIME_V1"
+      },
+      {
+        "line": 114,
+        "text": "        self.core_orchestration = CoreOrchestrationLayer(self.state_dir)"
+      },
+      {
+        "line": 115,
+        "text": "        self.persist_traces = persist_traces"
+      },
+      {
+        "line": 116,
+        "text": "        self.max_context_chars = max_context_chars"
+      },
+      {
+        "line": 117,
+        "text": ""
+      },
+      {
+        "line": 118,
+        "text": "        self.graph = SovereignHypergraph()"
+      },
+      {
+        "line": 119,
+        "text": ""
+      },
+      {
+        "line": 120,
+        "text": "        # Repertório existente + Palavra Ritual"
+      },
+      {
+        "line": 121,
+        "text": "        self.repertoire_load = load_method_repertory("
+      },
+      {
+        "line": 122,
+        "text": "            self.graph"
+      },
+      {
+        "line": 123,
+        "text": "        )"
+      },
+      {
+        "line": 124,
+        "text": ""
+      },
+      {
+        "line": 125,
+        "text": "        # Perfis e relações profundas já existentes"
+      },
+      {
+        "line": 126,
+        "text": "        self.depth_load = load_depth_profiles("
+      },
+      {
+        "line": 127,
+        "text": "            self.graph"
+      },
+      {
+        "line": 128,
+        "text": "        )"
+      },
+      {
+        "line": 129,
+        "text": "        # MILK_VISUAL_PERCEPTION_DEEP_RUNTIME_INIT_V1"
+      },
+      {
+        "line": 130,
+        "text": "        self.visual_perception_deep_memory = VisualPerceptionDeepMemory("
+      },
+      {
+        "line": 131,
+        "text": "            self.state_dir, self.graph"
+      },
+      {
+        "line": 132,
+        "text": "        )"
+      },
+      {
+        "line": 133,
+        "text": "        # MILK_RELATIONAL_CREATION_IMAGE_TIME_RUNTIME_INIT_V1"
+      },
+      {
+        "line": 134,
+        "text": "        self.relational_creation_image_time_memory = RelationalCreationImageTimeMemory("
+      },
+      {
+        "line": 135,
+        "text": "            self.state_dir, self.graph"
+      },
+      {
+        "line": 136,
+        "text": "        )"
+      },
+      {
+        "line": 137,
+        "text": "        # MILK_SONIC_TOTAL_ART_RUNTIME_INIT_V1"
+      },
+      {
+        "line": 138,
+        "text": "        self.sonic_total_art_memory = SonicTotalArtMemory("
+      },
+      {
+        "line": 139,
+        "text": "            self.state_dir, self.graph"
+      },
+      {
+        "line": 140,
+        "text": "        )"
+      },
+      {
+        "line": 141,
+        "text": ""
+      },
+      {
+        "line": 142,
+        "text": "        # Gate oficial da própria MILK."
+      },
+      {
+        "line": 143,
+        "text": "        self.gate = ResearchContextGate("
+      },
+      {
+        "line": 144,
+        "text": "            self.graph,"
+      },
+      {
+        "line": 145,
+        "text": "            retriever=self._graph_retriever,"
+      },
+      {
+        "line": 146,
+        "text": "            relevance_threshold=1.0,"
+      },
+      {
+        "line": 147,
+        "text": "        )"
+      },
+      {
+        "line": 148,
+        "text": ""
+      },
+      {
+        "line": 149,
+        "text": "        # M07_ACTIVE_MESH_RUNTIME_V2"
+      },
+      {
+        "line": 150,
+        "text": "        self.m07 = M07ActiveMesh()"
+      },
+      {
+        "line": 151,
+        "text": "        # M08_M14_RELATIONAL_RUNTIME_V1"
+      },
+      {
+        "line": 152,
+        "text": "        self.m08_m14 = M08M14RelationalPipeline(self.state_dir)"
+      },
+      {
+        "line": 153,
+        "text": "        # MULTIMODAL_EVENT_RUNTIME_V1"
+      },
+      {
+        "line": 154,
+        "text": "        self.multimodal_event = M07MultimodalEventComposer(self.m07)"
+      },
+      {
+        "line": 155,
+        "text": "        # MILK_MULTIMODAL_EVENT_FUSION_MAX_RUNTIME_INIT_V1"
+      },
+      {
+        "line": 156,
+        "text": "        self.multimodal_event_fusion_max = MultimodalEventFusionMax("
+      },
+      {
+        "line": 157,
+        "text": "            self.state_dir, self"
+      },
+      {
+        "line": 158,
+        "text": "        )"
+      },
+      {
+        "line": 159,
+        "text": "        # MILK_COMPLEXITY_SANDBOX_MAX_RUNTIME_INIT_V1"
+      },
+      {
+        "line": 160,
+        "text": "        self.complexity_sandbox_max = ComplexitySandboxMax("
+      },
+      {
+        "line": 161,
+        "text": "            self.state_dir, self"
+      },
+      {
+        "line": 162,
+        "text": "        )"
+      },
+      {
+        "line": 163,
+        "text": "        # DEEP_MOTOR_CONTINUITY_RUNTIME_V1"
+      },
+      {
+        "line": 164,
+        "text": "        self.deep_motor_continuity = DeepMotorContinuity(self.state_dir)"
+      },
+      {
+        "line": 165,
+        "text": "        # TERRITORIAL_INTEROPERABILITY_RUNTIME_V1"
+      },
+      {
+        "line": 166,
+        "text": "        self.territorial_interoperability = TerritorialInteroperabilityStore(self.state_dir)"
+      },
+      {
+        "line": 167,
+        "text": "        # TERRITORIAL_RELATIONAL_MEMORY_MAX_RUNTIME_V1"
+      },
+      {
+        "line": 168,
+        "text": "        self.territorial_relational_memory = TerritorialRelationalMemory(self.state_dir)"
+      },
+      {
+        "line": 169,
+        "text": "        self.territorial_relational_memory.register_with_runtime(self)"
+      },
+      {
+        "line": 170,
+        "text": "        # ATLAS_VIVO_FALA_MAX_RUNTIME_V1"
+      },
+      {
+        "line": 171,
+        "text": "        self.atlas_vivo_fala = AtlasVivoFALA(self.state_dir)"
+      },
+      {
+        "line": 172,
+        "text": "        self.atlas_vivo_fala.register_with_runtime(self)"
+      },
+      {
+        "line": 173,
+        "text": "        # FALA_TERRITORIAL_BINDING_MAX_RUNTIME_V1"
+      },
+      {
+        "line": 174,
+        "text": "        self.fala_territorial_binding = FALATerritorialBinding("
+      },
+      {
+        "line": 175,
+        "text": "            self.state_dir,"
+      },
+      {
+        "line": 176,
+        "text": "            self.territorial_relational_memory,"
+      },
+      {
+        "line": 177,
+        "text": "            self.atlas_vivo_fala,"
+      },
+      {
+        "line": 178,
+        "text": "        )"
+      },
+      {
+        "line": 179,
+        "text": "        # ATLAS_VIVO_WEBGL_SOVEREIGN_RUNTIME_V1"
+      },
+      {
+        "line": 180,
+        "text": "        self.atlas_vivo_visual = AtlasVivoVisualProjection("
+      },
+      {
+        "line": 181,
+        "text": "            self.state_dir,"
+      },
+      {
+        "line": 182,
+        "text": "            self.fala_territorial_binding,"
+      },
+      {
+        "line": 183,
+        "text": "        )"
+      },
+      {
+        "line": 184,
+        "text": "        self.last_bundle = None"
+      },
+      {
+        "line": 185,
+        "text": ""
+      },
+      {
+        "line": 186,
+        "text": "        self.trace_dir = ("
+      },
+      {
+        "line": 187,
+        "text": "            self.state_dir"
+      },
+      {
+        "line": 188,
+        "text": "            / \"state\""
+      },
+      {
+        "line": 189,
+        "text": "            / \"research_runtime\""
+      },
+      {
+        "line": 190,
+        "text": "        )"
+      },
+      {
+        "line": 191,
+        "text": ""
+      },
+      {
+        "line": 192,
+        "text": "        if self.persist_traces:"
+      },
+      {
+        "line": 193,
+        "text": "            self.trace_dir.mkdir("
+      },
+      {
+        "line": 194,
+        "text": "                parents=True,"
+      },
+      {
+        "line": 195,
+        "text": "                exist_ok=True,"
+      },
+      {
+        "line": 196,
+        "text": "            )"
+      },
+      {
+        "line": 197,
+        "text": ""
+      },
+      {
+        "line": 198,
+        "text": "    # ----------------------------------------------------------"
+      },
+      {
+        "line": 199,
+        "text": "    # RETRIEVAL HIPERGRÁFICO ABERTO"
+      },
+      {
+        "line": 200,
+        "text": "    # ----------------------------------------------------------"
+      },
+      {
+        "line": 201,
+        "text": ""
+      },
+      {
+        "line": 202,
+        "text": "    def _graph_retriever("
+      },
+      {
+        "line": 203,
+        "text": "        self,"
+      },
+      {
+        "line": 204,
+        "text": "        query: str,"
+      },
+      {
+        "line": 205,
+        "text": "        graph: SovereignHypergraph,"
+      },
+      {
+        "line": 206,
+        "text": "        limit: int,"
+      },
+      {
+        "line": 207,
+        "text": "    ) -> list[tuple[str, float]]:"
+      },
+      {
+        "line": 208,
+        "text": ""
+      },
+      {
+        "line": 209,
+        "text": "        q = _norm(query)"
+      },
+      {
+        "line": 210,
+        "text": "        q_tokens = _tokens(query)"
+      },
+      {
+        "line": 211,
+        "text": ""
+      },
+      {
+        "line": 212,
+        "text": "        ranked: list[tuple[float, str]] = []"
+      },
+      {
+        "line": 213,
+        "text": ""
+      },
+      {
+        "line": 214,
+        "text": "        for node in graph._nodes.values():"
+      },
+      {
+        "line": 215,
+        "text": ""
+      },
+      {
+        "line": 216,
+        "text": "            label = _norm("
+      },
+      {
+        "line": 217,
+        "text": "                node.label or \"\""
+      },
+      {
+        "line": 218,
+        "text": "            )"
+      },
+      {
+        "line": 219,
+        "text": ""
+      },
+      {
+        "line": 220,
+        "text": "            source = _norm("
+      },
+      {
+        "line": 221,
+        "text": "                node.source_pointer or \"\""
+      },
+      {
+        "line": 222,
+        "text": "            )"
+      },
+      {
+        "line": 223,
+        "text": ""
+      },
+      {
+        "line": 224,
+        "text": "            node_id = _norm("
+      },
+      {
+        "line": 225,
+        "text": "                node.id"
+      },
+      {
+        "line": 226,
+        "text": "            )"
+      },
+      {
+        "line": 227,
+        "text": ""
+      },
+      {
+        "line": 228,
+        "text": "            metadata_text = _norm("
+      },
+      {
+        "line": 229,
+        "text": "                json.dumps("
+      },
+      {
+        "line": 230,
+        "text": "                    node.metadata or {},"
+      },
+      {
+        "line": 231,
+        "text": "                    ensure_ascii=False,"
+      },
+      {
+        "line": 232,
+        "text": "                    default=str,"
+      },
+      {
+        "line": 233,
+        "text": "                )"
+      },
+      {
+        "line": 234,
+        "text": "            )"
+      },
+      {
+        "line": 235,
+        "text": ""
+      },
+      {
+        "line": 236,
+        "text": "            haystack = \" \".join("
+      },
+      {
+        "line": 237,
+        "text": "                ("
+      },
+      {
+        "line": 238,
+        "text": "                    label,"
+      },
+      {
+        "line": 239,
+        "text": "                    source,"
+      },
+      {
+        "line": 240,
+        "text": "                    node_id,"
+      },
+      {
+        "line": 241,
+        "text": "                    metadata_text,"
+      },
+      {
+        "line": 242,
+        "text": "                )"
+      },
+      {
+        "line": 243,
+        "text": "            )"
+      },
+      {
+        "line": 244,
+        "text": ""
+      },
+      {
+        "line": 245,
+        "text": "            score = 0.0"
+      },
+      {
+        "line": 246,
+        "text": ""
+      },
+      {
+        "line": 247,
+        "text": "            # Correspondência integral:"
+      },
+      {
+        "line": 248,
+        "text": "            # neologismos e termos raros ganham grande prioridade."
+      },
+      {
+        "line": 249,
+        "text": "            if q and q in haystack:"
+      },
+      {
+        "line": 250,
+        "text": "                score += 6.0"
+      },
+      {
+        "line": 251,
+        "text": ""
+      },
+      {
+        "line": 252,
+        "text": "            matched = {"
+      },
+      {
+        "line": 253,
+        "text": "                token"
+      },
+      {
+        "line": 254,
+        "text": "                for token in q_tokens"
+      },
+      {
+        "line": 255,
+        "text": "                if token in haystack"
+      },
+      {
+        "line": 256,
+        "text": "            }"
+      },
+      {
+        "line": 257,
+        "text": ""
+      },
+      {
+        "line": 258,
+        "text": "            score += float("
+      },
+      {
+        "line": 259,
+        "text": "                len(matched)"
+      },
+      {
+        "line": 260,
+        "text": "            )"
+      },
+      {
+        "line": 261,
+        "text": ""
+      },
+      {
+        "line": 262,
+        "text": "            # Match no rótulo tem mais força que metadata."
+      },
+      {
+        "line": 263,
+        "text": "            label_matched = {"
+      },
+      {
+        "line": 264,
+        "text": "                token"
+      },
+      {
+        "line": 265,
+        "text": "                for token in q_tokens"
+      },
+      {
+        "line": 266,
+        "text": "                if token in label"
+      },
+      {
+        "line": 267,
+        "text": "            }"
+      },
+      {
+        "line": 268,
+        "text": ""
+      },
+      {
+        "line": 269,
+        "text": "            score += 0.75 * len("
+      },
+      {
+        "line": 270,
+        "text": "                label_matched"
+      },
+      {
+        "line": 271,
+        "text": "            )"
+      },
+      {
+        "line": 272,
+        "text": ""
+      },
+      {
+        "line": 273,
+        "text": "            # Não selecionar nós sem qualquer relação lexical."
+      },
+      {
+        "line": 274,
+        "text": "            if score <= 0.0:"
+      },
+      {
+        "line": 275,
+        "text": "                continue"
+      },
+      {
+        "line": 276,
+        "text": ""
+      },
+      {
+        "line": 277,
+        "text": "            ranked.append("
+      },
+      {
+        "line": 278,
+        "text": "                ("
+      },
+      {
+        "line": 279,
+        "text": "                    score,"
+      },
+      {
+        "line": 280,
+        "text": "                    node.id,"
+      },
+      {
+        "line": 281,
+        "text": "                )"
+      },
+      {
+        "line": 282,
+        "text": "            )"
+      },
+      {
+        "line": 283,
+        "text": ""
+      },
+      {
+        "line": 284,
+        "text": "        ranked.sort("
+      },
+      {
+        "line": 285,
+        "text": "            key=lambda item: ("
+      },
+      {
+        "line": 286,
+        "text": "                item[0],"
+      },
+      {
+        "line": 287,
+        "text": "                item[1],"
+      },
+      {
+        "line": 288,
+        "text": "            ),"
+      },
+      {
+        "line": 289,
+        "text": "            reverse=True,"
+      },
+      {
+        "line": 290,
+        "text": "        )"
+      },
+      {
+        "line": 291,
+        "text": ""
+      },
+      {
+        "line": 292,
+        "text": "        return ["
+      },
+      {
+        "line": 293,
+        "text": "            (node_id, score)"
+      },
+      {
+        "line": 294,
+        "text": "            for score, node_id"
+      },
+      {
+        "line": 295,
+        "text": "            in ranked[:limit]"
+      },
+      {
+        "line": 296,
+        "text": "        ]"
+      },
+      {
+        "line": 297,
+        "text": ""
+      },
+      {
+        "line": 298,
+        "text": "    # ----------------------------------------------------------"
+      },
+      {
+        "line": 299,
+        "text": "    # PESQUISA"
+      },
+      {
+        "line": 300,
+        "text": "    # ----------------------------------------------------------"
+      },
+      {
+        "line": 301,
+        "text": ""
+      },
+      {
+        "line": 302,
+        "text": "    # M07_VISUAL_RUNTIME_BRIDGE_V1"
+      },
+      {
+        "line": 303,
+        "text": "    def analyze_image_path("
+      },
+      {
+        "line": 304,
+        "text": "        self,"
+      },
+      {
+        "line": 305,
+        "text": "        image_path,"
+      },
+      {
+        "line": 306,
+        "text": "        *,"
+      },
+      {
+        "line": 307,
+        "text": "        caption=\"\","
+      },
+      {
+        "line": 308,
+        "text": "        metadata=None,"
+      },
+      {
+        "line": 309,
+        "text": "        evidence_refs=None,"
+      },
+      {
+        "line": 310,
+        "text": "    ):"
+      },
+      {
+        "line": 311,
+        "text": "        return self.m07.analyze_image_path("
+      },
+      {
+        "line": 312,
+        "text": "            image_path,"
+      },
+      {
+        "line": 313,
+        "text": "            caption=caption,"
+      },
+      {
+        "line": 314,
+        "text": "            metadata=metadata,"
+      },
+      {
+        "line": 315,
+        "text": "            evidence_refs=evidence_refs,"
+      },
+      {
+        "line": 316,
+        "text": "        )"
+      },
+      {
+        "line": 317,
+        "text": ""
+      },
+      {
+        "line": 318,
+        "text": "    # M07_AUDIO_RUNTIME_BRIDGE_V1"
+      },
+      {
+        "line": 319,
+        "text": "    def analyze_audio_path("
+      },
+      {
+        "line": 320,
+        "text": "        self,"
+      },
+      {
+        "line": 321,
+        "text": "        audio_path,"
+      },
+      {
+        "line": 322,
+        "text": "        *,"
+      },
+      {
+        "line": 323,
+        "text": "        transcript=\"\","
+      },
+      {
+        "line": 324,
+        "text": "        declared_voice=False,"
+      },
+      {
+        "line": 325,
+        "text": "        metadata=None,"
+      },
+      {
+        "line": 326,
+        "text": "        evidence_refs=None,"
+      },
+      {
+        "line": 327,
+        "text": "    ):"
+      },
+      {
+        "line": 328,
+        "text": "        return self.m07.analyze_audio_path("
+      },
+      {
+        "line": 329,
+        "text": "            audio_path,"
+      },
+      {
+        "line": 330,
+        "text": "            transcript=transcript,"
+      },
+      {
+        "line": 331,
+        "text": "            declared_voice=declared_voice,"
+      },
+      {
+        "line": 332,
+        "text": "            metadata=metadata,"
+      },
+      {
+        "line": 333,
+        "text": "            evidence_refs=evidence_refs,"
+      },
+      {
+        "line": 334,
+        "text": "        )"
+      },
+      {
+        "line": 335,
+        "text": ""
+      },
+      {
+        "line": 336,
+        "text": "    # MULTIMODAL_M08_M14_RUNTIME_V1"
+      },
+      {
+        "line": 337,
+        "text": "    def _multimodal_deep_pipeline("
+      },
+      {
+        "line": 338,
+        "text": "        self,"
+      },
+      {
+        "line": 339,
+        "text": "        *,"
+      },
+      {
+        "line": 340,
+        "text": "        question,"
+      },
+      {
+        "line": 341,
+        "text": "        facet_bundle,"
+      },
+      {
+        "line": 342,
+        "text": "        modality,"
+      },
+      {
+        "line": 343,
+        "text": "        source_evidence_ref,"
+      },
+      {
+        "line": 344,
+        "text": "        max_references=12,"
+      },
+      {
+        "line": 345,
+        "text": "        max_depth=5,"
+      },
+      {
+        "line": 346,
+        "text": "    ):"
+      },
+      {
+        "line": 347,
+        "text": "        question = str("
+      },
+      {
+        "line": 348,
+        "text": "            question or \"\""
+      },
+      {
+        "line": 349,
+        "text": "        ).strip()"
+      },
+      {
+        "line": 350,
+        "text": ""
+      },
+      {
+        "line": 351,
+        "text": "        if not question:"
+      },
+      {
+        "line": 352,
+        "text": "            return {"
+      },
+      {
+        "line": 353,
+        "text": "                \"schema\":"
+      },
+      {
+        "line": 354,
+        "text": "                    \"milk.multimodal.deep.v1\","
+      },
+      {
+        "line": 355,
+        "text": ""
+      },
+      {
+        "line": 356,
+        "text": "                \"status\":"
+      },
+      {
+        "line": 357,
+        "text": "                    \"NO_CONTEXT_ANCHOR\","
+      },
+      {
+        "line": 358,
+        "text": ""
+      },
+      {
+        "line": 359,
+        "text": "                \"modality\":"
+      },
+      {
+        "line": 360,
+        "text": "                    modality,"
+      },
+      {
+        "line": 361,
+        "text": ""
+      },
+      {
+        "line": 362,
+        "text": "                \"source_evidence_ref\":"
+      },
+      {
+        "line": 363,
+        "text": "                    source_evidence_ref,"
+      },
+      {
+        "line": 364,
+        "text": ""
+      },
+      {
+        "line": 365,
+        "text": "                \"m07_active_mesh\":"
+      },
+      {
+        "line": 366,
+        "text": "                    facet_bundle.to_context_dict(),"
+      },
+      {
+        "line": 367,
+        "text": ""
+      },
+      {
+        "line": 368,
+        "text": "                \"research_reference_ids\":"
+      },
+      {
+        "line": 369,
+        "text": "                    [],"
+      },
+      {
+        "line": 370,
+        "text": ""
+      },
+      {
+        "line": 371,
+        "text": "                \"m08_m14_relational_pipeline\":"
+      },
+      {
+        "line": 372,
+        "text": "                    None,"
+      },
+      {
+        "line": 373,
+        "text": ""
+      },
+      {
+        "line": 374,
+        "text": "                \"reason\":"
+      },
+      {
+        "line": 375,
+        "text": "                    ("
+      },
+      {
+        "line": 376,
+        "text": "                        \"sem legenda, transcrição ou \""
+      },
+      {
+        "line": 377,
+        "text": "                        \"research_query explícita\""
+      },
+      {
+        "line": 378,
+        "text": "                    ),"
+      },
+      {
+        "line": 379,
+        "text": ""
+      },
+      {
+        "line": 380,
+        "text": "                \"automatic_learning\":"
+      },
+      {
+        "line": 381,
+        "text": "                    False,"
+      },
+      {
+        "line": 382,
+        "text": "            }"
+      },
+      {
+        "line": 383,
+        "text": ""
+      },
+      {
+        "line": 384,
+        "text": "        research_bundle = self.research("
+      },
+      {
+        "line": 385,
+        "text": "            question,"
+      },
+      {
+        "line": 386,
+        "text": "            max_references=max_references,"
+      },
+      {
+        "line": 387,
+        "text": "            max_depth=max_depth,"
+      },
+      {
+        "line": 388,
+        "text": "        )"
+      },
+      {
+        "line": 389,
+        "text": ""
+      },
+      {
+        "line": 390,
+        "text": "        research_payload = self._context_payload("
+      },
+      {
+        "line": 391,
+        "text": "            research_bundle"
+      },
+      {
+        "line": 392,
+        "text": "        )"
+      },
+      {
+        "line": 393,
+        "text": ""
+      },
+      {
+        "line": 394,
+        "text": "        relational = self.m08_m14.run("
+      },
+      {
+        "line": 395,
+        "text": "            question=question,"
+      },
+      {
+        "line": 396,
+        "text": "            facet_bundle=facet_bundle,"
+      },
+      {
+        "line": 397,
+        "text": "            research_bundle=research_bundle,"
+      },
+      {
+        "line": 398,
+        "text": "            research_payload=research_payload,"
+      },
+      {
+        "line": 399,
+        "text": "        )"
+      },
+      {
+        "line": 400,
+        "text": ""
+      },
+      {
+        "line": 401,
+        "text": "        return {"
+      },
+      {
+        "line": 402,
+        "text": "            \"schema\":"
+      },
+      {
+        "line": 403,
+        "text": "                \"milk.multimodal.deep.v1\","
+      },
+      {
+        "line": 404,
+        "text": ""
+      },
+      {
+        "line": 405,
+        "text": "            \"status\":"
+      },
+      {
+        "line": 406,
+        "text": "                \"RELATIONAL_PIPELINE_ACTIVE\","
+      },
+      {
+        "line": 407,
+        "text": ""
+      },
+      {
+        "line": 408,
+        "text": "            \"modality\":"
+      },
+      {
+        "line": 409,
+        "text": "                modality,"
+      },
+      {
+        "line": 410,
+        "text": ""
+      },
+      {
+        "line": 411,
+        "text": "            \"source_evidence_ref\":"
+      },
+      {
+        "line": 412,
+        "text": "                source_evidence_ref,"
+      },
+      {
+        "line": 413,
+        "text": ""
+      },
+      {
+        "line": 414,
+        "text": "            \"m07_active_mesh\":"
+      },
+      {
+        "line": 415,
+        "text": "                facet_bundle.to_context_dict(),"
+      },
+      {
+        "line": 416,
+        "text": ""
+      },
+      {
+        "line": 417,
+        "text": "            \"research_reference_ids\": ["
+      },
+      {
+        "line": 418,
+        "text": "                ref.id"
+      },
+      {
+        "line": 419,
+        "text": "                for ref"
+      },
+      {
+        "line": 420,
+        "text": "                in research_bundle.references"
+      },
+      {
+        "line": 421,
+        "text": "            ],"
+      },
+      {
+        "line": 422,
+        "text": ""
+      },
+      {
+        "line": 423,
+        "text": "            \"research_gap\":"
+      },
+      {
+        "line": 424,
+        "text": "                ("
+      },
+      {
+        "line": 425,
+        "text": "                    research_bundle.research_gap"
+      },
+      {
+        "line": 426,
+        "text": "                    is not None"
+      },
+      {
+        "line": 427,
+        "text": "                ),"
+      },
+      {
+        "line": 428,
+        "text": ""
+      },
+      {
+        "line": 429,
+        "text": "            \"m08_m14_relational_pipeline\":"
+      },
+      {
+        "line": 430,
+        "text": "                relational,"
+      },
+      {
+        "line": 431,
+        "text": ""
+      },
+      {
+        "line": 432,
+        "text": "            \"contract\": {"
+      },
+      {
+        "line": 433,
+        "text": "                \"source_primary_immutable\":"
+      },
+      {
+        "line": 434,
+        "text": "                    True,"
+      },
+      {
+        "line": 435,
+        "text": ""
+      },
+      {
+        "line": 436,
+        "text": "                \"context_anchor_required\":"
+      },
+      {
+        "line": 437,
+        "text": "                    True,"
+      },
+      {
+        "line": 438,
+        "text": ""
+      },
+      {
+        "line": 439,
+        "text": "                \"non_equivalence\":"
+      },
+      {
+        "line": 440,
+        "text": "                    True,"
+      },
+      {
+        "line": 441,
+        "text": ""
+      },
+      {
+        "line": 442,
+        "text": "                \"no_identity_inference\":"
+      },
+      {
+        "line": 443,
+        "text": "                    True,"
+      },
+      {
+        "line": 444,
+        "text": ""
+      },
+      {
+        "line": 445,
+        "text": "                \"no_emotion_inference\":"
+      },
+      {
+        "line": 446,
+        "text": "                    True,"
+      },
+      {
+        "line": 447,
+        "text": ""
+      },
+      {
+        "line": 448,
+        "text": "                \"no_depth_score\":"
+      },
+      {
+        "line": 449,
+        "text": "                    True,"
+      },
+      {
+        "line": 450,
+        "text": ""
+      },
+      {
+        "line": 451,
+        "text": "                \"dopafania_not_auto_claimed\":"
+      },
+      {
+        "line": 452,
+        "text": "                    True,"
+      },
+      {
+        "line": 453,
+        "text": ""
+      },
+      {
+        "line": 454,
+        "text": "                \"M15_requires_human_gesture\":"
+      },
+      {
+        "line": 455,
+        "text": "                    True,"
+      },
+      {
+        "line": 456,
+        "text": ""
+      },
+      {
+        "line": 457,
+        "text": "                \"automatic_learning\":"
+      },
+      {
+        "line": 458,
+        "text": "                    False,"
+      },
+      {
+        "line": 459,
+        "text": "            },"
+      },
+      {
+        "line": 460,
+        "text": "        }"
+      },
+      {
+        "line": 461,
+        "text": ""
+      },
+      {
+        "line": 462,
+        "text": ""
+      },
+      {
+        "line": 463,
+        "text": "    def analyze_image_relational_path("
+      },
+      {
+        "line": 464,
+        "text": "        self,"
+      },
+      {
+        "line": 465,
+        "text": "        image_path,"
+      },
+      {
+        "line": 466,
+        "text": "        *,"
+      },
+      {
+        "line": 467,
+        "text": "        caption=\"\","
+      },
+      {
+        "line": 468,
+        "text": "        research_query=\"\","
+      },
+      {
+        "line": 469,
+        "text": "        metadata=None,"
+      },
+      {
+        "line": 470,
+        "text": "        evidence_refs=None,"
+      },
+      {
+        "line": 471,
+        "text": "        max_references=12,"
+      },
+      {
+        "line": 472,
+        "text": "        max_depth=5,"
+      },
+      {
+        "line": 473,
+        "text": "    ):"
+      },
+      {
+        "line": 474,
+        "text": "        bundle, inspection = ("
+      },
+      {
+        "line": 475,
+        "text": "            self.analyze_image_path("
+      },
+      {
+        "line": 476,
+        "text": "                image_path,"
+      },
+      {
+        "line": 477,
+        "text": "                caption=caption,"
+      },
+      {
+        "line": 478,
+        "text": "                metadata=metadata,"
+      },
+      {
+        "line": 479,
+        "text": "                evidence_refs=evidence_refs,"
+      },
+      {
+        "line": 480,
+        "text": "            )"
+      },
+      {
+        "line": 481,
+        "text": "        )"
+      },
+      {
+        "line": 482,
+        "text": ""
+      },
+      {
+        "line": 483,
+        "text": "        question = ("
+      },
+      {
+        "line": 484,
+        "text": "            str(research_query).strip()"
+      },
+      {
+        "line": 485,
+        "text": "            or str(caption).strip()"
+      },
+      {
+        "line": 486,
+        "text": "        )"
+      },
+      {
+        "line": 487,
+        "text": ""
+      },
+      {
+        "line": 488,
+        "text": "        result = ("
+      },
+      {
+        "line": 489,
+        "text": "            self._multimodal_deep_pipeline("
+      },
+      {
+        "line": 490,
+        "text": "                question=question,"
+      },
+      {
+        "line": 491,
+        "text": "                facet_bundle=bundle,"
+      },
+      {
+        "line": 492,
+        "text": "                modality=\"image\","
+      },
+      {
+        "line": 493,
+        "text": "                source_evidence_ref="
+      },
+      {
+        "line": 494,
+        "text": "                    inspection[\"evidence_ref\"],"
+      },
+      {
+        "line": 495,
+        "text": "                max_references=max_references,"
+      },
+      {
+        "line": 496,
+        "text": "                max_depth=max_depth,"
+      },
+      {
+        "line": 497,
+        "text": "            )"
+      },
+      {
+        "line": 498,
+        "text": "        )"
+      },
+      {
+        "line": 499,
+        "text": ""
+      },
+      {
+        "line": 500,
+        "text": "        result[\"visual_observation\"] = ("
+      },
+      {
+        "line": 501,
+        "text": "            inspection"
+      },
+      {
+        "line": 502,
+        "text": "        )"
+      },
+      {
+        "line": 503,
+        "text": ""
+      },
+      {
+        "line": 504,
+        "text": "        return result"
+      },
+      {
+        "line": 505,
+        "text": ""
+      },
+      {
+        "line": 506,
+        "text": ""
+      },
+      {
+        "line": 507,
+        "text": "    def analyze_audio_relational_path("
+      },
+      {
+        "line": 508,
+        "text": "        self,"
+      },
+      {
+        "line": 509,
+        "text": "        audio_path,"
+      },
+      {
+        "line": 510,
+        "text": "        *,"
+      },
+      {
+        "line": 511,
+        "text": "        transcript=\"\","
+      },
+      {
+        "line": 512,
+        "text": "        research_query=\"\","
+      },
+      {
+        "line": 513,
+        "text": "        declared_voice=False,"
+      },
+      {
+        "line": 514,
+        "text": "        metadata=None,"
+      },
+      {
+        "line": 515,
+        "text": "        evidence_refs=None,"
+      },
+      {
+        "line": 516,
+        "text": "        max_references=12,"
+      },
+      {
+        "line": 517,
+        "text": "        max_depth=5,"
+      },
+      {
+        "line": 518,
+        "text": "    ):"
+      },
+      {
+        "line": 519,
+        "text": "        bundle, inspection = ("
+      },
+      {
+        "line": 520,
+        "text": "            self.analyze_audio_path("
+      },
+      {
+        "line": 521,
+        "text": "                audio_path,"
+      },
+      {
+        "line": 522,
+        "text": "                transcript=transcript,"
+      },
+      {
+        "line": 523,
+        "text": "                declared_voice=declared_voice,"
+      },
+      {
+        "line": 524,
+        "text": "                metadata=metadata,"
+      },
+      {
+        "line": 525,
+        "text": "                evidence_refs=evidence_refs,"
+      },
+      {
+        "line": 526,
+        "text": "            )"
+      },
+      {
+        "line": 527,
+        "text": "        )"
+      },
+      {
+        "line": 528,
+        "text": ""
+      },
+      {
+        "line": 529,
+        "text": "        question = ("
+      },
+      {
+        "line": 530,
+        "text": "            str(research_query).strip()"
+      },
+      {
+        "line": 531,
+        "text": "            or str(transcript).strip()"
+      },
+      {
+        "line": 532,
+        "text": "        )"
+      },
+      {
+        "line": 533,
+        "text": ""
+      },
+      {
+        "line": 534,
+        "text": "        result = ("
+      },
+      {
+        "line": 535,
+        "text": "            self._multimodal_deep_pipeline("
+      },
+      {
+        "line": 536,
+        "text": "                question=question,"
+      },
+      {
+        "line": 537,
+        "text": "                facet_bundle=bundle,"
+      },
+      {
+        "line": 538,
+        "text": "                modality=\"audio\","
+      },
+      {
+        "line": 539,
+        "text": "                source_evidence_ref="
+      },
+      {
+        "line": 540,
+        "text": "                    inspection[\"evidence_ref\"],"
+      },
+      {
+        "line": 541,
+        "text": "                max_references=max_references,"
+      },
+      {
+        "line": 542,
+        "text": "                max_depth=max_depth,"
+      },
+      {
+        "line": 543,
+        "text": "            )"
+      },
+      {
+        "line": 544,
+        "text": "        )"
+      },
+      {
+        "line": 545,
+        "text": ""
+      },
+      {
+        "line": 546,
+        "text": "        result[\"acoustic_observation\"] = ("
+      },
+      {
+        "line": 547,
+        "text": "            inspection"
+      },
+      {
+        "line": 548,
+        "text": "        )"
+      },
+      {
+        "line": 549,
+        "text": ""
+      },
+      {
+        "line": 550,
+        "text": "        return result"
+      },
+      {
+        "line": 551,
+        "text": ""
+      },
+      {
+        "line": 552,
+        "text": ""
+      },
+      {
+        "line": 553,
+        "text": "    def analyze_multimodal_event("
+      },
+      {
+        "line": 554,
+        "text": "        self,"
+      },
+      {
+        "line": 555,
+        "text": "        *,"
+      },
+      {
+        "line": 556,
+        "text": "        text=\"\","
+      },
+      {
+        "line": 557,
+        "text": "        image_path=None,"
+      },
+      {
+        "line": 558,
+        "text": "        image_caption=\"\","
+      },
+      {
+        "line": 559,
+        "text": "        audio_path=None,"
+      },
+      {
+        "line": 560,
+        "text": "        transcript=\"\","
+      },
+      {
+        "line": 561,
+        "text": "        declared_voice=False,"
+      },
+      {
+        "line": 562,
+        "text": "        research_query=\"\","
+      },
+      {
+        "line": 563,
+        "text": "        metadata=None,"
+      },
+      {
+        "line": 564,
+        "text": "        max_references=12,"
+      },
+      {
+        "line": 565,
+        "text": "        max_depth=5,"
+      },
+      {
+        "line": 566,
+        "text": "    ):"
+      },
+      {
+        "line": 567,
+        "text": "        \"\"\"Um acontecimento; fontes preservadas separadamente.\"\"\""
+      },
+      {
+        "line": 568,
+        "text": ""
+      },
+      {
+        "line": 569,
+        "text": "        metadata = dict("
+      },
+      {
+        "line": 570,
+        "text": "            metadata or {}"
+      },
+      {
+        "line": 571,
+        "text": "        )"
+      },
+      {
+        "line": 572,
+        "text": ""
+      },
+      {
+        "line": 573,
+        "text": "        source_bundles = {}"
+      },
+      {
+        "line": 574,
+        "text": "        source_observations = {}"
+      },
+      {
+        "line": 575,
+        "text": ""
+      },
+      {
+        "line": 576,
+        "text": "        # ---------------- TEXT ----------------"
+      },
+      {
+        "line": 577,
+        "text": ""
+      },
+      {
+        "line": 578,
+        "text": "        if str(text).strip():"
+      },
+      {
+        "line": 579,
+        "text": ""
+      },
+      {
+        "line": 580,
+        "text": "            text_ref = ("
+      },
+      {
+        "line": 581,
+        "text": "                self.multimodal_event"
+      },
+      {
+        "line": 582,
+        "text": "                .text_evidence_ref("
+      },
+      {
+        "line": 583,
+        "text": "                    str(text)"
+      },
+      {
+        "line": 584,
+        "text": "                )"
+      },
+      {
+        "line": 585,
+        "text": "            )"
+      },
+      {
+        "line": 586,
+        "text": ""
+      },
+      {
+        "line": 587,
+        "text": "            text_bundle = self.m07.analyze("
+      },
+      {
+        "line": 588,
+        "text": "                str(text),"
+      },
+      {
+        "line": 589,
+        "text": "                modalities=[\"text\"],"
+      },
+      {
+        "line": 590,
+        "text": "                metadata=metadata,"
+      },
+      {
+        "line": 591,
+        "text": "                evidence_refs=["
+      },
+      {
+        "line": 592,
+        "text": "                    text_ref"
+      },
+      {
+        "line": 593,
+        "text": "                ],"
+      },
+      {
+        "line": 594,
+        "text": "            )"
+      },
+      {
+        "line": 595,
+        "text": ""
+      },
+      {
+        "line": 596,
+        "text": "            source_bundles["
+      },
+      {
+        "line": 597,
+        "text": "                \"text\""
+      },
+      {
+        "line": 598,
+        "text": "            ] = text_bundle"
+      },
+      {
+        "line": 599,
+        "text": ""
+      },
+      {
+        "line": 600,
+        "text": "            source_observations["
+      },
+      {
+        "line": 601,
+        "text": "                \"text\""
+      },
+      {
+        "line": 602,
+        "text": "            ] = {"
+      },
+      {
+        "line": 603,
+        "text": "                \"evidence_ref\":"
+      },
+      {
+        "line": 604,
+        "text": "                    text_ref,"
+      },
+      {
+        "line": 605,
+        "text": ""
+      },
+      {
+        "line": 606,
+        "text": "                \"source_modified\":"
+      },
+      {
+        "line": 607,
+        "text": "                    False,"
+      },
+      {
+        "line": 608,
+        "text": "            }"
+      },
+      {
+        "line": 609,
+        "text": ""
+      },
+      {
+        "line": 610,
+        "text": "        # ---------------- IMAGE ----------------"
+      },
+      {
+        "line": 611,
+        "text": ""
+      },
+      {
+        "line": 612,
+        "text": "        if image_path is not None:"
+      },
+      {
+        "line": 613,
+        "text": ""
+      },
+      {
+        "line": 614,
+        "text": "            image_bundle, image_info = ("
+      },
+      {
+        "line": 615,
+        "text": "                self.m07.analyze_image_path("
+      },
+      {
+        "line": 616,
+        "text": "                    image_path,"
+      },
+      {
+        "line": 617,
+        "text": "                    caption=str("
+      },
+      {
+        "line": 618,
+        "text": "                        image_caption or \"\""
+      },
+      {
+        "line": 619,
+        "text": "                    ),"
+      },
+      {
+        "line": 620,
+        "text": "                    metadata=metadata,"
+      },
+      {
+        "line": 621,
+        "text": "                )"
+      },
+      {
+        "line": 622,
+        "text": "            )"
+      },
+      {
+        "line": 623,
+        "text": ""
+      },
+      {
+        "line": 624,
+        "text": "            source_bundles["
+      },
+      {
+        "line": 625,
+        "text": "                \"image\""
+      },
+      {
+        "line": 626,
+        "text": "            ] = image_bundle"
+      },
+      {
+        "line": 627,
+        "text": ""
+      },
+      {
+        "line": 628,
+        "text": "            source_observations["
+      },
+      {
+        "line": 629,
+        "text": "                \"image\""
+      },
+      {
+        "line": 630,
+        "text": "            ] = image_info"
+      },
+      {
+        "line": 631,
+        "text": ""
+      },
+      {
+        "line": 632,
+        "text": "        # ---------------- AUDIO ----------------"
+      },
+      {
+        "line": 633,
+        "text": ""
+      },
+      {
+        "line": 634,
+        "text": "        if audio_path is not None:"
+      },
+      {
+        "line": 635,
+        "text": ""
+      },
+      {
+        "line": 636,
+        "text": "            audio_bundle, audio_info = ("
+      },
+      {
+        "line": 637,
+        "text": "                self.m07.analyze_audio_path("
+      },
+      {
+        "line": 638,
+        "text": "                    audio_path,"
+      },
+      {
+        "line": 639,
+        "text": "                    transcript=str("
+      },
+      {
+        "line": 640,
+        "text": "                        transcript or \"\""
+      },
+      {
+        "line": 641,
+        "text": "                    ),"
+      },
+      {
+        "line": 642,
+        "text": "                    declared_voice="
+      },
+      {
+        "line": 643,
+        "text": "                        declared_voice,"
+      },
+      {
+        "line": 644,
+        "text": "                    metadata=metadata,"
+      },
+      {
+        "line": 645,
+        "text": "                )"
+      },
+      {
+        "line": 646,
+        "text": "            )"
+      },
+      {
+        "line": 647,
+        "text": ""
+      },
+      {
+        "line": 648,
+        "text": "            source_bundles["
+      },
+      {
+        "line": 649,
+        "text": "                \"audio\""
+      },
+      {
+        "line": 650,
+        "text": "            ] = audio_bundle"
+      },
+      {
+        "line": 651,
+        "text": ""
+      },
+      {
+        "line": 652,
+        "text": "            source_observations["
+      },
+      {
+        "line": 653,
+        "text": "                \"audio\""
+      },
+      {
+        "line": 654,
+        "text": "            ] = audio_info"
+      },
+      {
+        "line": 655,
+        "text": ""
+      },
+      {
+        "line": 656,
+        "text": "        if not source_bundles:"
+      },
+      {
+        "line": 657,
+        "text": "            raise ValueError("
+      },
+      {
+        "line": 658,
+        "text": "                \"Nenhuma fonte multimodal fornecida.\""
+      },
+      {
+        "line": 659,
+        "text": "            )"
+      },
+      {
+        "line": 660,
+        "text": ""
+      },
+      {
+        "line": 661,
+        "text": "        context_anchor = ("
+      },
+      {
+        "line": 662,
+        "text": "            str(research_query).strip()"
+      },
+      {
+        "line": 663,
+        "text": "            or str(text).strip()"
+      },
+      {
+        "line": 664,
+        "text": "            or str(image_caption).strip()"
+      },
+      {
+        "line": 665,
+        "text": "            or str(transcript).strip()"
+      },
+      {
+        "line": 666,
+        "text": "        )"
+      },
+      {
+        "line": 667,
+        "text": ""
+      },
+      {
+        "line": 668,
+        "text": "        fused = self.multimodal_event.fuse("
+      },
+      {
+        "line": 669,
+        "text": "            source_bundles,"
+      },
+      {
+        "line": 670,
+        "text": "            context_anchor=context_anchor,"
+      },
+      {
+        "line": 671,
+        "text": "        )"
+      },
+      {
+        "line": 672,
+        "text": ""
+      },
+      {
+        "line": 673,
+        "text": "        cross_relations = ("
+      },
+      {
+        "line": 674,
+        "text": "            self.multimodal_event"
+      },
+      {
+        "line": 675,
+        "text": "            .cross_modal_relations("
+      },
+      {
+        "line": 676,
+        "text": "                source_bundles,"
+      },
+      {
+        "line": 677,
+        "text": "                context_anchor=context_anchor,"
+      },
+      {
+        "line": 678,
+        "text": "            )"
+      },
+      {
+        "line": 679,
+        "text": "        )"
+      },
+      {
+        "line": 680,
+        "text": ""
+      },
+      {
+        "line": 681,
+        "text": "        compact_sources = {"
+      },
+      {
+        "line": 682,
+        "text": "            name:"
+      },
+      {
+        "line": 683,
+        "text": "                bundle.to_context_dict()"
+      },
+      {
+        "line": 684,
+        "text": "            for name, bundle"
+      },
+      {
+        "line": 685,
+        "text": "            in source_bundles.items()"
+      },
+      {
+        "line": 686,
+        "text": "        }"
+      },
+      {
+        "line": 687,
+        "text": ""
+      },
+      {
+        "line": 688,
+        "text": "        # Sem âncora textual/contextual:"
+      },
+      {
+        "line": 689,
+        "text": "        # percepção continua válida,"
+      },
+      {
+        "line": 690,
+        "text": "        # mas não abrimos M08-M14."
+      },
+      {
+        "line": 691,
+        "text": "        if not context_anchor:"
+      },
+      {
+        "line": 692,
+        "text": ""
+      },
+      {
+        "line": 693,
+        "text": "            return {"
+      },
+      {
+        "line": 694,
+        "text": "                \"schema\":"
+      },
+      {
+        "line": 695,
+        "text": "                    \"milk.multimodal.event.v1\","
+      },
+      {
+        "line": 696,
+        "text": ""
+      },
+      {
+        "line": 697,
+        "text": "                \"status\":"
+      },
+      {
+        "line": 698,
+        "text": "                    \"PERCEPTION_ONLY_NO_CONTEXT_ANCHOR\","
+      },
+      {
+        "line": 699,
+        "text": ""
+      },
+      {
+        "line": 700,
+        "text": "                \"event_id\":"
+      },
+      {
+        "line": 701,
+        "text": "                    fused.event_id,"
+      },
+      {
+        "line": 702,
+        "text": ""
+      },
+      {
+        "line": 703,
+        "text": "                \"source_modalities\":"
+      },
+      {
+        "line": 704,
+        "text": "                    sorted("
+      },
+      {
+        "line": 705,
+        "text": "                        source_bundles"
+      },
+      {
+        "line": 706,
+        "text": "                    ),"
+      },
+      {
+        "line": 707,
+        "text": ""
+      },
+      {
+        "line": 708,
+        "text": "                \"source_bundles\":"
+      },
+      {
+        "line": 709,
+        "text": "                    compact_sources,"
+      },
+      {
+        "line": 710,
+        "text": ""
+      },
+      {
+        "line": 711,
+        "text": "                \"source_observations\":"
+      },
+      {
+        "line": 712,
+        "text": "                    source_observations,"
+      },
+      {
+        "line": 713,
+        "text": ""
+      },
+      {
+        "line": 714,
+        "text": "                \"fused_m07\":"
+      },
+      {
+        "line": 715,
+        "text": "                    fused.to_context_dict(),"
+      },
+      {
+        "line": 716,
+        "text": ""
+      },
+      {
+        "line": 717,
+        "text": "                \"cross_modal_relations\":"
+      },
+      {
+        "line": 718,
+        "text": "                    [],"
+      },
+      {
+        "line": 719,
+        "text": ""
+      },
+      {
+        "line": 720,
+        "text": "                \"m08_m14_relational_pipeline\":"
+      },
+      {
+        "line": 721,
+        "text": "                    None,"
+      },
+      {
+        "line": 722,
+        "text": ""
+      },
+      {
+        "line": 723,
+        "text": "                \"automatic_learning\":"
+      },
+      {
+        "line": 724,
+        "text": "                    False,"
+      },
+      {
+        "line": 725,
+        "text": "            }"
+      },
+      {
+        "line": 726,
+        "text": ""
+      },
+      {
+        "line": 727,
+        "text": "        research_bundle = self.research("
+      },
+      {
+        "line": 728,
+        "text": "            context_anchor,"
+      },
+      {
+        "line": 729,
+        "text": "            max_references=max_references,"
+      },
+      {
+        "line": 730,
+        "text": "            max_depth=max_depth,"
+      },
+      {
+        "line": 731,
+        "text": "        )"
+      },
+      {
+        "line": 732,
+        "text": ""
+      },
+      {
+        "line": 733,
+        "text": "        research_payload = self._context_payload("
+      },
+      {
+        "line": 734,
+        "text": "            research_bundle"
+      },
+      {
+        "line": 735,
+        "text": "        )"
+      },
+      {
+        "line": 736,
+        "text": ""
+      },
+      {
+        "line": 737,
+        "text": "        deep = self.m08_m14.run("
+      },
+      {
+        "line": 738,
+        "text": "            question=context_anchor,"
+      },
+      {
+        "line": 739,
+        "text": "            facet_bundle=fused,"
+      },
+      {
+        "line": 740,
+        "text": "            research_bundle=research_bundle,"
+      },
+      {
+        "line": 741,
+        "text": "            research_payload=research_payload,"
+      },
+      {
+        "line": 742,
+        "text": "        )"
+      },
+      {
+        "line": 743,
+        "text": ""
+      },
+      {
+        "line": 744,
+        "text": "        return {"
+      },
+      {
+        "line": 745,
+        "text": "            \"schema\":"
+      },
+      {
+        "line": 746,
+        "text": "                \"milk.multimodal.event.v1\","
+      },
+      {
+        "line": 747,
+        "text": ""
+      },
+      {
+        "line": 748,
+        "text": "            \"status\":"
+      },
+      {
+        "line": 749,
+        "text": "                \"MULTIMODAL_EVENT_ACTIVE\","
+      },
+      {
+        "line": 750,
+        "text": ""
+      },
+      {
+        "line": 751,
+        "text": "            \"event_id\":"
+      },
+      {
+        "line": 752,
+        "text": "                fused.event_id,"
+      },
+      {
+        "line": 753,
+        "text": ""
+      },
+      {
+        "line": 754,
+        "text": "            \"source_modalities\":"
+      },
+      {
+        "line": 755,
+        "text": "                sorted("
+      },
+      {
+        "line": 756,
+        "text": "                    source_bundles"
+      },
+      {
+        "line": 757,
+        "text": "                ),"
+      },
+      {
+        "line": 758,
+        "text": ""
+      },
+      {
+        "line": 759,
+        "text": "            \"source_bundles\":"
+      },
+      {
+        "line": 760,
+        "text": "                compact_sources,"
+      },
+      {
+        "line": 761,
+        "text": ""
+      },
+      {
+        "line": 762,
+        "text": "            \"source_observations\":"
+      },
+      {
+        "line": 763,
+        "text": "                source_observations,"
+      },
+      {
+        "line": 764,
+        "text": ""
+      },
+      {
+        "line": 765,
+        "text": "            \"fused_m07\":"
+      },
+      {
+        "line": 766,
+        "text": "                fused.to_context_dict(),"
+      },
+      {
+        "line": 767,
+        "text": ""
+      },
+      {
+        "line": 768,
+        "text": "            \"cross_modal_relations\":"
+      },
+      {
+        "line": 769,
+        "text": "                cross_relations,"
+      },
+      {
+        "line": 770,
+        "text": ""
+      },
+      {
+        "line": 771,
+        "text": "            \"research_reference_ids\": ["
+      },
+      {
+        "line": 772,
+        "text": "                ref.id"
+      },
+      {
+        "line": 773,
+        "text": "                for ref"
+      },
+      {
+        "line": 774,
+        "text": "                in research_bundle.references"
+      },
+      {
+        "line": 775,
+        "text": "            ],"
+      },
+      {
+        "line": 776,
+        "text": ""
+      },
+      {
+        "line": 777,
+        "text": "            \"m08_m14_relational_pipeline\":"
+      },
+      {
+        "line": 778,
+        "text": "                deep,"
+      },
+      {
+        "line": 779,
+        "text": ""
+      },
+      {
+        "line": 780,
+        "text": "            \"contract\": {"
+      },
+      {
+        "line": 781,
+        "text": "                \"sources_remain_distinct\":"
+      },
+      {
+        "line": 782,
+        "text": "                    True,"
+      },
+      {
+        "line": 783,
+        "text": ""
+      },
+      {
+        "line": 784,
+        "text": "                \"cross_modal_non_equivalence\":"
+      },
+      {
+        "line": 785,
+        "text": "                    True,"
+      },
+      {
+        "line": 786,
+        "text": ""
+      },
+      {
+        "line": 787,
+        "text": "                \"context_anchor_required_for_deep\":"
+      },
+      {
+        "line": 788,
+        "text": "                    True,"
+      },
+      {
+        "line": 789,
+        "text": ""
+      },
+      {
+        "line": 790,
+        "text": "                \"source_primary_immutable\":"
+      },
+      {
+        "line": 791,
+        "text": "                    True,"
+      },
+      {
+        "line": 792,
+        "text": ""
+      },
+      {
+        "line": 793,
+        "text": "                \"no_identity_inference\":"
+      },
+      {
+        "line": 794,
+        "text": "                    True,"
+      },
+      {
+        "line": 795,
+        "text": ""
+      },
+      {
+        "line": 796,
+        "text": "                \"no_emotion_inference\":"
+      },
+      {
+        "line": 797,
+        "text": "                    True,"
+      },
+      {
+        "line": 798,
+        "text": ""
+      },
+      {
+        "line": 799,
+        "text": "                \"no_depth_score\":"
+      },
+      {
+        "line": 800,
+        "text": "                    True,"
+      },
+      {
+        "line": 801,
+        "text": ""
+      },
+      {
+        "line": 802,
+        "text": "                \"dopafania_not_auto_claimed\":"
+      },
+      {
+        "line": 803,
+        "text": "                    True,"
+      },
+      {
+        "line": 804,
+        "text": ""
+      },
+      {
+        "line": 805,
+        "text": "                \"M15_requires_human_gesture\":"
+      },
+      {
+        "line": 806,
+        "text": "                    True,"
+      },
+      {
+        "line": 807,
+        "text": ""
+      },
+      {
+        "line": 808,
+        "text": "                \"automatic_learning\":"
+      },
+      {
+        "line": 809,
+        "text": "                    False,"
+      },
+      {
+        "line": 810,
+        "text": "            },"
+      },
+      {
+        "line": 811,
+        "text": "        }"
+      },
+      {
+        "line": 812,
+        "text": ""
+      },
+      {
+        "line": 813,
+        "text": ""
+      },
+      {
+        "line": 814,
+        "text": "    def lookup_territorial_interoperability("
+      },
+      {
+        "line": 815,
+        "text": "        self,"
+      },
+      {
+        "line": 816,
+        "text": "        entity_id,"
+      },
+      {
+        "line": 817,
+        "text": "        *,"
+      },
+      {
+        "line": 818,
+        "text": "        purpose=\"\","
+      },
+      {
+        "line": 819,
+        "text": "        human_authorized=False,"
+      },
+      {
+        "line": 820,
+        "text": "    ):"
+      },
+      {
+        "line": 821,
+        "text": "        return self.territorial_relational_memory.governed_lookup("
+      },
+      {
+        "line": 822,
+        "text": "            entity_id,"
+      },
+      {
+        "line": 823,
+        "text": "            purpose=purpose,"
+      },
+      {
+        "line": 824,
+        "text": "            human_authorized=human_authorized,"
+      },
+      {
+        "line": 825,
+        "text": "        )"
+      },
+      {
+        "line": 826,
+        "text": ""
+      },
+      {
+        "line": 827,
+        "text": "    def atlas_vivo_contribution_gate(self, contribution, *, human_review=False, community_review=False, rights_ok=False):"
+      },
+      {
+        "line": 828,
+        "text": "        return self.atlas_vivo_fala.contribution_gate("
+      },
+      {
+        "line": 829,
+        "text": "            contribution,"
+      },
+      {
+        "line": 830,
+        "text": "            human_review=human_review,"
+      },
+      {
+        "line": 831,
+        "text": "            community_review=community_review,"
+      },
+      {
+        "line": 832,
+        "text": "            rights_ok=rights_ok,"
+      },
+      {
+        "line": 833,
+        "text": "        )"
+      },
+      {
+        "line": 834,
+        "text": ""
+      },
+      {
+        "line": 835,
+        "text": "    def atlas_vivo_export_readiness(self, contribution, *, human_approved=False):"
+      },
+      {
+        "line": 836,
+        "text": "        return self.atlas_vivo_fala.export_readiness("
+      },
+      {
+        "line": 837,
+        "text": "            contribution,"
+      },
+      {
+        "line": 838,
+        "text": "            human_approved=human_approved,"
+      },
+      {
+        "line": 839,
+        "text": "        )"
+      },
+      {
+        "line": 840,
+        "text": ""
+      },
+      {
+        "line": 841,
+        "text": "    def atlas_vivo_territorial_projection(self, question):"
+      },
+      {
+        "line": 842,
+        "text": "        return self.fala_territorial_binding.webgl_projection(question)"
+      },
+      {
+        "line": 843,
+        "text": ""
+      },
+      {
+        "line": 844,
+        "text": "    def research("
+      },
+      {
+        "line": 845,
+        "text": "        self,"
+      },
+      {
+        "line": 846,
+        "text": "        question: str,"
+      },
+      {
+        "line": 847,
+        "text": "        *,"
+      },
+      {
+        "line": 848,
+        "text": "        worker: str = \"MilkAI.query\","
+      },
+      {
+        "line": 849,
+        "text": "        runtime_role: str = \"validation\","
+      },
+      {
+        "line": 850,
+        "text": "        max_references: int = 12,"
+      },
+      {
+        "line": 851,
+        "text": "        max_depth: int = 5,"
+      },
+      {
+        "line": 852,
+        "text": "    ):"
+      },
+      {
+        "line": 853,
+        "text": ""
+      },
+      {
+        "line": 854,
+        "text": "        task_id = ("
+      },
+      {
+        "line": 855,
+        "text": "            \"runtime:\""
+      },
+      {
+        "line": 856,
+        "text": "            + hashlib.sha256("
+      },
+      {
+        "line": 857,
+        "text": "                ("
+      },
+      {
+        "line": 858,
+        "text": "                    question"
+      },
+      {
+        "line": 859,
+        "text": "                    + \"|\""
+      },
+      {
+        "line": 860,
+        "text": "                    + str(time.time_ns())"
+      },
+      {
+        "line": 861,
+        "text": "                ).encode("
+      },
+      {
+        "line": 862,
+        "text": "                    \"utf-8\""
+      },
+      {
+        "line": 863,
+        "text": "                )"
+      },
+      {
+        "line": 864,
+        "text": "            ).hexdigest()[:16]"
+      },
+      {
+        "line": 865,
+        "text": "        )"
+      },
+      {
+        "line": 866,
+        "text": ""
+      },
+      {
+        "line": 867,
+        "text": "        bundle = self.gate.research("
+      },
+      {
+        "line": 868,
+        "text": "            task_id=task_id,"
+      },
+      {
+        "line": 869,
+        "text": "            query=question,"
+      },
+      {
+        "line": 870,
+        "text": "            worker=worker,"
+      },
+      {
+        "line": 871,
+        "text": "            runtime_role=runtime_role,"
+      },
+      {
+        "line": 872,
+        "text": "            max_references=max_references,"
+      },
+      {
+        "line": 873,
+        "text": "            max_depth=max_depth,"
+      },
+      {
+        "line": 874,
+        "text": "            require_human_validation=False,"
+      },
+      {
+        "line": 875,
+        "text": "        )"
+      },
+      {
+        "line": 876,
+        "text": ""
+      },
+      {
+        "line": 877,
+        "text": "        self.last_bundle = bundle"
+      },
+      {
+        "line": 878,
+        "text": ""
+      },
+      {
+        "line": 879,
+        "text": "        if self.persist_traces:"
+      },
+      {
+        "line": 880,
+        "text": "            self._persist_trace("
+      },
+      {
+        "line": 881,
+        "text": "                question,"
+      },
+      {
+        "line": 882,
+        "text": "                bundle,"
+      },
+      {
+        "line": 883,
+        "text": "            )"
+      },
+      {
+        "line": 884,
+        "text": ""
+      },
+      {
+        "line": 885,
+        "text": "        return bundle"
+      },
+      {
+        "line": 886,
+        "text": ""
+      },
+      {
+        "line": 887,
+        "text": "    # ----------------------------------------------------------"
+      },
+      {
+        "line": 888,
+        "text": "    # PRIVACIDADE / PROVENIÊNCIA"
+      },
+      {
+        "line": 889,
+        "text": "    # ----------------------------------------------------------"
+      },
+      {
+        "line": 890,
+        "text": ""
+      },
+      {
+        "line": 891,
+        "text": "    def _persist_trace("
+      },
+      {
+        "line": 892,
+        "text": "        self,"
+      },
+      {
+        "line": 893,
+        "text": "        question: str,"
+      },
+      {
+        "line": 894,
+        "text": "        bundle,"
+      },
+      {
+        "line": 895,
+        "text": "    ) -> None:"
+      },
+      {
+        "line": 896,
+        "text": ""
+      },
+      {
+        "line": 897,
+        "text": "        # Não persistir a pergunta integral automaticamente."
+      },
+      {
+        "line": 898,
+        "text": "        record = {"
+      },
+      {
+        "line": 899,
+        "text": "            \"schema\":"
+      },
+      {
+        "line": 900,
+        "text": "                \"milk.runtime.research.trace.v1\","
+      },
+      {
+        "line": 901,
+        "text": ""
+      },
+      {
+        "line": 902,
+        "text": "            \"question_sha256\":"
+      },
+      {
+        "line": 903,
+        "text": "                hashlib.sha256("
+      },
+      {
+        "line": 904,
+        "text": "                    question.encode("
+      },
+      {
+        "line": 905,
+        "text": "                        \"utf-8\""
+      },
+      {
+        "line": 906,
+        "text": "                    )"
+      },
+      {
+        "line": 907,
+        "text": "                ).hexdigest(),"
+      },
+      {
+        "line": 908,
+        "text": ""
+      },
+      {
+        "line": 909,
+        "text": "            \"bundle_id\":"
+      },
+      {
+        "line": 910,
+        "text": "                bundle.bundle_id,"
+      },
+      {
+        "line": 911,
+        "text": ""
+      },
+      {
+        "line": 912,
+        "text": "            \"trace_id\":"
+      },
+      {
+        "line": 913,
+        "text": "                bundle.trace_id,"
+      },
+      {
+        "line": 914,
+        "text": ""
+      },
+      {
+        "line": 915,
+        "text": "            \"reference_ids\": ["
+      },
+      {
+        "line": 916,
+        "text": "                ref.id"
+      },
+      {
+        "line": 917,
+        "text": "                for ref in bundle.references"
+      },
+      {
+        "line": 918,
+        "text": "            ],"
+      },
+      {
+        "line": 919,
+        "text": ""
+      },
+      {
+        "line": 920,
+        "text": "            \"source_pointers\": ["
+      },
+      {
+        "line": 921,
+        "text": "                ref.source_pointer"
+      },
+      {
+        "line": 922,
+        "text": "                for ref in bundle.references"
+      },
+      {
+        "line": 923,
+        "text": "                if ref.source_pointer"
+      },
+      {
+        "line": 924,
+        "text": "            ],"
+      },
+      {
+        "line": 925,
+        "text": ""
+      },
+      {
+        "line": 926,
+        "text": "            \"graph_paths\":"
+      },
+      {
+        "line": 927,
+        "text": "                bundle.graph_paths,"
+      },
+      {
+        "line": 928,
+        "text": ""
+      },
+      {
+        "line": 929,
+        "text": "            \"method_nodes\":"
+      },
+      {
+        "line": 930,
+        "text": "                bundle.method_nodes,"
+      },
+      {
+        "line": 931,
+        "text": ""
+      },
+      {
+        "line": 932,
+        "text": "            \"contradiction_count\":"
+      },
+      {
+        "line": 933,
+        "text": "                len(bundle.contradictions),"
+      },
+      {
+        "line": 934,
+        "text": ""
+      },
+      {
+        "line": 935,
+        "text": "            \"research_gap_id\": ("
+      },
+      {
+        "line": 936,
+        "text": "                bundle.research_gap.id"
+      },
+      {
+        "line": 937,
+        "text": "                if bundle.research_gap"
+      },
+      {
+        "line": 938,
+        "text": "                else None"
+      },
+      {
+        "line": 939,
+        "text": "            ),"
+      },
+      {
+        "line": 940,
+        "text": ""
+      },
+      {
+        "line": 941,
+        "text": "            \"has_research_context\":"
+      },
+      {
+        "line": 942,
+        "text": "                bundle.has_research_context,"
+      },
+      {
+        "line": 943,
+        "text": ""
+      },
+      {
+        "line": 944,
+        "text": "            \"created_at\":"
+      },
+      {
+        "line": 945,
+        "text": "                bundle.created_at,"
+      },
+      {
+        "line": 946,
+        "text": "        }"
+      },
+      {
+        "line": 947,
+        "text": ""
+      },
+      {
+        "line": 948,
+        "text": "        path = ("
+      },
+      {
+        "line": 949,
+        "text": "            self.trace_dir"
+      },
+      {
+        "line": 950,
+        "text": "            / \"research_traces.jsonl\""
+      },
+      {
+        "line": 951,
+        "text": "        )"
+      },
+      {
+        "line": 952,
+        "text": ""
+      },
+      {
+        "line": 953,
+        "text": "        with path.open("
+      },
+      {
+        "line": 954,
+        "text": "            \"a\","
+      },
+      {
+        "line": 955,
+        "text": "            encoding=\"utf-8\","
+      },
+      {
+        "line": 956,
+        "text": "        ) as handle:"
+      },
+      {
+        "line": 957,
+        "text": "            handle.write("
+      },
+      {
+        "line": 958,
+        "text": "                json.dumps("
+      },
+      {
+        "line": 959,
+        "text": "                    record,"
+      },
+      {
+        "line": 960,
+        "text": "                    ensure_ascii=False,"
+      },
+      {
+        "line": 961,
+        "text": "                    default=str,"
+      },
+      {
+        "line": 962,
+        "text": "                )"
+      },
+      {
+        "line": 963,
+        "text": "                + \"\\n\""
+      },
+      {
+        "line": 964,
+        "text": "            )"
+      },
+      {
+        "line": 965,
+        "text": ""
+      },
+      {
+        "line": 966,
+        "text": "    # ----------------------------------------------------------"
+      },
+      {
+        "line": 967,
+        "text": "    # CONTEXTO PROFUNDO"
+      },
+      {
+        "line": 968,
+        "text": "    # ----------------------------------------------------------"
+      },
+      {
+        "line": 969,
+        "text": ""
+      },
+      {
+        "line": 970,
+        "text": "    def _context_payload("
+      },
+      {
+        "line": 971,
+        "text": "        self,"
+      },
+      {
+        "line": 972,
+        "text": "        bundle,"
+      },
+      {
+        "line": 973,
+        "text": "    ) -> dict[str, Any]:"
+      },
+      {
+        "line": 974,
+        "text": ""
+      },
+      {
+        "line": 975,
+        "text": "        references = ["
+      },
+      {
+        "line": 976,
+        "text": "            ref.to_dict()"
+      },
+      {
+        "line": 977,
+        "text": "            for ref in bundle.references"
+      },
+      {
+        "line": 978,
+        "text": "        ]"
+      },
+      {
+        "line": 979,
+        "text": ""
+      },
+      {
+        "line": 980,
+        "text": "        deep_relations = []"
+      },
+      {
+        "line": 981,
+        "text": "        depth_profiles = []"
+      },
+      {
+        "line": 982,
+        "text": ""
+      },
+      {
+        "line": 983,
+        "text": "        seen_relations = set()"
+      },
+      {
+        "line": 984,
+        "text": ""
+      },
+      {
+        "line": 985,
+        "text": "        for ref in bundle.references:"
+      },
+      {
+        "line": 986,
+        "text": ""
+      },
+      {
+        "line": 987,
+        "text": "            node = self.graph.get_node("
+      },
+      {
+        "line": 988,
+        "text": "                ref.id"
+      },
+      {
+        "line": 989,
+        "text": "            )"
+      },
+      {
+        "line": 990,
+        "text": ""
+      },
+      {
+        "line": 991,
+        "text": "            if node is None:"
+      },
+      {
+        "line": 992,
+        "text": "                continue"
+      },
+      {
+        "line": 993,
+        "text": ""
+      },
+      {
+        "line": 994,
+        "text": "            profile = ("
+      },
+      {
+        "line": 995,
+        "text": "                node.metadata or {}"
+      },
+      {
+        "line": 996,
+        "text": "            ).get("
+      },
+      {
+        "line": 997,
+        "text": "                \"depth_profile\""
+      },
+      {
+        "line": 998,
+        "text": "            )"
+      },
+      {
+        "line": 999,
+        "text": ""
+      },
+      {
+        "line": 1000,
+        "text": "            if profile:"
+      },
+      {
+        "line": 1001,
+        "text": "                depth_profiles.append({"
+      },
+      {
+        "line": 1002,
+        "text": "                    \"node_id\": node.id,"
+      },
+      {
+        "line": 1003,
+        "text": "                    \"profile\": profile,"
+      },
+      {
+        "line": 1004,
+        "text": "                })"
+      },
+      {
+        "line": 1005,
+        "text": ""
+      },
+      {
+        "line": 1006,
+        "text": "            # Relações profundas próximas da referência."
+      },
+      {
+        "line": 1007,
+        "text": "            for edge, neighbour in self.graph.neighbors("
+      },
+      {
+        "line": 1008,
+        "text": "                node.id"
+      },
+      {
+        "line": 1009,
+        "text": "            ):"
+      },
+      {
+        "line": 1010,
+        "text": "                metadata = edge.metadata or {}"
+      },
+      {
+        "line": 1011,
+        "text": ""
+      },
+      {
+        "line": 1012,
+        "text": "                deep = metadata.get("
+      },
+      {
+        "line": 1013,
+        "text": "                    \"deep_relation\""
+      },
+      {
+        "line": 1014,
+        "text": "                )"
+      },
+      {
+        "line": 1015,
+        "text": ""
+      },
+      {
+        "line": 1016,
+        "text": "                non_equivalence = metadata.get("
+      },
+      {
+        "line": 1017,
+        "text": "                    \"non_equivalence\""
+      },
+      {
+        "line": 1018,
+        "text": "                )"
+      },
+      {
+        "line": 1019,
+        "text": ""
+      },
+      {
+        "line": 1020,
+        "text": "                if not deep and not non_equivalence:"
+      },
+      {
+        "line": 1021,
+        "text": "                    continue"
+      },
+      {
+        "line": 1022,
+        "text": ""
+      },
+      {
+        "line": 1023,
+        "text": "                if edge.id in seen_relations:"
+      },
+      {
+        "line": 1024,
+        "text": "                    continue"
+      },
+      {
+        "line": 1025,
+        "text": ""
+      },
+      {
+        "line": 1026,
+        "text": "                seen_relations.add("
+      },
+      {
+        "line": 1027,
+        "text": "                    edge.id"
+      },
+      {
+        "line": 1028,
+        "text": "                )"
+      },
+      {
+        "line": 1029,
+        "text": ""
+      },
+      {
+        "line": 1030,
+        "text": "                deep_relations.append({"
+      },
+      {
+        "line": 1031,
+        "text": "                    \"edge_id\": edge.id,"
+      },
+      {
+        "line": 1032,
+        "text": "                    \"source\": edge.source,"
+      },
+      {
+        "line": 1033,
+        "text": "                    \"target\": edge.target,"
+      },
+      {
+        "line": 1034,
+        "text": "                    \"type\": edge.edge_type,"
+      },
+      {
+        "line": 1035,
+        "text": "                    \"deep_relation\": deep,"
+      },
+      {
+        "line": 1036,
+        "text": "                    \"non_equivalence\":"
+      },
+      {
+        "line": 1037,
+        "text": "                        non_equivalence,"
+      },
+      {
+        "line": 1038,
+        "text": "                })"
+      },
+      {
+        "line": 1039,
+        "text": ""
+      },
+      {
+        "line": 1040,
+        "text": "                if len(deep_relations) >= 12:"
+      },
+      {
+        "line": 1041,
+        "text": "                    break"
+      },
+      {
+        "line": 1042,
+        "text": ""
+      },
+      {
+        "line": 1043,
+        "text": "            if len(deep_relations) >= 12:"
+      },
+      {
+        "line": 1044,
+        "text": "                break"
+      },
+      {
+        "line": 1045,
+        "text": ""
+      },
+      {
+        "line": 1046,
+        "text": "        return {"
+      },
+      {
+        "line": 1047,
+        "text": "            \"schema\":"
+      },
+      {
+        "line": 1048,
+        "text": "                \"milk.runtime.research.context.v1\","
+      },
+      {
+        "line": 1049,
+        "text": ""
+      },
+      {
+        "line": 1050,
+        "text": "            \"epistemic_contract\": {"
+      },
+      {
+        "line": 1051,
+        "text": "                \"documentary_hits_are_evidence\":"
+      },
+      {
+        "line": 1052,
+        "text": "                    True,"
+      },
+      {
+        "line": 1053,
+        "text": ""
+      },
+      {
+        "line": 1054,
+        "text": "                \"graph_is_relational_context\":"
+      },
+      {
+        "line": 1055,
+        "text": "                    True,"
+      },
+      {
+        "line": 1056,
+        "text": ""
+      },
+      {
+        "line": 1057,
+        "text": "                \"relation_is_not_equivalence\":"
+      },
+      {
+        "line": 1058,
+        "text": "                    True,"
+      },
+      {
+        "line": 1059,
+        "text": ""
+      },
+      {
+        "line": 1060,
+        "text": "                \"contradictions_must_remain_visible\":"
+      },
+      {
+        "line": 1061,
+        "text": "                    True,"
+      },
+      {
+        "line": 1062,
+        "text": ""
+      },
+      {
+        "line": 1063,
+        "text": "                \"research_gap_is_valid_outcome\":"
+      },
+      {
+        "line": 1064,
+        "text": "                    True,"
+      },
+      {
+        "line": 1065,
+        "text": ""
+      },
+      {
+        "line": 1066,
+        "text": "                \"do_not_invent_missing_evidence\":"
+      },
+      {
+        "line": 1067,
+        "text": "                    True,"
+      },
+      {
+        "line": 1068,
+        "text": ""
+      },
+      {
+        "line": 1069,
+        "text": "                \"do_not_convert_depth_to_score\":"
+      },
+      {
+        "line": 1070,
+        "text": "                    True,"
+      },
+      {
+        "line": 1071,
+        "text": ""
+      },
+      {
+        "line": 1072,
+        "text": "                \"do_not_infer_identity\":"
+      },
+      {
+        "line": 1073,
+        "text": "                    True,"
+      },
+      {
+        "line": 1074,
+        "text": ""
+      },
+      {
+        "line": 1075,
+        "text": "                \"do_not_claim_dopamine_measurement\":"
+      },
+      {
+        "line": 1076,
+        "text": "                    True,"
+      },
+      {
+        "line": 1077,
+        "text": ""
+      },
+      {
+        "line": 1078,
+        "text": "                \"new_relation_does_not_close_prior_possibilities\":"
+      },
+      {
+        "line": 1079,
+        "text": "                    True,"
+      },
+      {
+        "line": 1080,
+        "text": "            },"
+      },
+      {
+        "line": 1081,
+        "text": ""
+      },
+      {
+        "line": 1082,
+        "text": "            \"references\":"
+      },
+      {
+        "line": 1083,
+        "text": "                references,"
+      },
+      {
+        "line": 1084,
+        "text": ""
+      },
+      {
+        "line": 1085,
+        "text": "            \"graph_paths\":"
+      },
+      {
+        "line": 1086,
+        "text": "                bundle.graph_paths,"
+      },
+      {
+        "line": 1087,
+        "text": ""
+      },
+      {
+        "line": 1088,
+        "text": "            \"method_nodes\":"
+      },
+      {
+        "line": 1089,
+        "text": "                bundle.method_nodes,"
+      },
+      {
+        "line": 1090,
+        "text": ""
+      },
+      {
+        "line": 1091,
+        "text": "            \"contradictions\":"
+      },
+      {
+        "line": 1092,
+        "text": "                bundle.contradictions,"
+      },
+      {
+        "line": 1093,
+        "text": ""
+      },
+      {
+        "line": 1094,
+        "text": "            \"deep_relations\":"
+      },
+      {
+        "line": 1095,
+        "text": "                deep_relations,"
+      },
+      {
+        "line": 1096,
+        "text": ""
+      },
+      {
+        "line": 1097,
+        "text": "            \"depth_profiles\":"
+      },
+      {
+        "line": 1098,
+        "text": "                depth_profiles,"
+      },
+      {
+        "line": 1099,
+        "text": ""
+      },
+      {
+        "line": 1100,
+        "text": "            \"research_gap\": ("
+      },
+      {
+        "line": 1101,
+        "text": "                {"
+      },
+      {
+        "line": 1102,
+        "text": "                    \"id\":"
+      },
+      {
+        "line": 1103,
+        "text": "                        bundle.research_gap.id,"
+      },
+      {
+        "line": 1104,
+        "text": ""
+      },
+      {
+        "line": 1105,
+        "text": "                    \"missing_evidence\":"
+      },
+      {
+        "line": 1106,
+        "text": "                        bundle.research_gap.missing_evidence,"
+      },
+      {
+        "line": 1107,
+        "text": ""
+      },
+      {
+        "line": 1108,
+        "text": "                    \"possible_next_steps\":"
+      },
+      {
+        "line": 1109,
+        "text": "                        bundle.research_gap.possible_next_steps,"
+      },
+      {
+        "line": 1110,
+        "text": ""
+      },
+      {
+        "line": 1111,
+        "text": "                    \"confidence\":"
+      },
+      {
+        "line": 1112,
+        "text": "                        bundle.research_gap.confidence,"
+      },
+      {
+        "line": 1113,
+        "text": "                }"
+      },
+      {
+        "line": 1114,
+        "text": "                if bundle.research_gap"
+      },
+      {
+        "line": 1115,
+        "text": "                else None"
+      },
+      {
+        "line": 1116,
+        "text": "            ),"
+      },
+      {
+        "line": 1117,
+        "text": "        }"
+      },
+      {
+        "line": 1118,
+        "text": ""
+      },
+      {
+        "line": 1119,
+        "text": "    def contextualize_question("
+      },
+      {
+        "line": 1120,
+        "text": "        self,"
+      },
+      {
+        "line": 1121,
+        "text": "        question: str,"
+      },
+      {
+        "line": 1122,
+        "text": "        bundle,"
+      },
+      {
+        "line": 1123,
+        "text": "    ) -> str:"
+      },
+      {
+        "line": 1124,
+        "text": "        \"\"\"Anexa contexto relacional à síntese LOCAL."
+      },
+      {
+        "line": 1125,
+        "text": ""
+      },
+      {
+        "line": 1126,
+        "text": "        O contexto não se apresenta como facto documental."
+      },
+      {
+        "line": 1127,
+        "text": "        \"\"\""
+      },
+      {
+        "line": 1128,
+        "text": ""
+      },
+      {
+        "line": 1129,
+        "text": "        payload = self._context_payload("
+      },
+      {
+        "line": 1130,
+        "text": "            bundle"
+      },
+      {
+        "line": 1131,
+        "text": "        )"
+      },
+      {
+        "line": 1132,
+        "text": ""
+      },
+      {
+        "line": 1133,
+        "text": "        facet_bundle = self.m07.analyze("
+      },
+      {
+        "line": 1134,
+        "text": "            question,"
+      },
+      {
+        "line": 1135,
+        "text": "            modalities=[\"text\"],"
+      },
+      {
+        "line": 1136,
+        "text": "            metadata={"
+      },
+      {
+        "line": 1137,
+        "text": "                \"runtime_source\": \"MilkAI.query\","
+      },
+      {
+        "line": 1138,
+        "text": "            },"
+      },
+      {
+        "line": 1139,
+        "text": "            evidence_refs=["
+      },
+      {
+        "line": 1140,
+        "text": "                ref.id"
+      },
+      {
+        "line": 1141,
+        "text": "                for ref in bundle.references"
+      },
+      {
+        "line": 1142,
+        "text": "            ],"
+      },
+      {
+        "line": 1143,
+        "text": "        )"
+      },
+      {
+        "line": 1144,
+        "text": ""
+      },
+      {
+        "line": 1145,
+        "text": "        # M07 vem primeiro para não ser perdido"
+      },
+      {
+        "line": 1146,
+        "text": "        # em qualquer redução de contexto."
+      },
+      {
+        "line": 1147,
+        "text": "        payload = {"
+      },
+      {
+        "line": 1148,
+        "text": "            \"m07_active_mesh\":"
+      },
+      {
+        "line": 1149,
+        "text": "                facet_bundle.to_context_dict(),"
+      },
+      {
+        "line": 1150,
+        "text": "            **payload,"
+      },
+      {
+        "line": 1151,
+        "text": "        }"
+      },
+      {
+        "line": 1152,
+        "text": ""
+      },
+      {
+        "line": 1153,
+        "text": "        payload[\"deep_motor_continuity\"] = ("
+      },
+      {
+        "line": 1154,
+        "text": "            self.deep_motor_continuity.context_for(question)"
+      },
+      {
+        "line": 1155,
+        "text": "        )"
+      },
+      {
+        "line": 1156,
+        "text": ""
+      },
+      {
+        "line": 1157,
+        "text": "        payload[\"territorial_relational_memory\"] = ("
+      },
+      {
+        "line": 1158,
+        "text": "            self.territorial_relational_memory.context_for(question)"
+      },
+      {
+        "line": 1159,
+        "text": "        )"
+      },
+      {
+        "line": 1160,
+        "text": ""
+      },
+      {
+        "line": 1161,
+        "text": "        payload[\"atlas_vivo_fala\"] = ("
+      },
+      {
+        "line": 1162,
+        "text": "            self.atlas_vivo_fala.context_for(question)"
+      },
+      {
+        "line": 1163,
+        "text": "        )"
+      },
+      {
+        "line": 1164,
+        "text": ""
+      },
+      {
+        "line": 1165,
+        "text": "        payload[\"fala_territorial_binding\"] = ("
+      },
+      {
+        "line": 1166,
+        "text": "            self.fala_territorial_binding.context_for(question)"
+      },
+      {
+        "line": 1167,
+        "text": "        )"
+      },
+      {
+        "line": 1168,
+        "text": ""
+      },
+      {
+        "line": 1169,
+        "text": "        payload[\"core_orchestration\"] = self.core_orchestration.context_for(question)"
+      },
+      {
+        "line": 1170,
+        "text": ""
+      },
+      {
+        "line": 1171,
+        "text": "        # MILK_COGNITIVE_CONTROL_FIRST_CLASS_MAX_RUNTIME_V1"
+      },
+      {
+        "line": 1172,
+        "text": "        if not hasattr(self, \"cognitive_control_first_class\"):"
+      },
+      {
+        "line": 1173,
+        "text": "            self.cognitive_control_first_class = CognitiveControlFirstClass(self.state_dir, self)"
+      },
+      {
+        "line": 1174,
+        "text": "        payload[\"cognitive_control_first_class\"] = self.cognitive_control_first_class.context_for(question)"
+      },
+      {
+        "line": 1175,
+        "text": ""
+      },
+      {
+        "line": 1176,
+        "text": "        # MILK_EPISTEMIC_FABRIC_MAX_RUNTIME_V1"
+      },
+      {
+        "line": 1177,
+        "text": "        if not hasattr(self, \"epistemic_fabric_max\"):"
+      },
+      {
+        "line": 1178,
+        "text": "            self.epistemic_fabric_max = EpistemicFabricMax(self.state_dir, self)"
+      },
+      {
+        "line": 1179,
+        "text": "        payload[\"epistemic_fabric\"] = self.epistemic_fabric_max.context_for(question)"
+      },
+      {
+        "line": 1180,
+        "text": ""
+      },
+      {
+        "line": 1181,
+        "text": "        # MILK_SONIC_TOTAL_ART_CONTEXT_V1"
+      },
+      {
+        "line": 1182,
+        "text": "        payload[\"sonic_total_art\"] = self.sonic_total_art_memory.context_for(question)"
+      },
+      {
+        "line": 1183,
+        "text": ""
+      },
+      {
+        "line": 1184,
+        "text": "        # MILK_VISUAL_PERCEPTION_DEEP_CONTEXT_V1"
+      },
+      {
+        "line": 1185,
+        "text": "        payload[\"visual_perception_deep\"] = self.visual_perception_deep_memory.context_for(question)"
+      },
+      {
+        "line": 1186,
+        "text": ""
+      }
+    ]
+  },
+  "backup_count": 19,
+  "chronology": [
+    {
+      "stamp": "20260927155846",
+      "path": "_MILK_BACKUPS\\DEEP_MOTOR_CONTINUITY_20260927_155846\\src\\milk_ai\\runtime_research_bridge.py",
+      "cognitive": false,
+      "epistemic": false,
+      "fusion": false,
+      "complexity": false,
+      "sha256": "18c7099e143b400dc2a6a6d60465268cd2b4fa1586d288ecb0387368bada5c87"
+    },
+    {
+      "stamp": "20260927162449",
+      "path": "_MILK_BACKUPS\\TERRITORIAL_INTEROPERABILITY_20260927_162449\\src\\milk_ai\\runtime_research_bridge.py",
+      "cognitive": false,
+      "epistemic": false,
+      "fusion": false,
+      "complexity": false,
+      "sha256": "61f7c2a81bb6dec7b3340d2fd5a906612d812ead26ce60bcdc2b17539fe990f0"
+    },
+    {
+      "stamp": "20260927164710",
+      "path": "_MILK_BACKUPS\\TERRITORIO_MEMORIA_RELACIONAL_MAX_20260927_164710\\src\\milk_ai\\runtime_research_bridge.py",
+      "cognitive": false,
+      "epistemic": false,
+      "fusion": false,
+      "complexity": false,
+      "sha256": "f659fd8bcac8dbf2a5795b4c30237eda6abcec87689c0439745a64044ceb2ed3"
+    },
+    {
+      "stamp": "20260927170353",
+      "path": "_MILK_BACKUPS\\ATLAS_VIVO_FALA_MAX_20260927_170353\\src\\milk_ai\\runtime_research_bridge.py",
+      "cognitive": false,
+      "epistemic": false,
+      "fusion": false,
+      "complexity": false,
+      "sha256": "738e608697578965d464dde585f2a52e20f439d20a2674529d69688b2051f942"
+    },
+    {
+      "stamp": "20260927171408",
+      "path": "_MILK_BACKUPS\\ATLAS_VIVO_FALA_FIX1_20260927_171408\\src\\milk_ai\\runtime_research_bridge.py",
+      "cognitive": false,
+      "epistemic": false,
+      "fusion": false,
+      "complexity": false,
+      "sha256": "738e608697578965d464dde585f2a52e20f439d20a2674529d69688b2051f942"
+    },
+    {
+      "stamp": "20260927172226",
+      "path": "_MILK_BACKUPS\\ATLAS_VIVO_FALA_FIX2_20260927_172226\\src\\milk_ai\\runtime_research_bridge.py",
+      "cognitive": false,
+      "epistemic": false,
+      "fusion": false,
+      "complexity": false,
+      "sha256": "738e608697578965d464dde585f2a52e20f439d20a2674529d69688b2051f942"
+    },
+    {
+      "stamp": "20260927172940",
+      "path": "_MILK_BACKUPS\\FALA_TERRITORIAL_BINDING_MAX_20260927_172940\\src\\milk_ai\\runtime_research_bridge.py",
+      "cognitive": false,
+      "epistemic": false,
+      "fusion": false,
+      "complexity": false,
+      "sha256": "617c6a6a4a11fbdb65ee4a5608b471efd2598bc4a21d07561b8910ead396b32c"
+    },
+    {
+      "stamp": "20260927173748",
+      "path": "_MILK_BACKUPS\\ATLAS_VIVO_WEBGL_20260927_173748\\src\\milk_ai\\runtime_research_bridge.py",
+      "cognitive": false,
+      "epistemic": false,
+      "fusion": false,
+      "complexity": false,
+      "sha256": "4b4772a8e8d5525f506f1ad59d741bdc90304bc73cb51ba53837a775575a4cd7"
+    },
+    {
+      "stamp": "20260927192005",
+      "path": "_MILK_BACKUPS\\CORE_CONSOLIDATION_20260927_192005\\src\\milk_ai\\runtime_research_bridge.py",
+      "cognitive": false,
+      "epistemic": false,
+      "fusion": false,
+      "complexity": false,
+      "sha256": "e1a23d4309d90f8c2afafdbde0bd69ed484f2f0c91697c23599c2555a3bb59ff"
+    },
+    {
+      "stamp": "20260927192848",
+      "path": "_MILK_BACKUPS\\COGNITIVE_CONTROL_GRAPH_20260927_192848\\src\\milk_ai\\runtime_research_bridge.py",
+      "cognitive": false,
+      "epistemic": false,
+      "fusion": false,
+      "complexity": false,
+      "sha256": "5aa4477aa17d6815d27c8d692a1b22ef4e87e3ff7d050a3b12c8a0a3bef3f057"
+    },
+    {
+      "stamp": "20260927193759",
+      "path": "_MILK_BACKUPS\\COGNITIVE_FIRST_CLASS_20260927_193759\\src\\milk_ai\\runtime_research_bridge.py",
+      "cognitive": false,
+      "epistemic": false,
+      "fusion": false,
+      "complexity": false,
+      "sha256": "5aa4477aa17d6815d27c8d692a1b22ef4e87e3ff7d050a3b12c8a0a3bef3f057"
+    },
+    {
+      "stamp": "20260927195301",
+      "path": "_MILK_BACKUPS\\EPISTEMIC_FABRIC_20260927_195301\\src\\milk_ai\\runtime_research_bridge.py",
+      "cognitive": false,
+      "epistemic": false,
+      "fusion": false,
+      "complexity": false,
+      "sha256": "c7b7f7e56b3b10db2565dfe7513b93f2d56a8ca08e089562b7903bc4bb963d33"
+    },
+    {
+      "stamp": "20260927211826",
+      "path": "_MILK_BACKUPS\\SONIC_TOTAL_ART_20260927_211826\\src\\milk_ai\\runtime_research_bridge.py",
+      "cognitive": false,
+      "epistemic": false,
+      "fusion": false,
+      "complexity": false,
+      "sha256": "130d9683e2796bc11a2ae54529f6e9f7bb9a112c99983fb3c226b7439f7189b8"
+    },
+    {
+      "stamp": "20260927220459",
+      "path": "_MILK_BACKUPS\\VISUAL_DEEP_20260927_220459\\src\\milk_ai\\runtime_research_bridge.py",
+      "cognitive": false,
+      "epistemic": false,
+      "fusion": false,
+      "complexity": false,
+      "sha256": "c20d93f0efc6dde360237ba4c14364e64e9447c6723b89efd1b5d3e5f3f1d0af"
+    },
+    {
+      "stamp": "20260927220852",
+      "path": "_MILK_BACKUPS\\VISUAL_DEEP_FIX1_20260927_220852\\src\\milk_ai\\runtime_research_bridge.py",
+      "cognitive": false,
+      "epistemic": false,
+      "fusion": false,
+      "complexity": false,
+      "sha256": "c20d93f0efc6dde360237ba4c14364e64e9447c6723b89efd1b5d3e5f3f1d0af"
+    },
+    {
+      "stamp": "20260927224230",
+      "path": "_MILK_BACKUPS\\RCIT_20260927_224230\\src\\milk_ai\\runtime_research_bridge.py",
+      "cognitive": false,
+      "epistemic": false,
+      "fusion": false,
+      "complexity": false,
+      "sha256": "cbd450704631f6a18e3756f11caaabee140e019077d4628018e00b18b36cfb41"
+    },
+    {
+      "stamp": "20260927230122",
+      "path": "_MILK_BACKUPS\\MULTIMODAL_FUSION_20260927_230122\\src\\milk_ai\\runtime_research_bridge.py",
+      "cognitive": false,
+      "epistemic": false,
+      "fusion": false,
+      "complexity": false,
+      "sha256": "4349be783777729b8e72a8fbc2f20c1f2c0948a0baf6bbbd99ab59dcc3d82e73"
+    },
+    {
+      "stamp": "20260927230355",
+      "path": "_MILK_BACKUPS\\MULTIMODAL_FUSION_FIX1_20260927_230355\\src\\milk_ai\\runtime_research_bridge.py",
+      "cognitive": false,
+      "epistemic": false,
+      "fusion": false,
+      "complexity": false,
+      "sha256": "4349be783777729b8e72a8fbc2f20c1f2c0948a0baf6bbbd99ab59dcc3d82e73"
+    },
+    {
+      "stamp": "20260927231809",
+      "path": "_MILK_BACKUPS\\COMPLEXITY_SANDBOX_20260927_231809\\src\\milk_ai\\runtime_research_bridge.py",
+      "cognitive": false,
+      "epistemic": false,
+      "fusion": true,
+      "complexity": false,
+      "sha256": "8c88e12cff7a7e691c657cce4e39921d5874061ef0840a1a6aec04a721cb715b"
+    }
+  ],
+  "state_transitions": [
+    {
+      "from": "_MILK_BACKUPS\\MULTIMODAL_FUSION_FIX1_20260927_230355\\src\\milk_ai\\runtime_research_bridge.py",
+      "to": "_MILK_BACKUPS\\COMPLEXITY_SANDBOX_20260927_231809\\src\\milk_ai\\runtime_research_bridge.py",
+      "from_state": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "to_state": [
+        false,
+        false,
+        true,
+        false
+      ]
+    }
+  ],
+  "latest_good_backup": null,
+  "first_bad_after_latest_good": null,
+  "diff_latest_good_to_current": [],
+  "interpretation": {
+    "current_missing_cognitive": true,
+    "current_missing_epistemic": true,
+    "current_has_fusion": true,
+    "current_has_complexity": true,
+    "good_backup_available": false,
+    "safe_repair_requires_exact_diff_review": true,
+    "automatic_repair_performed": false
+  }
+}

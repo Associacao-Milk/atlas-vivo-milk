@@ -8,6 +8,8 @@ from dataclasses import dataclass
 from typing import Any, Callable
 
 
+from .model_routing import is_retired_model
+
 Transport = Callable[[str, dict[str, Any], dict[str, str], float], dict[str, Any]]
 
 
@@ -64,6 +66,8 @@ class MistralClient:
             raise MistralError("resposta de embeddings inválida") from exc
 
     def grounded_answer(self, question: str, contexts: list[dict[str, Any]]) -> dict[str, Any]:
+        if is_retired_model(self.chat_model):
+            raise MistralError("Modelo retirado da arquitetura MILK")
         evidence = [
             {
                 "citation": item["chunk_id"],

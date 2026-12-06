@@ -1,0 +1,330 @@
+{
+  "schema": "milk.epistemic_selector_calibration.audit.v1",
+  "mode": "READ_ONLY",
+  "canonical_state_mutation": false,
+  "network_used": false,
+  "runtime_graph": {
+    "nodes": 6601,
+    "edges": 8107
+  },
+  "method_repertoire": {
+    "count": 8,
+    "entries": [
+      {
+        "key": "method_nodes",
+        "value": 26
+      },
+      {
+        "key": "curatorial_work_nodes",
+        "value": 11
+      },
+      {
+        "key": "curatorial_device_nodes",
+        "value": 4
+      },
+      {
+        "key": "edges",
+        "value": 9
+      },
+      {
+        "key": "total_repertory_nodes",
+        "value": 41
+      },
+      {
+        "key": "addendum_nodes",
+        "value": 33
+      },
+      {
+        "key": "addendum_edges",
+        "value": 32
+      },
+      {
+        "key": "palavra_ritual_opening",
+        "value": {
+          "marker": "milk.palavra_ritual.opening.v1",
+          "nodes_added": 29,
+          "edges_added": 17,
+          "edges_skipped_missing_node": 0,
+          "canonical_source": "biblioteca/palavra_ritual/00_FONTE_CANONICA_PALAVRA_RITUAL.md",
+          "no_parallel_store": true,
+          "m01_m19_modified": false
+        }
+      }
+    ]
+  },
+  "deep_relations": {
+    "count": 6,
+    "entries": [
+      {
+        "key": "profiles_attached",
+        "value": 36
+      },
+      {
+        "key": "new_nodes_created",
+        "value": 24
+      },
+      {
+        "key": "new_edges_created",
+        "value": 18
+      },
+      {
+        "key": "deep_relations",
+        "value": 17
+      },
+      {
+        "key": "constellations",
+        "value": 7
+      },
+      {
+        "key": "research_gaps",
+        "value": 3
+      }
+    ]
+  },
+  "deep_reasoning_rules": {
+    "count": 60,
+    "entries": [
+      {
+        "line": 1,
+        "text": "MILK_DEEP_REASONING"
+      },
+      {
+        "line": 3,
+        "text": "RULE 001"
+      },
+      {
+        "line": 4,
+        "text": "Never collapse observation into interpretation."
+      },
+      {
+        "line": 6,
+        "text": "RULE 002"
+      },
+      {
+        "line": 7,
+        "text": "Generate multiple NOEMA candidates when defensible."
+      },
+      {
+        "line": 9,
+        "text": "RULE 003"
+      },
+      {
+        "line": 10,
+        "text": "Preserve contradictory interpretations."
+      },
+      {
+        "line": 12,
+        "text": "RULE 004"
+      },
+      {
+        "line": 13,
+        "text": "Search across perception + body + memory + territory + time +"
+      },
+      {
+        "line": 14,
+        "text": "alterity + absence before declaring deep resonance."
+      },
+      {
+        "line": 16,
+        "text": "RULE 005"
+      },
+      {
+        "line": 17,
+        "text": "Semantic similarity alone is insufficient for Deep World."
+      },
+      {
+        "line": 19,
+        "text": "RULE 006"
+      },
+      {
+        "line": 20,
+        "text": "A strong resonance should modify the interpretation of both"
+      },
+      {
+        "line": 21,
+        "text": "connected elements."
+      },
+      {
+        "line": 23,
+        "text": "RULE 007"
+      },
+      {
+        "line": 24,
+        "text": "Retrieve evidence before historical, scientific or etymological claims."
+      },
+      {
+        "line": 26,
+        "text": "RULE 008"
+      },
+      {
+        "line": 27,
+        "text": "Separate:"
+      },
+      {
+        "line": 28,
+        "text": "OBSERVED"
+      },
+      {
+        "line": 29,
+        "text": "DOCUMENTED"
+      },
+      {
+        "line": 30,
+        "text": "REMEMBERED"
+      },
+      {
+        "line": 31,
+        "text": "INFERRED"
+      },
+      {
+        "line": 32,
+        "text": "HYPOTHESIZED"
+      },
+      {
+        "line": 33,
+        "text": "IMAGINED"
+      },
+      {
+        "line": 34,
+        "text": "PROVOCATIVE."
+      },
+      {
+        "line": 36,
+        "text": "RULE 009"
+      },
+      {
+        "line": 37,
+        "text": "Preserve source provenance."
+      },
+      {
+        "line": 39,
+        "text": "RULE 010"
+      },
+      {
+        "line": 40,
+        "text": "Do not automatically repair invented language."
+      },
+      {
+        "line": 42,
+        "text": "RULE 011"
+      },
+      {
+        "line": 43,
+        "text": "Search productive deviation before treating anomaly as error."
+      },
+      {
+        "line": 45,
+        "text": "RULE 012"
+      },
+      {
+        "line": 46,
+        "text": "Represent missing expected elements as possible ABSENCE."
+      },
+      {
+        "line": 48,
+        "text": "RULE 013"
+      },
+      {
+        "line": 49,
+        "text": "Absence of evidence is not automatically evidence of absence."
+      },
+      {
+        "line": 51,
+        "text": "RULE 014"
+      },
+      {
+        "line": 52,
+        "text": "Create competing protentions where multiple futures are plausible."
+      },
+      {
+        "line": 54,
+        "text": "RULE 015"
+      },
+      {
+        "line": 55,
+        "text": "Expectation rupture may create a Dopaphany candidate."
+      },
+      {
+        "line": 57,
+        "text": "RULE 016"
+      },
+      {
+        "line": 58,
+        "text": "Dopaphany requires more than surprise."
+      },
+      {
+        "line": 60,
+        "text": "RULE 017"
+      },
+      {
+        "line": 61,
+        "text": "Human agency contributes to experiential significance."
+      },
+      {
+        "line": 63,
+        "text": "RULE 018"
+      },
+      {
+        "line": 64,
+        "text": "Do not explain experiential provocations prematurely."
+      },
+      {
+        "line": 66,
+        "text": "RULE 019"
+      },
+      {
+        "line": 67,
+        "text": "Territory includes lived, remembered, historical and imagined place."
+      },
+      {
+        "line": 69,
+        "text": "RULE 020"
+      },
+      {
+        "line": 70,
+        "text": "Coordinates never exhaust place."
+      },
+      {
+        "line": 72,
+        "text": "RULE 021"
+      },
+      {
+        "line": 73,
+        "text": "Memory is reconstructive and may contain competing versions."
+      },
+      {
+        "line": 75,
+        "text": "RULE 022"
+      },
+      {
+        "line": 76,
+        "text": "A testimony remains attributable to its speaker."
+      },
+      {
+        "line": 78,
+        "text": "RULE 023"
+      },
+      {
+        "line": 79,
+        "text": "Do not convert community narrative into universal fact."
+      },
+      {
+        "line": 81,
+        "text": "RULE 024"
+      },
+      {
+        "line": 82,
+        "text": "Ask the human when uncertainty concerns authorial intention."
+      },
+      {
+        "line": 84,
+        "text": "RULE 025"
+      },
+      {
+        "line": 85,
+        "text": "Preserve the singular before optimization."
+      }
+    ]
+  },
+  "status": "MILK_EPISTEMIC_SELECTOR_CALIBRATION_AUDIT_CONFIRMED"
+}

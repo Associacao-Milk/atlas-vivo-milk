@@ -1,0 +1,178 @@
+{
+  "schema": "milk.retrieval.rare_literal_recall.v1",
+  "status": "RARE_LITERAL_RECALL_CONFIRMED",
+  "dopafania": {
+    "canonical_recovered": true,
+    "exact_phrase": true,
+    "rare_term_fallback": true,
+    "statistical_score": 0.0,
+    "source_id": "sha256:8c9f7310d61e6251cc6945205688c395da036b5854e229fe21399b4e649dcd70"
+  },
+  "canonical_validation": {
+    "tested": 8,
+    "recovered": 8,
+    "all_recovered": true,
+    "details": {
+      "devolver sabor à palavra alijada pelo saber": {
+        "canonical_recovered": true,
+        "positions": [
+          1,
+          2,
+          4,
+          6,
+          13,
+          19
+        ],
+        "exact_phrase": true,
+        "rare_fallback": false,
+        "score": 1.0
+      },
+      "palavra dobrada pelo chão": {
+        "canonical_recovered": true,
+        "positions": [
+          1,
+          8,
+          10,
+          20
+        ],
+        "exact_phrase": true,
+        "rare_fallback": false,
+        "score": 0.565213350506695
+      },
+      "superlativo do nada": {
+        "canonical_recovered": true,
+        "positions": [
+          2,
+          7,
+          12,
+          17
+        ],
+        "exact_phrase": true,
+        "rare_fallback": false,
+        "score": 0.33886321080656023
+      },
+      "Curadoria da Sabotagem": {
+        "canonical_recovered": true,
+        "positions": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "exact_phrase": true,
+        "rare_fallback": false,
+        "score": 0.7264106474581126
+      },
+      "Palavra Salivada": {
+        "canonical_recovered": true,
+        "positions": [
+          1,
+          2,
+          10,
+          11,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "exact_phrase": true,
+        "rare_fallback": false,
+        "score": 0.7275673778017736
+      },
+      "Isoglossa Ritual": {
+        "canonical_recovered": true,
+        "positions": [
+          3,
+          5,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          18,
+          19
+        ],
+        "exact_phrase": true,
+        "rare_fallback": false,
+        "score": 0.086590583164316
+      },
+      "Escuta Identitária": {
+        "canonical_recovered": true,
+        "positions": [
+          2,
+          3,
+          5,
+          8,
+          9,
+          10,
+          11
+        ],
+        "exact_phrase": true,
+        "rare_fallback": false,
+        "score": 0.6747934592518675
+      },
+      "Dopafania": {
+        "canonical_recovered": true,
+        "positions": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "exact_phrase": true,
+        "rare_fallback": true,
+        "score": 0.0
+      }
+    }
+  },
+  "negative_control": {
+    "approximate_hits_allowed": 20,
+    "false_literal_hits": 0,
+    "passed": true
+  },
+  "architecture": {
+    "tfidf_preserved": true,
+    "semantic_channel_preserved": true,
+    "max_features_preserved": true,
+    "statistical_scores_preserved": true,
+    "literal_rare_recall_added": true,
+    "corpus_modified": false,
+    "source_modified": false,
+    "M01_M19_modified": false,
+    "network_used": false,
+    "remote_push": false
+  },
+  "opening": {
+    "rare_word_not_erased_by_frequency_cutoff": true,
+    "neologism_recall": true,
+    "regionalism_literal_recall": true,
+    "toponym_literal_recall": true,
+    "singular_expression_literal_recall": true
+  }
+}

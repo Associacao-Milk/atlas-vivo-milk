@@ -259,13 +259,14 @@ COMPLIANCE_PROFILES = {
                         "semantic_interop", "technical_interop"],
     },
     "arpgu": {
-        "instrument": "ARPGU (Administrative Modernization)",
-        "official_source": "Resolução do Conselho de Ministros",
-        "version": "vigent (review_2026_status=unconfirmed)",
-        "effective_date": "varies",
-        "role": "public_administration",
-        "requirements": ["digital_services", "interoperability",
-                        "citizen_centric", "data_protection"],
+        "instrument": "Arquitetura de Referência para Plataformas de Gestão Urbana (ARPGU)",
+        "official_source": "https://digital.gov.pt/pt/estrategia-digital/territorios-inteligentes",
+        "version": "ENTI / RCM 176/2023, alterada pela RCM 119/2024; review_2026_status=unconfirmed",
+        "effective_date": "referential_requires_current_version_check",
+        "role": "urban_management_platform_reference_architecture",
+        "requirements": ["interoperability_interface_requirements",
+                         "data_model_catalogue_alignment",
+                         "platform_conformity_assessment_required"],
     },
     "iap_rnid": {
         "instrument": "iAP/RNID (Plataforma de Interoperabilidade)",
@@ -317,6 +318,9 @@ class ComplianceAssessment:
     evidence_missing: list[str] = field(default_factory=list)
     human_review: bool = False
     decision_effect: str = "proceed"
+    evidence_truth_verified: bool = False
+    legal_certification: bool = False
+    production_authority: bool = False
     timestamp: str = field(default_factory=_now)
     schema_version: str = "compliance.v1"
 
@@ -328,6 +332,9 @@ class ComplianceAssessment:
                 "evidence_missing": self.evidence_missing,
                 "human_review": self.human_review,
                 "decision_effect": self.decision_effect,
+                "evidence_truth_verified": self.evidence_truth_verified,
+                "legal_certification": self.legal_certification,
+                "production_authority": self.production_authority,
                 "timestamp": self.timestamp,
                 "schema_version": self.schema_version}
 
@@ -361,7 +368,7 @@ class ComplianceKernel:
             # RGPD: only if personal data
             if key == "rgpd" and not personal_data:
                 applicable = True
-                reason = "applies to any data processing (proportionate assessment)"
+                reason = "caller did not declare personal data; applicability and data classification require evidence"
             # iAP: only if public entity
             if key == "iap_rnid" and not public_service:
                 applicable = False
@@ -377,20 +384,20 @@ class ComplianceKernel:
 
             state = "ASSESSMENT_REQUIRED" if applicable else "NOT_APPLICABLE"
             if applicable and key == "eu_ai_act":
-                # Don't classify all MILK as high-risk
-                state = "CONFORMS_TECHNICALLY"
+                # A use-case label does not prove risk classification or controls.
+                assessment.evidence_missing.extend([
+                    f"{key}:risk_classification:not_supplied_in_request",
+                    f"{key}:human_oversight:not_supplied_in_request",
+                    f"{key}:logging:not_supplied_in_request",
+                ])
                 if use_case and "prohibited" in use_case.lower():
                     state = "BLOCKED"
-                assessment.evidence_present.extend([
-                    f"{key}:risk_classification:not_high_risk_for_cultural_heritage",
-                    f"{key}:human_oversight:present",
-                    f"{key}:logging:present",
-                ])
+                    reason = "precautionary keyword block pending competent review; not a legal classification"
 
             if applicable and key == "rgpd":
-                assessment.evidence_present.extend([
-                    f"{key}:lawful_basis:consent_or_legitimate_interest",
-                    f"{key}:data_minimization:cultural_text_not_personal",
+                assessment.evidence_missing.extend([
+                    f"{key}:lawful_basis:not_supplied_in_request",
+                    f"{key}:data_minimization:not_supplied_in_request",
                 ])
 
             assessment.profiles.append({
@@ -414,8 +421,9 @@ class ComplianceKernel:
             assessment.human_review = True
             assessment.decision_effect = "proceed_with_review"
         else:
-            assessment.overall_state = "CONFORMS_TECHNICALLY"
-            assessment.decision_effect = "proceed"
+            assessment.overall_state = "NOT_ASSESSED"
+            assessment.human_review = True
+            assessment.decision_effect = "proceed_with_review"
 
         return assessment
 

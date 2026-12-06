@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """MILK IA — Local Intelligence Fabric.
 
-Orchestrates: GPU resource manager, local model registry (gpt-oss, embeddings,
+Orchestrates: GPU resource manager, local model registry (Mistral via Ollama, embeddings,
 reranker), retrieval pipeline (sparse+dense→RRF→rerank), tool layer (MCP/API),
 agent fabric, continuous learning event loop, expanded live dashboard.
 
@@ -113,21 +113,9 @@ orchestrator = ResourceOrchestrator()
 class LocalModelRegistry:
     def __init__(self):
         self.models: dict[str, dict] = {}
-        self.gptoss_url = "http://localhost:8009"
-        self.gptoss_pid = None
-        pid_file = STATE / "gptoss_pid.json"
-        if pid_file.exists():
-            try:
-                self.gptoss_pid = json.load(open(pid_file))["pid"]
-            except: pass
         self.register_models()
 
     def register_models(self):
-        self.models["gpt-oss-20b"] = {
-            "type": "reasoning", "backend": "llama.cpp",
-            "endpoint": self.gptoss_url, "pid": self.gptoss_pid,
-            "status": "starting" if self.gptoss_pid else "offline",
-            "vram_requirement_gb": 8.0, "quantization": "GGUF"}
         self.models["milk-neural"] = {
             "type": "classifier", "backend": "pytorch",
             "device": str(DEVICE), "status": "loaded",
@@ -140,34 +128,14 @@ class LocalModelRegistry:
             "type": "embedding", "backend": "tfidf-hash" if not CUDA else "pytorch",
             "status": "ready", "dim": 384, "note": "local hash-based multilingual embeddings"}
 
-    def gptoss_health(self):
-        """Check if gpt-oss server is responding."""
-        import urllib.request
-        try:
-            req = urllib.request.Request(f"{self.gptoss_url}/health", method="GET")
-            with urllib.request.urlopen(req, timeout=3) as resp:
-                return resp.status == 200
-        except:
-            return False
-
-    def gptoss_chat(self, messages: list[dict], max_tokens=512, temperature=0.3):
-        """Send chat to local gpt-oss-20b."""
-        import urllib.request
-        payload = {"model": "gpt-oss-20b", "messages": messages,
-                   "max_tokens": max_tokens, "temperature": temperature,
-                   "stream": False}
-        try:
-            req = urllib.request.Request(f"{self.gptoss_url}/v1/chat/completions",
-                data=json.dumps(payload).encode("utf-8"),
-                headers={"Content-Type": "application/json"}, method="POST")
-            with urllib.request.urlopen(req, timeout=60) as resp:
-                r = json.loads(resp.read().decode("utf-8"))
-                return r.get("choices", [{}])[0].get("message", {}).get("content", "")
-        except Exception as e:
-            return f"[gpt-oss unavailable: {e}]"
-
     def status(self):
-        self.models["gpt-oss-20b"]["status"] = "online" if self.gptoss_health() else ("starting" if self.gptoss_pid else "offline")
+        from milk_ai.provider_adapter import OLLAMA_URL, _ollama_list
+        from milk_ai.model_routing import RIGOR_MODEL
+
+        self.models[RIGOR_MODEL] = {
+            "type": "reasoning", "backend": "ollama", "endpoint": OLLAMA_URL,
+            "status": "online" if RIGOR_MODEL in _ollama_list() else "offline",
+        }
         return self.models
 
 model_registry = LocalModelRegistry()
@@ -195,8 +163,39 @@ class RetrievalPipeline:
         if self.index_path.exists():
             try:
                 d = json.loads(self.index_path.read_text(encoding="utf-8"))
+                # MILK_RETRIEVAL_CACHE_RESTORE_V1
+                current_docs = sum(1 for _ in CORPUS.glob("*.json"))
+
+                if d.get("doc_count", 0) != current_docs:
+                    print(
+                        f"  [Retrieval] Cache stale: "
+                        f"{d.get('doc_count', 0)} != {current_docs}; rebuilding"
+                    )
+                    self._build_index()
+                    return
+
                 self.idf = d.get("idf", {})
-                self.stats["index_size"] = len(d.get("chunks", []))
+                self.chunks = d.get("chunks", [])
+                self.lexical_vectors = []
+
+                # Reconstruir vetores baratos a partir dos chunks guardados.
+                for c in self.chunks:
+                    tc = Counter(self._features(c.get("text", "")))
+
+                    w = {
+                        t: (1 + math.log(n)) * self.idf.get(t, 0)
+                        for t, n in tc.items()
+                        if t in self.idf and n > 0
+                    }
+
+                    norm = math.sqrt(sum(v * v for v in w.values()))
+
+                    self.lexical_vectors.append(
+                        {k: v / norm for k, v in w.items()}
+                        if norm else {}
+                    )
+
+                self.stats["index_size"] = len(self.chunks)
                 print(f"  [Retrieval] Index loaded: {self.stats['index_size']} entries")
                 return
             except: pass
@@ -205,7 +204,7 @@ class RetrievalPipeline:
 
     def _build_index(self):
         """Build sparse TF-IDF index from first N documents for speed."""
-        docs = sorted(CORPUS.glob("*.json"))[:5000]  # sample for fast initial index
+        docs = sorted(CORPUS.glob("*.json"))  # full canonical corpus
         chunks = []
         term_counts = []
         doc_freq = Counter()
@@ -314,7 +313,7 @@ MILK_TOOLS = {
     "milk_retrieve": {"description": "Raw retrieval search", "params": {"query": "str", "limit": "int=10"}},
     "milk_rerank": {"description": "Rerank retrieval results", "params": {"query": "str", "candidates": "list"}},
     "milk_evidence": {"description": "Get evidence + citations for a query", "params": {"question": "str"}},
-    "milk_hypothesize": {"description": "Generate hypothesis from evidence (gpt-oss)", "params": {"evidence": "list"}},
+    "milk_hypothesize": {"description": "Generate hypothesis from evidence (Mistral via Ollama)", "params": {"evidence": "list"}},
     "milk_test_hypothesis": {"description": "Test a hypothesis against corpus", "params": {"hypothesis": "str"}},
     "milk_ontology_validate": {"description": "Validate document against MILK ontology (SHACL)", "params": {"doc": "dict"}},
     "milk_compliance_check": {"description": "Check compliance profiles (EIF/AI Act/ISO42001)", "params": {"governance": "dict"}},
@@ -349,13 +348,21 @@ def execute_tool(tool_name: str, params: dict) -> dict:
         ev_text = "\n".join(f"- {e.get('text','')[:200]}" for e in evidence[:5])
         prompt = [{"role":"system","content":"You are MILK AI hypothesis engine. Generate a falsifiable hypothesis from evidence. Output JSON: {hypothesis, falsification_criteria, confidence, provenance:MODEL_GENERATED}"},
                   {"role":"user","content":f"Evidence:\n{ev_text}\n\nGenerate a falsifiable hypothesis."}]
-        result = model_registry.gptoss_chat(prompt, max_tokens=256)
+        from milk_ai.model_routing import RIGOR_MODEL
+        from milk_ai.provider_adapter import _ollama_chat
+
+        result = _ollama_chat("\n".join(message["content"] for message in prompt), RIGOR_MODEL, timeout=60)
+        if result is None:
+            return {"hypothesis_output": None, "status": "model_unavailable"}
         return {"hypothesis_output": result, "provenance": "MODEL_GENERATED"}
     if tool_name == "milk_compliance_check":
         try:
             from milk_ai.compliance import assess_all
             assessments = assess_all(params.get("governance", {}))
-            return {"profiles": [{"profile_id": a.profile_id, "overall": a.overall} for a in assessments]}
+            return {"profiles": [{"profile_id": a.profile_id, "overall": a.overall,
+                                  "metadata_overall": a.metadata_overall,
+                                  "assessment_kind": a.assessment_kind,
+                                  "legal_certification": a.legal_certification} for a in assessments]}
         except Exception as e:
             return {"error": str(e)}
     if tool_name == "milk_export_ngsi":
@@ -644,16 +651,11 @@ class FabricHandler(BaseHTTPRequestHandler):
             classification = classify_text(q)
             self._json({"query": q, "results": reranked, "classification": classification,
                         "latency_ms": round((time.time()-t0)*1000, 1)}); return
-        if route == "/api/fabric/gptoss/chat":
-            q = params.get("q", "Hello")
-            result = model_registry.gptoss_chat([{"role":"user","content":q}])
-            self._json({"response": result, "model": "gpt-oss-20b"}); return
         self._json({"error": "unknown endpoint", "available": [
             "/milk-live", "/api/fabric/status", "/api/milk/status",
             "/api/milk/training/status", "/api/milk/training/events",
             "/api/fabric/tools", "/api/fabric/agents", "/api/fabric/models",
             "/api/fabric/retrieval/benchmark", "/api/fabric/query?q=...",
-            "/api/fabric/gptoss/chat?q=..."
         ]}, HTTPStatus.NOT_FOUND)
 
     def do_POST(self):
@@ -740,7 +742,6 @@ def serve(port=8766):
     print(f"  /api/fabric/query?q= — real query with retrieval+classification")
     print(f"  /api/fabric/tools — MILK tool registry")
     print(f"  /api/fabric/agents — agent registry")
-    print(f"  /api/fabric/gptoss/chat?q= — gpt-oss-20b local chat")
     print(f"  Continuous learning: ACTIVE (event-driven)")
     server.serve_forever()
 

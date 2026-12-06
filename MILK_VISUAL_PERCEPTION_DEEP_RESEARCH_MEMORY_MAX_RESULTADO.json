@@ -1,0 +1,70 @@
+{
+  "status": "MILK_VISUAL_PERCEPTION_DEEP_RESEARCH_MEMORY_MAX_CONFIRMED",
+  "research": {
+    "source_ledger": 44,
+    "library_documents": 16,
+    "field_provenance_entries": 272,
+    "full_copyrighted_sources_copied": false
+  },
+  "runtime_graph": {
+    "nodes": 6700,
+    "edges": 8222,
+    "visual_nodes_manifest": 68,
+    "visual_edges_manifest": 69,
+    "nodes_added_this_runtime": 68,
+    "edges_added_this_runtime": 69,
+    "optional_edges_added": 8,
+    "idempotent": true
+  },
+  "cognitive": {
+    "visual_context_in_default_runtime": true,
+    "visual_context_selected": 14,
+    "visual_methods_selected_by_semantic_selector": 8,
+    "visual_method_ids": [
+      "visual:method:melo_castro_videopoetry",
+      "visual:method:kundera_counterarchive_memory",
+      "visual:method:merleau_embodied_vision",
+      "visual:method:flusser_apparatus_audit",
+      "visual:method:melo_castro_limit_things",
+      "visual:method:milk_visual_constellation_reasoning",
+      "visual:method:phenomenological_suspension",
+      "visual:method:milk_technical_image_provenance_gate"
+    ]
+  },
+  "applied_visual": {
+    "low_level_structural_observation": true,
+    "technical_image_apparatus_audit": true,
+    "visual_constellation_constructor": true,
+    "object_recognition": false,
+    "identity_inference": false,
+    "sensitive_attribute_inference": false,
+    "emotion_inference": false,
+    "punctum_detection": false,
+    "depth_score": false
+  },
+  "neural": {
+    "registered_candidates": 5,
+    "active_models": 0,
+    "automatic_training": false,
+    "automatic_download": false
+  },
+  "governance": {
+    "network_used": false,
+    "automatic_learning": false,
+    "automatic_outreach": false,
+    "external_execution": "DENY",
+    "historical_influence_requires_evidence": true,
+    "low_level_not_semantics": true
+  },
+  "preserved": {
+    "M07": 31,
+    "M08_M14": true,
+    "multimodal_event_composer": true,
+    "deep_motor": true,
+    "semantic_reasoning_selector": true,
+    "epistemic_fabric": true,
+    "sonic_total_art": true,
+    "Atlas_FALA_application": true
+  },
+  "backup": "C:\\Users\\Utilizador\\MILK_AI_STATE_CANONICO\\_MILK_BACKUPS\\VISUAL_DEEP_FIX1_20260927_220852"
+}

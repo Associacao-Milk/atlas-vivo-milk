@@ -1,0 +1,1185 @@
+{
+  "status": "MILK_COGNITIVE_EPISTEMIC_DEEP_LOCATOR_AUDIT_CONFIRMED",
+  "mode": "READ_ONLY",
+  "canonical_state_modified": false,
+  "network_used": false,
+  "runtime_graph": {
+    "before": {
+      "nodes": 6816,
+      "edges": 8375
+    },
+    "after": {
+      "nodes": 6816,
+      "edges": 8375
+    },
+    "mutated_by_audit": false
+  },
+  "current_runtime": {
+    "direct_cognitive_control": false,
+    "direct_epistemic_fabric": false,
+    "direct_semantic_selector": false,
+    "direct_complexity": true,
+    "runtime_inventory_interesting": [],
+    "nested_interesting": []
+  },
+  "runtime_init": {
+    "assignments": [
+      {
+        "attr": "state_dir",
+        "line": 112,
+        "end_line": 112
+      },
+      {
+        "attr": "core_orchestration",
+        "line": 114,
+        "end_line": 114
+      },
+      {
+        "attr": "persist_traces",
+        "line": 115,
+        "end_line": 115
+      },
+      {
+        "attr": "max_context_chars",
+        "line": 116,
+        "end_line": 116
+      },
+      {
+        "attr": "graph",
+        "line": 118,
+        "end_line": 118
+      },
+      {
+        "attr": "repertoire_load",
+        "line": 121,
+        "end_line": 123
+      },
+      {
+        "attr": "depth_load",
+        "line": 126,
+        "end_line": 128
+      },
+      {
+        "attr": "visual_perception_deep_memory",
+        "line": 130,
+        "end_line": 132
+      },
+      {
+        "attr": "relational_creation_image_time_memory",
+        "line": 134,
+        "end_line": 136
+      },
+      {
+        "attr": "sonic_total_art_memory",
+        "line": 138,
+        "end_line": 140
+      },
+      {
+        "attr": "gate",
+        "line": 143,
+        "end_line": 147
+      },
+      {
+        "attr": "m07",
+        "line": 150,
+        "end_line": 150
+      },
+      {
+        "attr": "m08_m14",
+        "line": 152,
+        "end_line": 152
+      },
+      {
+        "attr": "multimodal_event",
+        "line": 154,
+        "end_line": 154
+      },
+      {
+        "attr": "multimodal_event_fusion_max",
+        "line": 156,
+        "end_line": 158
+      },
+      {
+        "attr": "complexity_sandbox_max",
+        "line": 160,
+        "end_line": 162
+      },
+      {
+        "attr": "deep_motor_continuity",
+        "line": 164,
+        "end_line": 164
+      },
+      {
+        "attr": "territorial_interoperability",
+        "line": 166,
+        "end_line": 166
+      },
+      {
+        "attr": "territorial_relational_memory",
+        "line": 168,
+        "end_line": 168
+      },
+      {
+        "attr": "atlas_vivo_fala",
+        "line": 171,
+        "end_line": 171
+      },
+      {
+        "attr": "fala_territorial_binding",
+        "line": 174,
+        "end_line": 178
+      },
+      {
+        "attr": "atlas_vivo_visual",
+        "line": 180,
+        "end_line": 183
+      },
+      {
+        "attr": "last_bundle",
+        "line": 184,
+        "end_line": 184
+      },
+      {
+        "attr": "trace_dir",
+        "line": 186,
+        "end_line": 190
+      }
+    ],
+    "has_cognitive_assignment": false,
+    "has_epistemic_assignment": false,
+    "has_complexity_assignment": true,
+    "has_fusion_assignment": true,
+    "source_span": [
+      {
+        "line": 105,
+        "text": "    def __init__("
+      },
+      {
+        "line": 106,
+        "text": "        self,"
+      },
+      {
+        "line": 107,
+        "text": "        state_dir: Path,"
+      },
+      {
+        "line": 108,
+        "text": "        *,"
+      },
+      {
+        "line": 109,
+        "text": "        persist_traces: bool = True,"
+      },
+      {
+        "line": 110,
+        "text": "        max_context_chars: int = 7000,"
+      },
+      {
+        "line": 111,
+        "text": "    ):"
+      },
+      {
+        "line": 112,
+        "text": "        self.state_dir = Path(state_dir)"
+      },
+      {
+        "line": 113,
+        "text": "        # MILK_CORE_CONSOLIDATION_ORCHESTRATION_MAX_RUNTIME_V1"
+      },
+      {
+        "line": 114,
+        "text": "        self.core_orchestration = CoreOrchestrationLayer(self.state_dir)"
+      },
+      {
+        "line": 115,
+        "text": "        self.persist_traces = persist_traces"
+      },
+      {
+        "line": 116,
+        "text": "        self.max_context_chars = max_context_chars"
+      },
+      {
+        "line": 117,
+        "text": ""
+      },
+      {
+        "line": 118,
+        "text": "        self.graph = SovereignHypergraph()"
+      },
+      {
+        "line": 119,
+        "text": ""
+      },
+      {
+        "line": 120,
+        "text": "        # Repertório existente + Palavra Ritual"
+      },
+      {
+        "line": 121,
+        "text": "        self.repertoire_load = load_method_repertory("
+      },
+      {
+        "line": 122,
+        "text": "            self.graph"
+      },
+      {
+        "line": 123,
+        "text": "        )"
+      },
+      {
+        "line": 124,
+        "text": ""
+      },
+      {
+        "line": 125,
+        "text": "        # Perfis e relações profundas já existentes"
+      },
+      {
+        "line": 126,
+        "text": "        self.depth_load = load_depth_profiles("
+      },
+      {
+        "line": 127,
+        "text": "            self.graph"
+      },
+      {
+        "line": 128,
+        "text": "        )"
+      },
+      {
+        "line": 129,
+        "text": "        # MILK_VISUAL_PERCEPTION_DEEP_RUNTIME_INIT_V1"
+      },
+      {
+        "line": 130,
+        "text": "        self.visual_perception_deep_memory = VisualPerceptionDeepMemory("
+      },
+      {
+        "line": 131,
+        "text": "            self.state_dir, self.graph"
+      },
+      {
+        "line": 132,
+        "text": "        )"
+      },
+      {
+        "line": 133,
+        "text": "        # MILK_RELATIONAL_CREATION_IMAGE_TIME_RUNTIME_INIT_V1"
+      },
+      {
+        "line": 134,
+        "text": "        self.relational_creation_image_time_memory = RelationalCreationImageTimeMemory("
+      },
+      {
+        "line": 135,
+        "text": "            self.state_dir, self.graph"
+      },
+      {
+        "line": 136,
+        "text": "        )"
+      },
+      {
+        "line": 137,
+        "text": "        # MILK_SONIC_TOTAL_ART_RUNTIME_INIT_V1"
+      },
+      {
+        "line": 138,
+        "text": "        self.sonic_total_art_memory = SonicTotalArtMemory("
+      },
+      {
+        "line": 139,
+        "text": "            self.state_dir, self.graph"
+      },
+      {
+        "line": 140,
+        "text": "        )"
+      },
+      {
+        "line": 141,
+        "text": ""
+      },
+      {
+        "line": 142,
+        "text": "        # Gate oficial da própria MILK."
+      },
+      {
+        "line": 143,
+        "text": "        self.gate = ResearchContextGate("
+      },
+      {
+        "line": 144,
+        "text": "            self.graph,"
+      },
+      {
+        "line": 145,
+        "text": "            retriever=self._graph_retriever,"
+      },
+      {
+        "line": 146,
+        "text": "            relevance_threshold=1.0,"
+      },
+      {
+        "line": 147,
+        "text": "        )"
+      },
+      {
+        "line": 148,
+        "text": ""
+      },
+      {
+        "line": 149,
+        "text": "        # M07_ACTIVE_MESH_RUNTIME_V2"
+      },
+      {
+        "line": 150,
+        "text": "        self.m07 = M07ActiveMesh()"
+      },
+      {
+        "line": 151,
+        "text": "        # M08_M14_RELATIONAL_RUNTIME_V1"
+      },
+      {
+        "line": 152,
+        "text": "        self.m08_m14 = M08M14RelationalPipeline(self.state_dir)"
+      },
+      {
+        "line": 153,
+        "text": "        # MULTIMODAL_EVENT_RUNTIME_V1"
+      },
+      {
+        "line": 154,
+        "text": "        self.multimodal_event = M07MultimodalEventComposer(self.m07)"
+      },
+      {
+        "line": 155,
+        "text": "        # MILK_MULTIMODAL_EVENT_FUSION_MAX_RUNTIME_INIT_V1"
+      },
+      {
+        "line": 156,
+        "text": "        self.multimodal_event_fusion_max = MultimodalEventFusionMax("
+      },
+      {
+        "line": 157,
+        "text": "            self.state_dir, self"
+      },
+      {
+        "line": 158,
+        "text": "        )"
+      },
+      {
+        "line": 159,
+        "text": "        # MILK_COMPLEXITY_SANDBOX_MAX_RUNTIME_INIT_V1"
+      },
+      {
+        "line": 160,
+        "text": "        self.complexity_sandbox_max = ComplexitySandboxMax("
+      },
+      {
+        "line": 161,
+        "text": "            self.state_dir, self"
+      },
+      {
+        "line": 162,
+        "text": "        )"
+      },
+      {
+        "line": 163,
+        "text": "        # DEEP_MOTOR_CONTINUITY_RUNTIME_V1"
+      },
+      {
+        "line": 164,
+        "text": "        self.deep_motor_continuity = DeepMotorContinuity(self.state_dir)"
+      },
+      {
+        "line": 165,
+        "text": "        # TERRITORIAL_INTEROPERABILITY_RUNTIME_V1"
+      },
+      {
+        "line": 166,
+        "text": "        self.territorial_interoperability = TerritorialInteroperabilityStore(self.state_dir)"
+      },
+      {
+        "line": 167,
+        "text": "        # TERRITORIAL_RELATIONAL_MEMORY_MAX_RUNTIME_V1"
+      },
+      {
+        "line": 168,
+        "text": "        self.territorial_relational_memory = TerritorialRelationalMemory(self.state_dir)"
+      },
+      {
+        "line": 169,
+        "text": "        self.territorial_relational_memory.register_with_runtime(self)"
+      },
+      {
+        "line": 170,
+        "text": "        # ATLAS_VIVO_FALA_MAX_RUNTIME_V1"
+      },
+      {
+        "line": 171,
+        "text": "        self.atlas_vivo_fala = AtlasVivoFALA(self.state_dir)"
+      },
+      {
+        "line": 172,
+        "text": "        self.atlas_vivo_fala.register_with_runtime(self)"
+      },
+      {
+        "line": 173,
+        "text": "        # FALA_TERRITORIAL_BINDING_MAX_RUNTIME_V1"
+      },
+      {
+        "line": 174,
+        "text": "        self.fala_territorial_binding = FALATerritorialBinding("
+      },
+      {
+        "line": 175,
+        "text": "            self.state_dir,"
+      },
+      {
+        "line": 176,
+        "text": "            self.territorial_relational_memory,"
+      },
+      {
+        "line": 177,
+        "text": "            self.atlas_vivo_fala,"
+      },
+      {
+        "line": 178,
+        "text": "        )"
+      },
+      {
+        "line": 179,
+        "text": "        # ATLAS_VIVO_WEBGL_SOVEREIGN_RUNTIME_V1"
+      },
+      {
+        "line": 180,
+        "text": "        self.atlas_vivo_visual = AtlasVivoVisualProjection("
+      },
+      {
+        "line": 181,
+        "text": "            self.state_dir,"
+      },
+      {
+        "line": 182,
+        "text": "            self.fala_territorial_binding,"
+      },
+      {
+        "line": 183,
+        "text": "        )"
+      },
+      {
+        "line": 184,
+        "text": "        self.last_bundle = None"
+      },
+      {
+        "line": 185,
+        "text": ""
+      },
+      {
+        "line": 186,
+        "text": "        self.trace_dir = ("
+      },
+      {
+        "line": 187,
+        "text": "            self.state_dir"
+      },
+      {
+        "line": 188,
+        "text": "            / \"state\""
+      },
+      {
+        "line": 189,
+        "text": "            / \"research_runtime\""
+      },
+      {
+        "line": 190,
+        "text": "        )"
+      },
+      {
+        "line": 191,
+        "text": ""
+      },
+      {
+        "line": 192,
+        "text": "        if self.persist_traces:"
+      },
+      {
+        "line": 193,
+        "text": "            self.trace_dir.mkdir("
+      },
+      {
+        "line": 194,
+        "text": "                parents=True,"
+      },
+      {
+        "line": 195,
+        "text": "                exist_ok=True,"
+      },
+      {
+        "line": 196,
+        "text": "            )"
+      }
+    ]
+  },
+  "bridge_markers": {
+    "MILK_COGNITIVE_CONTROL_FIRST_CLASS": [
+      1171
+    ],
+    "MILK_EPISTEMIC_FABRIC": [
+      1176
+    ],
+    "MILK_SEMANTIC_REASONING_SELECTOR": [],
+    "MILK_VISUAL_PERCEPTION_DEEP": [
+      129,
+      1184
+    ],
+    "MILK_RELATIONAL_CREATION_IMAGE_TIME": [
+      133,
+      1187
+    ],
+    "MILK_MULTIMODAL_EVENT_FUSION_MAX": [
+      155,
+      1190
+    ],
+    "MILK_COMPLEXITY_SANDBOX_MAX": [
+      159,
+      1193
+    ]
+  },
+  "file_presence": {
+    "cognitive_control_first_class.py": {
+      "exists": true,
+      "bytes": 10831,
+      "source_hits": [
+        {
+          "line": 26,
+          "token": "semantic_reasoning_selector",
+          "text": "from .semantic_reasoning_selector_max import SemanticReasoningSelectorMax"
+        },
+        {
+          "line": 26,
+          "token": "SemanticReasoningSelectorMax",
+          "text": "from .semantic_reasoning_selector_max import SemanticReasoningSelectorMax"
+        },
+        {
+          "line": 29,
+          "token": "CognitiveControlFirstClass",
+          "text": "class CognitiveControlFirstClass:"
+        },
+        {
+          "line": 47,
+          "token": "cognitive_control_first_class",
+          "text": "self.op_mem_dir = self.root / \"state\" / \"cognitive_control_first_class\""
+        },
+        {
+          "line": 51,
+          "token": "semantic_reasoning_selector",
+          "text": "self.semantic_reasoning_selector = SemanticReasoningSelectorMax(self.root, runtime)"
+        },
+        {
+          "line": 51,
+          "token": "SemanticReasoningSelectorMax",
+          "text": "self.semantic_reasoning_selector = SemanticReasoningSelectorMax(self.root, runtime)"
+        },
+        {
+          "line": 242,
+          "token": "semantic_reasoning_selector",
+          "text": "semantic_selection = self.semantic_reasoning_selector.select(question)"
+        }
+      ]
+    },
+    "semantic_reasoning_selector_max.py": {
+      "exists": true,
+      "bytes": 30048,
+      "source_hits": [
+        {
+          "line": 96,
+          "token": "SemanticReasoningSelectorMax",
+          "text": "class SemanticReasoningSelectorMax:"
+        },
+        {
+          "line": 227,
+          "token": "SemanticReasoningSelectorMax",
+          "text": "return [SemanticReasoningSelectorMax._plain(x) for x in obj]"
+        },
+        {
+          "line": 246,
+          "token": "SemanticReasoningSelectorMax",
+          "text": "out[name] = SemanticReasoningSelectorMax._plain("
+        },
+        {
+          "line": 286,
+          "token": "epistemic_fabric_max",
+          "text": "if hasattr(self.runtime, \"epistemic_fabric_max\"):"
+        },
+        {
+          "line": 286,
+          "token": "epistemic_fabric",
+          "text": "if hasattr(self.runtime, \"epistemic_fabric_max\"):"
+        },
+        {
+          "line": 287,
+          "token": "epistemic_fabric_max",
+          "text": "return self.runtime.epistemic_fabric_max.select_domains(question)"
+        },
+        {
+          "line": 287,
+          "token": "epistemic_fabric",
+          "text": "return self.runtime.epistemic_fabric_max.select_domains(question)"
+        },
+        {
+          "line": 652,
+          "token": "semantic_reasoning_selector",
+          "text": "\"schema\": \"milk.semantic_reasoning_selector.context.v1\","
+        }
+      ]
+    },
+    "epistemic_fabric_max.py": {
+      "exists": true,
+      "bytes": 16867,
+      "source_hits": [
+        {
+          "line": 35,
+          "token": "EpistemicFabricMax",
+          "text": "class EpistemicFabricMax:"
+        },
+        {
+          "line": 455,
+          "token": "epistemic_fabric",
+          "text": "\"schema\": \"milk.epistemic_fabric.context.v1\","
+        }
+      ]
+    }
+  },
+  "classes": [
+    {
+      "importable": true,
+      "module": "milk_ai.cognitive_control_first_class",
+      "class": "CognitiveControlFirstClass",
+      "signature": "(root: 'Path', runtime: 'Any')",
+      "source_file": "C:\\Users\\Utilizador\\MILK_AI_STATE_CANONICO\\src\\milk_ai\\cognitive_control_first_class.py",
+      "methods": [
+        {
+          "name": "authorize_external_candidate",
+          "signature": "(self, action: 'str', human_authorized: 'bool' = False) -> 'dict[str, Any]'"
+        },
+        {
+          "name": "context_for",
+          "signature": "(self, question: 'str', intent: 'str' = 'retrieve_and_decide') -> 'dict[str, Any]'"
+        },
+        {
+          "name": "stats",
+          "signature": "(self) -> 'dict[str, Any]'"
+        }
+      ]
+    },
+    {
+      "importable": true,
+      "module": "milk_ai.semantic_reasoning_selector_max",
+      "class": "SemanticReasoningSelectorMax",
+      "signature": "(root: 'Path', runtime: 'Any')",
+      "source_file": "C:\\Users\\Utilizador\\MILK_AI_STATE_CANONICO\\src\\milk_ai\\semantic_reasoning_selector_max.py",
+      "methods": [
+        {
+          "name": "select",
+          "signature": "(self, question: 'str') -> 'dict[str, Any]'"
+        },
+        {
+          "name": "select_deep_relations",
+          "signature": "(self, question: 'str', selected_methods: 'list[dict] | None' = None, limit: 'int' = 6)"
+        },
+        {
+          "name": "select_depth_profiles",
+          "signature": "(self, question: 'str', selected_methods: 'list[dict] | None' = None, limit: 'int' = 6)"
+        },
+        {
+          "name": "select_methods",
+          "signature": "(self, question: 'str', limit: 'int' = 8)"
+        },
+        {
+          "name": "select_rules",
+          "signature": "(self, question: 'str', limit: 'int' = 12)"
+        }
+      ]
+    },
+    {
+      "importable": true,
+      "module": "milk_ai.epistemic_fabric_max",
+      "class": "EpistemicFabricMax",
+      "signature": "(root: 'Path', runtime: 'Any')",
+      "source_file": "C:\\Users\\Utilizador\\MILK_AI_STATE_CANONICO\\src\\milk_ai\\epistemic_fabric_max.py",
+      "methods": [
+        {
+          "name": "build_trace",
+          "signature": "(self, question: 'str')"
+        },
+        {
+          "name": "context_for",
+          "signature": "(self, question: 'str') -> 'dict[str, Any]'"
+        },
+        {
+          "name": "ontology_summary",
+          "signature": "(self)"
+        },
+        {
+          "name": "select_deep_relations",
+          "signature": "(self, question: 'str', limit: 'int' = 4)"
+        },
+        {
+          "name": "select_domains",
+          "signature": "(self, question: 'str', limit: 'int' = 6)"
+        },
+        {
+          "name": "select_graph_nodes",
+          "signature": "(self, question: 'str', limit: 'int' = 16)"
+        },
+        {
+          "name": "select_methods",
+          "signature": "(self, question: 'str', limit: 'int' = 4)"
+        },
+        {
+          "name": "select_rules",
+          "signature": "(self, question: 'str', limit: 'int' = 8)"
+        }
+      ]
+    }
+  ],
+  "runtime_method_refs": {
+    "__init__": [],
+    "research": [],
+    "contextualize_question": [
+      "if not hasattr(self, \"cognitive_control_first_class\"):",
+      "self.cognitive_control_first_class = CognitiveControlFirstClass(self.state_dir, self)",
+      "payload[\"cognitive_control_first_class\"] = self.cognitive_control_first_class.context_for(question)",
+      "if not hasattr(self, \"epistemic_fabric_max\"):",
+      "self.epistemic_fabric_max = EpistemicFabricMax(self.state_dir, self)",
+      "payload[\"epistemic_fabric\"] = self.epistemic_fabric_max.context_for(question)",
+      "\"cognitive_control_first_class\":",
+      "payload.get(\"cognitive_control_first_class\"),",
+      "\"epistemic_fabric\":",
+      "payload.get(\"epistemic_fabric\"),"
+    ]
+  },
+  "source_hits_all_modules": {
+    "src\\milk_ai\\cognitive_control_first_class.py": [
+      {
+        "line": 26,
+        "token": "semantic_reasoning_selector",
+        "text": "from .semantic_reasoning_selector_max import SemanticReasoningSelectorMax"
+      },
+      {
+        "line": 26,
+        "token": "SemanticReasoningSelectorMax",
+        "text": "from .semantic_reasoning_selector_max import SemanticReasoningSelectorMax"
+      },
+      {
+        "line": 29,
+        "token": "CognitiveControlFirstClass",
+        "text": "class CognitiveControlFirstClass:"
+      },
+      {
+        "line": 47,
+        "token": "cognitive_control_first_class",
+        "text": "self.op_mem_dir = self.root / \"state\" / \"cognitive_control_first_class\""
+      },
+      {
+        "line": 51,
+        "token": "semantic_reasoning_selector",
+        "text": "self.semantic_reasoning_selector = SemanticReasoningSelectorMax(self.root, runtime)"
+      },
+      {
+        "line": 51,
+        "token": "SemanticReasoningSelectorMax",
+        "text": "self.semantic_reasoning_selector = SemanticReasoningSelectorMax(self.root, runtime)"
+      },
+      {
+        "line": 242,
+        "token": "semantic_reasoning_selector",
+        "text": "semantic_selection = self.semantic_reasoning_selector.select(question)"
+      }
+    ],
+    "src\\milk_ai\\epistemic_fabric_max.py": [
+      {
+        "line": 35,
+        "token": "EpistemicFabricMax",
+        "text": "class EpistemicFabricMax:"
+      },
+      {
+        "line": 455,
+        "token": "epistemic_fabric",
+        "text": "\"schema\": \"milk.epistemic_fabric.context.v1\","
+      }
+    ],
+    "src\\milk_ai\\runtime_research_bridge.py": [
+      {
+        "line": 37,
+        "token": "cognitive_control_first_class",
+        "text": "from .cognitive_control_first_class import CognitiveControlFirstClass"
+      },
+      {
+        "line": 37,
+        "token": "CognitiveControlFirstClass",
+        "text": "from .cognitive_control_first_class import CognitiveControlFirstClass"
+      },
+      {
+        "line": 38,
+        "token": "epistemic_fabric_max",
+        "text": "from .epistemic_fabric_max import EpistemicFabricMax"
+      },
+      {
+        "line": 38,
+        "token": "EpistemicFabricMax",
+        "text": "from .epistemic_fabric_max import EpistemicFabricMax"
+      },
+      {
+        "line": 38,
+        "token": "epistemic_fabric",
+        "text": "from .epistemic_fabric_max import EpistemicFabricMax"
+      },
+      {
+        "line": 1172,
+        "token": "cognitive_control_first_class",
+        "text": "if not hasattr(self, \"cognitive_control_first_class\"):"
+      },
+      {
+        "line": 1173,
+        "token": "cognitive_control_first_class",
+        "text": "self.cognitive_control_first_class = CognitiveControlFirstClass(self.state_dir, self)"
+      },
+      {
+        "line": 1173,
+        "token": "CognitiveControlFirstClass",
+        "text": "self.cognitive_control_first_class = CognitiveControlFirstClass(self.state_dir, self)"
+      },
+      {
+        "line": 1174,
+        "token": "cognitive_control_first_class",
+        "text": "payload[\"cognitive_control_first_class\"] = self.cognitive_control_first_class.context_for(question)"
+      },
+      {
+        "line": 1177,
+        "token": "epistemic_fabric_max",
+        "text": "if not hasattr(self, \"epistemic_fabric_max\"):"
+      },
+      {
+        "line": 1177,
+        "token": "epistemic_fabric",
+        "text": "if not hasattr(self, \"epistemic_fabric_max\"):"
+      },
+      {
+        "line": 1178,
+        "token": "epistemic_fabric_max",
+        "text": "self.epistemic_fabric_max = EpistemicFabricMax(self.state_dir, self)"
+      },
+      {
+        "line": 1178,
+        "token": "EpistemicFabricMax",
+        "text": "self.epistemic_fabric_max = EpistemicFabricMax(self.state_dir, self)"
+      },
+      {
+        "line": 1178,
+        "token": "epistemic_fabric",
+        "text": "self.epistemic_fabric_max = EpistemicFabricMax(self.state_dir, self)"
+      },
+      {
+        "line": 1179,
+        "token": "epistemic_fabric_max",
+        "text": "payload[\"epistemic_fabric\"] = self.epistemic_fabric_max.context_for(question)"
+      },
+      {
+        "line": 1179,
+        "token": "epistemic_fabric",
+        "text": "payload[\"epistemic_fabric\"] = self.epistemic_fabric_max.context_for(question)"
+      },
+      {
+        "line": 1245,
+        "token": "cognitive_control_first_class",
+        "text": "\"cognitive_control_first_class\":"
+      },
+      {
+        "line": 1248,
+        "token": "cognitive_control_first_class",
+        "text": "payload.get(\"cognitive_control_first_class\"),"
+      },
+      {
+        "line": 1252,
+        "token": "epistemic_fabric",
+        "text": "\"epistemic_fabric\":"
+      },
+      {
+        "line": 1256,
+        "token": "epistemic_fabric",
+        "text": "payload.get(\"epistemic_fabric\"),"
+      }
+    ],
+    "src\\milk_ai\\semantic_reasoning_selector_max.py": [
+      {
+        "line": 96,
+        "token": "SemanticReasoningSelectorMax",
+        "text": "class SemanticReasoningSelectorMax:"
+      },
+      {
+        "line": 227,
+        "token": "SemanticReasoningSelectorMax",
+        "text": "return [SemanticReasoningSelectorMax._plain(x) for x in obj]"
+      },
+      {
+        "line": 246,
+        "token": "SemanticReasoningSelectorMax",
+        "text": "out[name] = SemanticReasoningSelectorMax._plain("
+      },
+      {
+        "line": 286,
+        "token": "epistemic_fabric_max",
+        "text": "if hasattr(self.runtime, \"epistemic_fabric_max\"):"
+      },
+      {
+        "line": 286,
+        "token": "epistemic_fabric",
+        "text": "if hasattr(self.runtime, \"epistemic_fabric_max\"):"
+      },
+      {
+        "line": 287,
+        "token": "epistemic_fabric_max",
+        "text": "return self.runtime.epistemic_fabric_max.select_domains(question)"
+      },
+      {
+        "line": 287,
+        "token": "epistemic_fabric",
+        "text": "return self.runtime.epistemic_fabric_max.select_domains(question)"
+      },
+      {
+        "line": 652,
+        "token": "semantic_reasoning_selector",
+        "text": "\"schema\": \"milk.semantic_reasoning_selector.context.v1\","
+      }
+    ]
+  },
+  "result_files": {
+    "MILK_COGNITIVE_CONTROL_FIRST_CLASS_MAX_RESULTADO.json": {
+      "exists": true,
+      "status": "MILK_COGNITIVE_CONTROL_FIRST_CLASS_MAX_CONFIRMED",
+      "keys": [
+        "backup",
+        "default_context",
+        "existing_repertoires",
+        "governance",
+        "milk_cognitive_families",
+        "native_control",
+        "preserved",
+        "runtime_graph",
+        "status"
+      ]
+    },
+    "MILK_EPISTEMIC_FABRIC_MAX_RESULTADO.json": {
+      "exists": true,
+      "status": "MILK_EPISTEMIC_FABRIC_MAX_CONFIRMED",
+      "keys": [
+        "backup",
+        "deep_relations",
+        "default_context",
+        "epistemic_trace",
+        "governance",
+        "graph_selection",
+        "knowledge_deep",
+        "method_repertoire",
+        "preserved",
+        "runtime_graph",
+        "status"
+      ]
+    },
+    "MILK_SEMANTIC_REASONING_SELECTOR_MAX_RESULTADO.json": {
+      "exists": true,
+      "status": "MILK_SEMANTIC_REASONING_SELECTOR_MAX_CONFIRMED",
+      "keys": [
+        "backup",
+        "epistemic_trace_entries",
+        "governance",
+        "planner_directives",
+        "preserved",
+        "runtime_graph",
+        "selected",
+        "semantic_inventory",
+        "status",
+        "unknowns"
+      ]
+    },
+    "MILK_COMPLEXITY_SANDBOX_MAX_RESULTADO.json": {
+      "exists": true,
+      "status": "MILK_COMPLEXITY_SANDBOX_MAX_CONFIRMED",
+      "keys": [
+        "applied",
+        "backup",
+        "governance",
+        "graph",
+        "native_primitives",
+        "native_signatures",
+        "neural",
+        "preserved",
+        "queryable",
+        "status",
+        "surface_discovery"
+      ]
+    }
+  },
+  "backup_runtime_variants": [
+    {
+      "path": "_MILK_BACKUPS\\ATLAS_VIVO_FALA_FIX1_20260927_171408\\src\\milk_ai\\runtime_research_bridge.py",
+      "has_cognitive_assignment": false,
+      "has_epistemic_assignment": false,
+      "has_complexity_assignment": false,
+      "has_fusion_assignment": false,
+      "bytes": 31096
+    },
+    {
+      "path": "_MILK_BACKUPS\\ATLAS_VIVO_FALA_FIX2_20260927_172226\\src\\milk_ai\\runtime_research_bridge.py",
+      "has_cognitive_assignment": false,
+      "has_epistemic_assignment": false,
+      "has_complexity_assignment": false,
+      "has_fusion_assignment": false,
+      "bytes": 31096
+    },
+    {
+      "path": "_MILK_BACKUPS\\ATLAS_VIVO_FALA_MAX_20260927_170353\\src\\milk_ai\\runtime_research_bridge.py",
+      "has_cognitive_assignment": false,
+      "has_epistemic_assignment": false,
+      "has_complexity_assignment": false,
+      "has_fusion_assignment": false,
+      "bytes": 31096
+    },
+    {
+      "path": "_MILK_BACKUPS\\ATLAS_VIVO_WEBGL_20260927_173748\\src\\milk_ai\\runtime_research_bridge.py",
+      "has_cognitive_assignment": false,
+      "has_epistemic_assignment": false,
+      "has_complexity_assignment": false,
+      "has_fusion_assignment": false,
+      "bytes": 32734
+    },
+    {
+      "path": "_MILK_BACKUPS\\COGNITIVE_CONTROL_GRAPH_20260927_192848\\src\\milk_ai\\runtime_research_bridge.py",
+      "has_cognitive_assignment": false,
+      "has_epistemic_assignment": false,
+      "has_complexity_assignment": false,
+      "has_fusion_assignment": false,
+      "bytes": 33379
+    },
+    {
+      "path": "_MILK_BACKUPS\\COGNITIVE_FIRST_CLASS_20260927_193759\\src\\milk_ai\\runtime_research_bridge.py",
+      "has_cognitive_assignment": false,
+      "has_epistemic_assignment": false,
+      "has_complexity_assignment": false,
+      "has_fusion_assignment": false,
+      "bytes": 33379
+    },
+    {
+      "path": "_MILK_BACKUPS\\COMPLEXITY_SANDBOX_20260927_231809\\src\\milk_ai\\runtime_research_bridge.py",
+      "has_cognitive_assignment": true,
+      "has_epistemic_assignment": true,
+      "has_complexity_assignment": false,
+      "has_fusion_assignment": true,
+      "bytes": 36486
+    },
+    {
+      "path": "_MILK_BACKUPS\\CORE_CONSOLIDATION_20260927_192005\\src\\milk_ai\\runtime_research_bridge.py",
+      "has_cognitive_assignment": false,
+      "has_epistemic_assignment": false,
+      "has_complexity_assignment": false,
+      "has_fusion_assignment": false,
+      "bytes": 32997
+    },
+    {
+      "path": "_MILK_BACKUPS\\DEEP_MOTOR_CONTINUITY_20260927_155846\\src\\milk_ai\\runtime_research_bridge.py",
+      "has_cognitive_assignment": false,
+      "has_epistemic_assignment": false,
+      "has_complexity_assignment": false,
+      "has_fusion_assignment": false,
+      "bytes": 29597
+    },
+    {
+      "path": "_MILK_BACKUPS\\EPISTEMIC_FABRIC_20260927_195301\\src\\milk_ai\\runtime_research_bridge.py",
+      "has_cognitive_assignment": true,
+      "has_epistemic_assignment": false,
+      "has_complexity_assignment": false,
+      "has_fusion_assignment": false,
+      "bytes": 33910
+    },
+    {
+      "path": "_MILK_BACKUPS\\FALA_TERRITORIAL_BINDING_MAX_20260927_172940\\src\\milk_ai\\runtime_research_bridge.py",
+      "has_cognitive_assignment": false,
+      "has_epistemic_assignment": false,
+      "has_complexity_assignment": false,
+      "has_fusion_assignment": false,
+      "bytes": 32063
+    },
+    {
+      "path": "_MILK_BACKUPS\\MULTIMODAL_FUSION_20260927_230122\\src\\milk_ai\\runtime_research_bridge.py",
+      "has_cognitive_assignment": true,
+      "has_epistemic_assignment": true,
+      "has_complexity_assignment": false,
+      "has_fusion_assignment": false,
+      "bytes": 35939
+    },
+    {
+      "path": "_MILK_BACKUPS\\MULTIMODAL_FUSION_FIX1_20260927_230355\\src\\milk_ai\\runtime_research_bridge.py",
+      "has_cognitive_assignment": true,
+      "has_epistemic_assignment": true,
+      "has_complexity_assignment": false,
+      "has_fusion_assignment": false,
+      "bytes": 35939
+    },
+    {
+      "path": "_MILK_BACKUPS\\RCIT_20260927_224230\\src\\milk_ai\\runtime_research_bridge.py",
+      "has_cognitive_assignment": true,
+      "has_epistemic_assignment": true,
+      "has_complexity_assignment": false,
+      "has_fusion_assignment": false,
+      "bytes": 35327
+    },
+    {
+      "path": "_MILK_BACKUPS\\SONIC_TOTAL_ART_20260927_211826\\src\\milk_ai\\runtime_research_bridge.py",
+      "has_cognitive_assignment": true,
+      "has_epistemic_assignment": true,
+      "has_complexity_assignment": false,
+      "has_fusion_assignment": false,
+      "bytes": 34341
+    },
+    {
+      "path": "_MILK_BACKUPS\\TERRITORIAL_INTEROPERABILITY_20260927_162449\\src\\milk_ai\\runtime_research_bridge.py",
+      "has_cognitive_assignment": false,
+      "has_epistemic_assignment": false,
+      "has_complexity_assignment": false,
+      "has_fusion_assignment": false,
+      "bytes": 29993
+    },
+    {
+      "path": "_MILK_BACKUPS\\TERRITORIO_MEMORIA_RELACIONAL_MAX_20260927_164710\\src\\milk_ai\\runtime_research_bridge.py",
+      "has_cognitive_assignment": false,
+      "has_epistemic_assignment": false,
+      "has_complexity_assignment": false,
+      "has_fusion_assignment": false,
+      "bytes": 30214
+    },
+    {
+      "path": "_MILK_BACKUPS\\VISUAL_DEEP_20260927_220459\\src\\milk_ai\\runtime_research_bridge.py",
+      "has_cognitive_assignment": true,
+      "has_epistemic_assignment": true,
+      "has_complexity_assignment": false,
+      "has_fusion_assignment": false,
+      "bytes": 34797
+    },
+    {
+      "path": "_MILK_BACKUPS\\VISUAL_DEEP_FIX1_20260927_220852\\src\\milk_ai\\runtime_research_bridge.py",
+      "has_cognitive_assignment": true,
+      "has_epistemic_assignment": true,
+      "has_complexity_assignment": false,
+      "has_fusion_assignment": false,
+      "bytes": 34797
+    }
+  ],
+  "interpretation": {
+    "current_runtime_missing_direct_surfaces": true,
+    "current_bridge_missing_initialization_assignments": true,
+    "modules_still_present": true,
+    "older_backup_contains_both_bindings": true,
+    "likely_runtime_bridge_regression_or_restore": true
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "M07_ACTIVE_MESH_CONFIRMED",
+  "operators": 31,
+  "active_test": [
+    "morfologia",
+    "lexico",
+    "sintaxe",
+    "pragmatica",
+    "enunciacao",
+    "discurso",
+    "estilistica",
+    "retorica",
+    "semiotica",
+    "narratologia",
+    "onomastica",
+    "toponimia"
+  ],
+  "facet_bundle_in_runtime": true,
+  "context_json_valid": true,
+  "bounded_context_safe": true,
+  "legacy_multiaxial_modified": false,
+  "corpus_modified": false,
+  "learning_automatic": false,
+  "learning_firewall_bypassed": false,
+  "network_used": false,
+  "M01_M19_modified": false
+}

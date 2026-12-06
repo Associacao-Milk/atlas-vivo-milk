@@ -1,0 +1,59 @@
+{
+  "status": "MILK_SONIC_TOTAL_ART_DEEP_RESEARCH_MEMORY_MAX_CONFIRMED",
+  "research": {
+    "source_ledger": 25,
+    "library_documents": 9,
+    "field_provenance_entries": 124
+  },
+  "runtime_graph": {
+    "nodes": 6632,
+    "edges": 8145,
+    "sonic_nodes_manifest": 31,
+    "sonic_edges_manifest": 32,
+    "nodes_added_this_runtime": 31,
+    "edges_added_this_runtime": 32,
+    "optional_edges_added": 6,
+    "idempotent": true
+  },
+  "cognitive": {
+    "sonic_context_in_default_runtime": true,
+    "sonic_context_selected": 12,
+    "sonic_methods_selected_by_semantic_selector": 3,
+    "sonic_method_ids": [
+      "method:schafer_soundwalk",
+      "method:schafer_soundscape_design",
+      "method:milk_reverberation_geometry"
+    ]
+  },
+  "scientific": {
+    "rir_analyzer_available": true,
+    "linear_interference_creates_new_frequencies": false,
+    "comb_filtering_supported": true,
+    "nonlinear_harmonic_generation_separate": true,
+    "echo_as_delayed_reflection": true
+  },
+  "neural": {
+    "registered_candidates": 3,
+    "active_models": 0,
+    "automatic_training": false,
+    "automatic_download": false
+  },
+  "governance": {
+    "network_used": false,
+    "automatic_learning": false,
+    "automatic_outreach": false,
+    "external_execution": "DENY",
+    "identity_inference": false,
+    "emotion_inference": false
+  },
+  "preserved": {
+    "M07": 31,
+    "M08_M14": true,
+    "multimodal_event_composer": true,
+    "deep_motor": true,
+    "semantic_reasoning_selector": true,
+    "epistemic_fabric": true,
+    "Atlas_FALA_application": true
+  },
+  "backup": "C:\\Users\\Utilizador\\MILK_AI_STATE_CANONICO\\_MILK_BACKUPS\\SONIC_TOTAL_ART_20260927_211826"
+}

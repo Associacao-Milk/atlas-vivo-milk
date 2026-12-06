@@ -1,0 +1,155 @@
+{
+  "status": "MILK_COGNITIVE_CONTROL_FIRST_CLASS_MAX_CONFIRMED",
+  "runtime_graph": {
+    "type": "milk_ai.hypergraph.SovereignHypergraph",
+    "nodes": 6601,
+    "edges": 8107,
+    "mutated_by_activation": false
+  },
+  "existing_repertoires": {
+    "method_repertoire_load": {
+      "type": "dict",
+      "count": 8,
+      "reloaded": false
+    },
+    "deep_relations_load": {
+      "type": "dict",
+      "count": 6,
+      "reloaded": false
+    }
+  },
+  "native_control": {
+    "planner": true,
+    "planner_steps": 5,
+    "capability_router": true,
+    "routed_steps": 5,
+    "cognitive_control_plane_instantiated": true,
+    "health": {
+      "ok": true,
+      "value": {
+        "schema": "ia_milk.observability.v1",
+        "timestamp": "2026-09-27T18:38:06.448627+00:00",
+        "services": {
+          "gpt_oss": {
+            "healthy": false
+          },
+          "fabric": {
+            "healthy": false
+          },
+          "ollama": {
+            "healthy": false
+          }
+        },
+        "gpu": {
+          "name": "NVIDIA GeForce RTX 3080",
+          "vram_used": "2054 MiB",
+          "vram_total": "10240 MiB"
+        },
+        "gaps": {
+          "total": 25,
+          "by_severity": {
+            "critical": 0,
+            "high": 4,
+            "medium": 13,
+            "low": 6,
+            "info": 2
+          }
+        },
+        "operational_memory": {
+          "total_records": 6,
+          "by_type": {
+            "task": 2,
+            "episode": 3,
+            "experiment": 1
+          },
+          "learning_events": 1,
+          "memory_dir": "C:\\Users\\Utilizador\\MILK_AI_STATE_CANONICO\\state\\operational_memory"
+        },
+        "capabilities": {
+          "adapters": 13,
+          "retrieval_strategies": [
+            "A_TFIDF_BGE_RRF",
+            "D_HIERARCHICAL"
+          ],
+          "canonical_status": "CANDIDATE_CANONICAL"
+        }
+      }
+    },
+    "adaptive_observability": {
+      "ok": true,
+      "value": {
+        "policy_version": 0,
+        "total_learning_events": 1000,
+        "avg_recent_reward": 0.3,
+        "success_rate": 0.175,
+        "selections_by_capability": {
+          "cap:test": 50,
+          "cap:good": 125,
+          "gate:sovereign": 206,
+          "adapter:github": 16,
+          "local_ai:gpt_oss": 151,
+          "retrieval:corpus": 206,
+          "adapter:nextcloud": 183,
+          "local_ai:ollama": 55,
+          "adapter:orcid": 8
+        },
+        "exploration_rate": 0.15,
+        "policy_stats": {
+          "policy_version": 0,
+          "total_capabilities_tracked": 0,
+          "total_selections": 0,
+          "total_reward": 0,
+          "avg_reward": 0.0,
+          "exploration_rate": 0.15,
+          "by_capability": {}
+        },
+        "reward_config": {
+          "weights": {
+            "evidence_quality": 0.2,
+            "task_success": 0.15,
+            "human_validation": 0.15,
+            "sovereignty_locality": 0.1,
+            "efficiency_latency": 0.1,
+            "reversibility": 0.05,
+            "confidence": 0.1,
+            "failures": -0.15,
+            "hallucination_evidence_gap": -0.1,
+            "excessive_resources": -0.05
+          },
+          "version": "reward-v1"
+        }
+      }
+    },
+    "execute_task_automatic": false,
+    "executor_automatic": false,
+    "bounded_operating_loop_automatic": false
+  },
+  "milk_cognitive_families": [
+    "COMPLEXITY",
+    "DEEP_MOTOR",
+    "DEEP_RELATIONS",
+    "M07_M14",
+    "METHOD_REPERTOIRE",
+    "MULTIMODAL",
+    "RETRIEVAL_HYPERGRAPH",
+    "TERRITORIAL_RELATIONAL_MEMORY"
+  ],
+  "default_context": true,
+  "governance": {
+    "external_execution": "DENY",
+    "automatic_agent_execution": false,
+    "automatic_learning": false,
+    "automatic_outreach": false,
+    "network_used": false,
+    "secret_values_in_context": false
+  },
+  "preserved": {
+    "M07": 31,
+    "M08_M14": true,
+    "multimodal": true,
+    "deep_motor": true,
+    "core_orchestration": true,
+    "Atlas_FALA_application": true
+  },
+  "backup": "C:\\Users\\Utilizador\\MILK_AI_STATE_CANONICO\\_MILK_BACKUPS\\COGNITIVE_FIRST_CLASS_20260927_193759"
+}

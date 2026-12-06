@@ -1,0 +1,424 @@
+{
+  "schema": "milk.palavra_ritual.propagation.audit.v1",
+  "required_files": {
+    "biblioteca\\palavra_ritual\\00_FONTE_CANONICA_PALAVRA_RITUAL.md": true,
+    "biblioteca\\palavra_ritual\\10_FUNDAMENTACAO_CIENTIFICA.json": true,
+    "biblioteca\\palavra_ritual\\20_FORMALIZACAO_MATEMATICA_ABERTURA.md": true,
+    "biblioteca\\palavra_ritual\\30_RELACOES_CANONICAS.json": true,
+    "schemas\\palavra_ritual_occurrence.schema.json": true,
+    "src\\milk_ai\\palavra_ritual_expansion.py": true
+  },
+  "areas": {
+    "biblioteca": {
+      "files_scanned": 19,
+      "terms": {
+        "Palavra Ritual": {
+          "files": 4,
+          "occurrences": 22,
+          "locations": [
+            "biblioteca\\milk_framework_conceptual.json",
+            "biblioteca\\palavra_ritual\\00_FONTE_CANONICA_PALAVRA_RITUAL.md",
+            "biblioteca\\palavra_ritual\\20_FORMALIZACAO_MATEMATICA_ABERTURA.md",
+            "biblioteca\\palavra_ritual\\30_RELACOES_CANONICAS.json"
+          ]
+        },
+        "Arquitectura da Abertura": {
+          "files": 1,
+          "occurrences": 1,
+          "locations": [
+            "biblioteca\\palavra_ritual\\30_RELACOES_CANONICAS.json"
+          ]
+        },
+        "Dopafania": {
+          "files": 4,
+          "occurrences": 18,
+          "locations": [
+            "biblioteca\\palavra_ritual\\00_FONTE_CANONICA_PALAVRA_RITUAL.md",
+            "biblioteca\\palavra_ritual\\10_FUNDAMENTACAO_CIENTIFICA.json",
+            "biblioteca\\palavra_ritual\\20_FORMALIZACAO_MATEMATICA_ABERTURA.md",
+            "biblioteca\\palavra_ritual\\30_RELACOES_CANONICAS.json"
+          ]
+        },
+        "Profundo do Mundo": {
+          "files": 3,
+          "occurrences": 14,
+          "locations": [
+            "biblioteca\\palavra_ritual\\00_FONTE_CANONICA_PALAVRA_RITUAL.md",
+            "biblioteca\\palavra_ritual\\20_FORMALIZACAO_MATEMATICA_ABERTURA.md",
+            "biblioteca\\palavra_ritual\\30_RELACOES_CANONICAS.json"
+          ]
+        },
+        "Fricção Documentada": {
+          "files": 2,
+          "occurrences": 2,
+          "locations": [
+            "biblioteca\\palavra_ritual\\00_FONTE_CANONICA_PALAVRA_RITUAL.md",
+            "biblioteca\\palavra_ritual\\30_RELACOES_CANONICAS.json"
+          ]
+        },
+        "Isoglossa Ritual": {
+          "files": 2,
+          "occurrences": 3,
+          "locations": [
+            "biblioteca\\palavra_ritual\\00_FONTE_CANONICA_PALAVRA_RITUAL.md",
+            "biblioteca\\palavra_ritual\\30_RELACOES_CANONICAS.json"
+          ]
+        },
+        "Campo Noemático": {
+          "files": 4,
+          "occurrences": 5,
+          "locations": [
+            "biblioteca\\palavra_ritual\\00_FONTE_CANONICA_PALAVRA_RITUAL.md",
+            "biblioteca\\palavra_ritual\\10_FUNDAMENTACAO_CIENTIFICA.json",
+            "biblioteca\\palavra_ritual\\20_FORMALIZACAO_MATEMATICA_ABERTURA.md",
+            "biblioteca\\palavra_ritual\\30_RELACOES_CANONICAS.json"
+          ]
+        },
+        "Escuta Identitária": {
+          "files": 3,
+          "occurrences": 7,
+          "locations": [
+            "biblioteca\\palavra_ritual\\00_FONTE_CANONICA_PALAVRA_RITUAL.md",
+            "biblioteca\\palavra_ritual\\10_FUNDAMENTACAO_CIENTIFICA.json",
+            "biblioteca\\palavra_ritual\\30_RELACOES_CANONICAS.json"
+          ]
+        },
+        "Palavra Salivada": {
+          "files": 2,
+          "occurrences": 3,
+          "locations": [
+            "biblioteca\\palavra_ritual\\00_FONTE_CANONICA_PALAVRA_RITUAL.md",
+            "biblioteca\\palavra_ritual\\30_RELACOES_CANONICAS.json"
+          ]
+        },
+        "Curadoria da Sabotagem": {
+          "files": 2,
+          "occurrences": 8,
+          "locations": [
+            "biblioteca\\palavra_ritual\\00_FONTE_CANONICA_PALAVRA_RITUAL.md",
+            "biblioteca\\palavra_ritual\\30_RELACOES_CANONICAS.json"
+          ]
+        }
+      }
+    },
+    "corpus": {
+      "files_scanned": 10677,
+      "terms": {
+        "Palavra Ritual": {
+          "files": 13,
+          "occurrences": 166,
+          "locations": [
+            "corpus\\documents\\1e91d118957309a4ffc19460218551e18798fe1e03ccab38504f9a110560ed07.json",
+            "corpus\\documents\\31be8fb0009da6cd7cd9a2e22c9c86543cd0446802db0eedddcc2f3c5ea7cb31.json",
+            "corpus\\documents\\46606544746802636913735e41dc60ee54462e0efc725f5435ff5570f0fcb09b.json",
+            "corpus\\documents\\66ed8f0a35c6814405ac2014a7e6d0d0dbe47ee68333775201285f94d7925d4f.json",
+            "corpus\\documents\\719705d4c597924237716c41f693ad0e4bf951211b5f3a17cbaabe6b9b21752f.json",
+            "corpus\\documents\\720ede3bd9b52f7b2b1301fa893374a3f69bce54e7f1bc8d5eaa34efa9426b0e.json",
+            "corpus\\documents\\760c3bf91308ea31c6e555e097fdaa2509edf93ff57dce696211bdded267b2b1.json",
+            "corpus\\documents\\96a3a170906dcfbe4bd67a7432e623b34b487651e59ada7c18a213057596ac34.json",
+            "corpus\\documents\\cade21a0ca84f9d96d0355c35ef7aa0a328cdfed9c3121fa066620a006b491e8.json",
+            "corpus\\documents\\d5763a106e0a983dc134199e4b400c483558fbaa6a4a79b065d3e99f0d69b18f.json",
+            "corpus\\documents\\d62255b3ea6a78ecfe9a80d0e5c2c793ef59053a73725f7288d2fc244933a28d.json",
+            "corpus\\documents\\ed6685b6269dc52bd513e8410c752fefad758990cab15a9fddbd6e8d0713913c.json",
+            "corpus\\documents\\f2e0c9120157d7748008abca28894bed1207b2c6491e5266b1b56575c5d70c02.json"
+          ]
+        },
+        "Arquitectura da Abertura": {
+          "files": 0,
+          "occurrences": 0,
+          "locations": []
+        },
+        "Dopafania": {
+          "files": 0,
+          "occurrences": 0,
+          "locations": []
+        },
+        "Profundo do Mundo": {
+          "files": 1,
+          "occurrences": 2,
+          "locations": [
+            "corpus\\documents\\d6784d5f04b15822a937fad449f7f80e753c2bc9af88d10e469ba3431f6037a8.json"
+          ]
+        },
+        "Fricção Documentada": {
+          "files": 0,
+          "occurrences": 0,
+          "locations": []
+        },
+        "Isoglossa Ritual": {
+          "files": 0,
+          "occurrences": 0,
+          "locations": []
+        },
+        "Campo Noemático": {
+          "files": 0,
+          "occurrences": 0,
+          "locations": []
+        },
+        "Escuta Identitária": {
+          "files": 1,
+          "occurrences": 3,
+          "locations": [
+            "corpus\\documents\\61001fb8810de10a07d85b762a7534c1f6202605dc27a252226f63eee5c0d0c6.json"
+          ]
+        },
+        "Palavra Salivada": {
+          "files": 1,
+          "occurrences": 7,
+          "locations": [
+            "corpus\\documents\\75f70623af5968d326ea1f8937a05cfeed9c88fe58a7219eadb3a204926049e3.json"
+          ]
+        },
+        "Curadoria da Sabotagem": {
+          "files": 0,
+          "occurrences": 0,
+          "locations": []
+        }
+      }
+    },
+    "src": {
+      "files_scanned": 79,
+      "terms": {
+        "Palavra Ritual": {
+          "files": 4,
+          "occurrences": 6,
+          "locations": [
+            "src\\milk_ai\\depth_registry.py",
+            "src\\milk_ai\\falsification.py",
+            "src\\milk_ai\\method_repertoire.py",
+            "src\\milk_ai\\palavra_ritual_expansion.py"
+          ]
+        },
+        "Arquitectura da Abertura": {
+          "files": 0,
+          "occurrences": 0,
+          "locations": []
+        },
+        "Dopafania": {
+          "files": 4,
+          "occurrences": 23,
+          "locations": [
+            "src\\milk_ai\\depth_profile.py",
+            "src\\milk_ai\\depth_registry.py",
+            "src\\milk_ai\\falsification.py",
+            "src\\milk_ai\\method_repertoire.py"
+          ]
+        },
+        "Profundo do Mundo": {
+          "files": 0,
+          "occurrences": 0,
+          "locations": []
+        },
+        "Fricção Documentada": {
+          "files": 0,
+          "occurrences": 0,
+          "locations": []
+        },
+        "Isoglossa Ritual": {
+          "files": 0,
+          "occurrences": 0,
+          "locations": []
+        },
+        "Campo Noemático": {
+          "files": 0,
+          "occurrences": 0,
+          "locations": []
+        },
+        "Escuta Identitária": {
+          "files": 0,
+          "occurrences": 0,
+          "locations": []
+        },
+        "Palavra Salivada": {
+          "files": 0,
+          "occurrences": 0,
+          "locations": []
+        },
+        "Curadoria da Sabotagem": {
+          "files": 0,
+          "occurrences": 0,
+          "locations": []
+        }
+      }
+    },
+    "state": {
+      "files_scanned": 5303,
+      "terms": {
+        "Palavra Ritual": {
+          "files": 82,
+          "occurrences": 769,
+          "locations": [
+            "state\\retrieval_index.json",
+            "state\\corpus\\documents\\0850452fca023da184580cc3736324a6a23fc2c24c3724135040d1af5820f991.json",
+            "state\\corpus\\documents\\0872161e15f2e63337b75bd5759ce6ff05fb0af4e847eda636d2262b913d094a.json",
+            "state\\corpus\\documents\\0aaefe32198ab08a2c61daa403ab272b23d4eb1fe963402aba7cb3fdefda21e8.json",
+            "state\\corpus\\documents\\0c29c9a08dd008976118a0143836e8c861c0a48d46db36ed8754f87fa40d8c13.json",
+            "state\\corpus\\documents\\0cb0fa5f8bde9d94820c5e38eb4987436367352afa05fb6993a4c163baba2fc2.json",
+            "state\\corpus\\documents\\17d78b3a7a886a4cba1066620c826858f5e8e2297ce592a31caca48e12399d5a.json",
+            "state\\corpus\\documents\\19e65c371748987f62248e038c567dc323e7816f7d65b75e3f5ebdb42df3c6f7.json",
+            "state\\corpus\\documents\\1ad1419ae29674899b963f8ec095d20d246b148a67aaa8bea6e7bcafd70457e7.json",
+            "state\\corpus\\documents\\1ca142584bb42f2d9681aacbe351d57fe6be6a3a62379195eba62822668e6142.json",
+            "state\\corpus\\documents\\2072ef8a4da9474671791451273620a8ac0792385470f4a7f0d75dd586e9ce29.json",
+            "state\\corpus\\documents\\20fdc5ab2fa4b058137a1bd1b9ee69c48bdf8bd297a587d233016152ac8cbe98.json",
+            "state\\corpus\\documents\\21e5da0855dc085edd3945511e0647311092f01800676e60de0b852d821a9d10.json",
+            "state\\corpus\\documents\\23b603e7f97f9146b02741b191923f524f6727cc7269927f9ead3c6efbf1df0f.json",
+            "state\\corpus\\documents\\25077fc8d1a9620e147341c730da4926571f77228005dd24d7d647a1c04bc572.json",
+            "state\\corpus\\documents\\2ac7f56bcb00cd326af6a5d7c6c1d5fdae673bb38e7286bea7ed73e87488e0b5.json",
+            "state\\corpus\\documents\\2b36c17925ef4c0a00d39f714bb8eb94fef609dd6c146f7edc93f4f8c6e783e3.json",
+            "state\\corpus\\documents\\2bd49467418b111cdc66cc7f23b6b03a2d2a952ddbf5921dc8df8c73a7bab013.json",
+            "state\\corpus\\documents\\30cc95826f2a391cbd74e44518b78615fc70912c387a42cc02a4ce2492b53e48.json",
+            "state\\corpus\\documents\\31be8fb0009da6cd7cd9a2e22c9c86543cd0446802db0eedddcc2f3c5ea7cb31.json",
+            "state\\corpus\\documents\\33b64dd065fd5793a661389463426dacba773752f81473fcfd56023da0b566f1.json",
+            "state\\corpus\\documents\\342982727b0dfc396f42bfb711f858f7e7b65daeb4960c320a253b50ec0d0091.json",
+            "state\\corpus\\documents\\3cf19a02f1be0ae22528a5eb7154310882b5961f4f08efded54caa57caaa1942.json",
+            "state\\corpus\\documents\\3d0afcd0a3dd911f2253c5a44eb3322d8c5635a64b89cb3fc3b1627253f503eb.json",
+            "state\\corpus\\documents\\3e714665011d10982d0db43e20990a6df5b41a2b9b191a2bfd80f94e3e70fa84.json",
+            "state\\corpus\\documents\\42f3b5cb4886068f65c4d13d9ffbf4531b43575b82c003b9ac36ea4dfa1f5d8b.json",
+            "state\\corpus\\documents\\433b6d027bae25d645a66dd04e07efbc71bd972063698cbf02bdf0e9481baa0a.json",
+            "state\\corpus\\documents\\480389243eecfeb7f059771025339bdf637ba7acf0c179fad4cb639db13f380e.json",
+            "state\\corpus\\documents\\516d2167e7346f9688504bef1053a0e12525496945daf499edd2ed330535dfab.json",
+            "state\\corpus\\documents\\525b0b1c3b3ca70a10c95b758eb256baf8d542983ca322328d20bdb7f1238820.json"
+          ]
+        },
+        "Arquitectura da Abertura": {
+          "files": 0,
+          "occurrences": 0,
+          "locations": []
+        },
+        "Dopafania": {
+          "files": 2,
+          "occurrences": 2,
+          "locations": [
+            "state\\complexity_blackbox_queries.json",
+            "state\\deep_proof_queries.json"
+          ]
+        },
+        "Profundo do Mundo": {
+          "files": 3,
+          "occurrences": 6,
+          "locations": [
+            "state\\corpus\\documents\\24155b4d8dbd0ba7bcaa9d1ecfacfd99dbe42dd455b5d93df95b93cd78e2d937.json",
+            "state\\corpus\\documents\\63b35f1d8c4611c399ac8580207d3a9010ea5a6cb03a41b5d600d54eb05d358c.json",
+            "state\\corpus\\documents\\d6784d5f04b15822a937fad449f7f80e753c2bc9af88d10e469ba3431f6037a8.json"
+          ]
+        },
+        "Fricção Documentada": {
+          "files": 0,
+          "occurrences": 0,
+          "locations": []
+        },
+        "Isoglossa Ritual": {
+          "files": 0,
+          "occurrences": 0,
+          "locations": []
+        },
+        "Campo Noemático": {
+          "files": 0,
+          "occurrences": 0,
+          "locations": []
+        },
+        "Escuta Identitária": {
+          "files": 1,
+          "occurrences": 3,
+          "locations": [
+            "state\\corpus\\documents\\61001fb8810de10a07d85b762a7534c1f6202605dc27a252226f63eee5c0d0c6.json"
+          ]
+        },
+        "Palavra Salivada": {
+          "files": 1,
+          "occurrences": 7,
+          "locations": [
+            "state\\corpus\\documents\\75f70623af5968d326ea1f8937a05cfeed9c88fe58a7219eadb3a204926049e3.json"
+          ]
+        },
+        "Curadoria da Sabotagem": {
+          "files": 0,
+          "occurrences": 0,
+          "locations": []
+        }
+      }
+    },
+    "aprendizado": {
+      "files_scanned": 11,
+      "terms": {
+        "Palavra Ritual": {
+          "files": 0,
+          "occurrences": 0,
+          "locations": []
+        },
+        "Arquitectura da Abertura": {
+          "files": 0,
+          "occurrences": 0,
+          "locations": []
+        },
+        "Dopafania": {
+          "files": 0,
+          "occurrences": 0,
+          "locations": []
+        },
+        "Profundo do Mundo": {
+          "files": 0,
+          "occurrences": 0,
+          "locations": []
+        },
+        "Fricção Documentada": {
+          "files": 0,
+          "occurrences": 0,
+          "locations": []
+        },
+        "Isoglossa Ritual": {
+          "files": 0,
+          "occurrences": 0,
+          "locations": []
+        },
+        "Campo Noemático": {
+          "files": 0,
+          "occurrences": 0,
+          "locations": []
+        },
+        "Escuta Identitária": {
+          "files": 0,
+          "occurrences": 0,
+          "locations": []
+        },
+        "Palavra Salivada": {
+          "files": 0,
+          "occurrences": 0,
+          "locations": []
+        },
+        "Curadoria da Sabotagem": {
+          "files": 0,
+          "occurrences": 0,
+          "locations": []
+        }
+      }
+    }
+  },
+  "method_repertoire": {
+    "bridge_present": true,
+    "loader_called": true
+  },
+  "hypergraph_integration": {
+    "loader_present": true,
+    "sovereign_hypergraph_used": true,
+    "no_depth_score_rule": true
+  },
+  "engine": {
+    "reference_profile_bridge": true
+  },
+  "propagation_summary": {
+    "biblioteca_occurrences": 83,
+    "corpus_occurrences": 178,
+    "src_occurrences": 29,
+    "state_occurrences": 787,
+    "aprendizado_occurrences": 0,
+    "library_materialized": true,
+    "method_repertoire_connected": true,
+    "hypergraph_loader_present": true,
+    "corpus_propagation_detected": true,
+    "state_propagation_detected": true,
+    "learning_propagation_detected": false,
+    "global_retrieval_indexing_proven": false,
+    "note": "Este teste mede persistencia e propagacao textual/estrutural. Nao afirma indexacao pelo retriever sem testar o retriever."
+  }
+}

@@ -258,7 +258,7 @@ class ValidationHandler(BaseHTTPRequestHandler):
                            "lifecycle": {"graceful_shutdown": True, "draining": shutting_down}})
             elif self.path == "/api/capabilities":
                 self._json({"adapters": 13, "retrieval": "CANDIDATE_CANONICAL",
-                           "bge_m3": True, "reranker": True, "gpt_oss": True, "ollama": True})
+                           "bge_m3": True, "reranker": True, "ollama": True})
             elif self.path == "/api/retrieval/test":
                 self._json({"retrieval": "BGE-M3 + reranker", "status": "indexed"})
             elif self.path == "/shutdown":
@@ -367,13 +367,13 @@ def run_execution_graphs():
     modes.append({"mode": "PARALLEL", "capabilities": len(g.capabilities), "proven": g.mode == "PARALLEL"})
     
     # VERIFY
-    candidates = [{"id": "engine:gpt-oss", "score": 0.8, "type": "reasoning"},
+    candidates = [{"id": "engine:ollama-mistral", "score": 0.8, "type": "reasoning"},
                   {"id": "engine:ollama:llama3.2:3b", "score": 0.7, "type": "reasoning"}]
     g = router.select_graph("reasoning", candidates, {"needs_verification": True})
     modes.append({"mode": "VERIFY", "capabilities": len(g.capabilities), "proven": g.mode == "VERIFY"})
     
     # FALLBACK
-    candidates = [{"id": "engine:gpt-oss", "score": 0.8, "type": "reasoning"},
+    candidates = [{"id": "engine:ollama-mistral", "score": 0.8, "type": "reasoning"},
                   {"id": "engine:ollama:mistral:latest", "score": 0.5, "type": "reasoning"}]
     g = router.select_graph("reasoning", candidates, {"risk_class": "high"})
     modes.append({"mode": "FALLBACK", "capabilities": len(g.capabilities), "proven": g.mode == "FALLBACK"})

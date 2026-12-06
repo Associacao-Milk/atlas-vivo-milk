@@ -1,0 +1,25 @@
+{
+  "status": "AUTHORSHIP_ORCID_CORRECTED",
+  "wrong_value": "0009-0007-6892-6570",
+  "restored_value": "0009-007-6892-6570",
+  "changed_files": [
+    "config\\AUTHORITY_CANONICAL.json",
+    "config\\BRANDING.json",
+    "src\\milk_ai\\external_adapters.py",
+    "src\\milk_ai\\gap_engine.py",
+    "src\\milk_ai\\method_repertoire.py",
+    "src\\milk_ai\\provenance.py"
+  ],
+  "remaining_wrong_occurrences": [],
+  "correct_value_files": [
+    "config\\AUTHORITY_CANONICAL.json",
+    "config\\BRANDING.json",
+    "src\\milk_ai\\external_adapters.py",
+    "src\\milk_ai\\gap_engine.py",
+    "src\\milk_ai\\method_repertoire.py",
+    "src\\milk_ai\\provenance.py"
+  ],
+  "corpus_modified": false,
+  "biblioteca_modified": false,
+  "network_used": false
+}

@@ -1,0 +1,43 @@
+{
+  "node": "v24.20.0",
+  "npm": "11.19.0",
+  "package_json": [
+    "package.json",
+    "src\\backend\\package.json",
+    "atlas_infra\\backend\\package.json"
+  ],
+  "frontend_dirs": [
+    "MILK_PUBLIC_RELEASE_STAGING\\BIRTH_20260925_234531\\MILK-IA\\assets",
+    "assets",
+    "assets\\public",
+    "atlas_infra\\frontend",
+    "deploy\\atlas-public\\assets",
+    "src\\frontend"
+  ],
+  "local_visual_library_hits": [],
+  "geojson_files": [],
+  "web_routes": [
+    {
+      "path": "atlas_soberano_total.py",
+      "line": 165,
+      "text": "@app.get(\"/\")"
+    },
+    {
+      "path": "atlas_soberano_total.py",
+      "line": 173,
+      "text": "@app.post(\"/api/v1/oblequidade/camada-publica/canal-aberto\")"
+    }
+  ],
+  "graph_files": [
+    {
+      "path": "grafo_milk.json",
+      "bytes": 35
+    },
+    {
+      "path": "src\\grafo_milk.json",
+      "bytes": 501496
+    }
+  ],
+  "network_used": false,
+  "system_modified": false
+}

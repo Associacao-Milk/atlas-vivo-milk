@@ -1,0 +1,112 @@
+{
+  "status": "MILK_FULL_COGNITIVE_LIFECYCLE_HEALTH_AUDIT_CONFIRMED",
+  "mode": "READ_ONLY",
+  "canonical_state_modified": false,
+  "network_used": false,
+  "graph": {
+    "initial": {
+      "nodes": 6816,
+      "edges": 8375
+    },
+    "after_research": {
+      "nodes": 6816,
+      "edges": 8375
+    },
+    "after_context1": {
+      "nodes": 6816,
+      "edges": 8375
+    },
+    "after_context2": {
+      "nodes": 6816,
+      "edges": 8375
+    },
+    "unchanged": true
+  },
+  "lifecycle": {
+    "pre_contextualize": {
+      "cognitive_control": false,
+      "epistemic_fabric": false,
+      "complexity": true,
+      "fusion": true
+    },
+    "post_contextualize": {
+      "cognitive_control": true,
+      "epistemic_fabric": true,
+      "complexity": true,
+      "fusion": true
+    },
+    "lazy_activation_confirmed": true,
+    "stable_instances_on_second_call": {
+      "cognitive_control_same_object": true,
+      "epistemic_fabric_same_object": true,
+      "semantic_selector_same_object": true
+    }
+  },
+  "selector_binding": {
+    "complexity_methods_available": 13,
+    "complexity_methods_visible": 13,
+    "visible_method_ids": [
+      "complexity:method:delay_uncertainty_gate",
+      "complexity:method:epistemic_scenario_trace",
+      "complexity:method:feedback_hypothesis_gate",
+      "complexity:method:friction_registry",
+      "complexity:method:human_scenario_gate",
+      "complexity:method:improbable_relation_lab",
+      "complexity:method:multimodal_evidence_bridge",
+      "complexity:method:observer_gate",
+      "complexity:method:polyphonic_complexity_gate",
+      "complexity:method:sandbox_model_builder",
+      "complexity:method:scenario_comparator",
+      "complexity:method:scenario_envelope",
+      "complexity:method:territorial_hypothesis_builder"
+    ],
+    "complexity_relations_available": 37,
+    "complexity_relations_visible": 37,
+    "complexity_profiles_available": 34,
+    "complexity_profiles_visible": 34,
+    "complexity_methods_selected": 5,
+    "selected_complexity_method_ids": [
+      "complexity:method:delay_uncertainty_gate",
+      "complexity:method:multimodal_evidence_bridge",
+      "complexity:method:epistemic_scenario_trace",
+      "complexity:method:improbable_relation_lab",
+      "complexity:method:polyphonic_complexity_gate"
+    ]
+  },
+  "epistemic_fabric": {
+    "context_available": true,
+    "context_keys": [
+      "epistemic_labels",
+      "existing_repertoires",
+      "governance",
+      "marker",
+      "ontology",
+      "runtime_graph",
+      "schema",
+      "selection",
+      "source_ledger"
+    ]
+  },
+  "preserved": {
+    "M07": 31,
+    "M08_M14": true,
+    "multimodal_event_composer": true,
+    "deep_motor": true,
+    "sonic_total_art": true,
+    "visual_perception_deep": true,
+    "relational_creation_image_time": true,
+    "multimodal_event_fusion_max": true,
+    "complexity_sandbox_max": true,
+    "cognitive_control": true,
+    "epistemic_fabric": true,
+    "semantic_selector_nested": true
+  },
+  "interpretation": {
+    "prior_false_alarm_due_to_pre_context_check": true,
+    "cognitive_surfaces_operational": true,
+    "complexity_visible_to_selector": true,
+    "complexity_selected_for_relevant_query": true,
+    "runtime_graph_unchanged": true,
+    "safe_repair_required": false
+  }
+}

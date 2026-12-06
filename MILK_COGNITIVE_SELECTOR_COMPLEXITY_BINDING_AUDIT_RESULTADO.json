@@ -1,0 +1,63 @@
+{
+  "status": "MILK_COGNITIVE_SELECTOR_COMPLEXITY_BINDING_AUDIT_CONFIRMED",
+  "mode": "READ_ONLY",
+  "canonical_state_modified": false,
+  "network_used": false,
+  "runtime_graph": {
+    "before": {
+      "nodes": 6816,
+      "edges": 8375
+    },
+    "after": {
+      "nodes": 6816,
+      "edges": 8375
+    },
+    "mutated_by_audit": false
+  },
+  "surfaces": {
+    "cognitive_control_direct": false,
+    "epistemic_fabric_direct": false,
+    "complexity_sandbox_direct": true,
+    "semantic_selector_direct": false,
+    "semantic_selector_nested": false,
+    "semantic_selector_nested_type": null
+  },
+  "runtime_init_order": {
+    "cognitive_control_first_class": null,
+    "epistemic_fabric_max": null,
+    "multimodal_event_fusion_max": 158,
+    "complexity_sandbox_max": 162
+  },
+  "complexity_initialized_after_cognitive_control": false,
+  "selector_hook": {
+    "complexity_hook_code_installed": true,
+    "nested_selector_constructor_present": true
+  },
+  "selector_inventory": {
+    "methods_total": null,
+    "deep_relations_total": null,
+    "depth_profiles_total": null,
+    "complexity_methods_available": 13,
+    "complexity_methods_visible_in_selector": 0,
+    "complexity_method_ids_visible": [],
+    "complexity_relations_available": 37,
+    "complexity_relations_visible_in_selector": 0,
+    "complexity_depth_profiles_available": 34,
+    "complexity_depth_profiles_visible_in_selector": 0
+  },
+  "selection_probe": {
+    "query": "complexity stock flow feedback delay observer polyphony territorial scenario uncertainty counterexample multimodal evidence",
+    "semantic_selection_present": false,
+    "complexity_methods_selected": 0,
+    "selected_complexity_method_ids": []
+  },
+  "epistemic_fabric_probe": {
+    "context_available": false,
+    "keys": []
+  },
+  "interpretation": {
+    "selector_nested_not_missing": false,
+    "binding_is_active": false,
+    "likely_init_order_gap": false
+  }
+}

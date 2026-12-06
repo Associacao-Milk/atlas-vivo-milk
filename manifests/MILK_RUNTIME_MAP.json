@@ -158,19 +158,12 @@
       "description": "torch local para inferencia neural (nao versionado no git)",
       "gitignored": true
     },
-    "gpt_oss_service": {
-      "path": "127.0.0.1:8009",
+    "ollama_mistral_service": {
+      "path": "http://127.0.0.1:11434",
       "type": "service",
-      "description": "GPT-OSS-20b local reasoning endpoint via llama.cpp",
-      "owner": "MILK Sovereign Core (logical)",
-      "consumers": [
-        "Fabric :8766",
-        "agents",
-        "external adapters"
-      ],
-      "pid": 21944,
-      "model": "gpt-oss-20b-MXFP4.gguf",
-      "health": "ok"
+      "description": "Raciocínio local Mistral no Ollama",
+      "model": "mistral:latest",
+      "health_check": "/api/tags"
     },
     "external_adapters": {
       "path": "src/milk_ai/external_adapters.py",

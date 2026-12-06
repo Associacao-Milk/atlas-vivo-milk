@@ -8,16 +8,17 @@ import sys
 from pathlib import Path
 
 from .atlas_graph import build_graph
-from .engine import MilkAI
 from .ingest import CorpusStore
 from .agent_catalog import route_task
 from .governance_models import TaskEnvelope
 from .mistral import MistralClient, MistralError
+from .matrizpci_reference_v1 import inspect_matrizpci_candidate
 from .models import Visibility
 from .provenance import build_manifest, canonical_json
 from .research import collect_references
 from .vault import SecretVault, VaultError, default_vault_dir
 from .webapp import serve as atlas_webapp_serve
+from .integrated_runtime import canonical_root, full_health
 
 
 def _json(value: object) -> None:
@@ -32,6 +33,23 @@ def parser() -> argparse.ArgumentParser:
     status = sub.add_parser("status", help="estado factual do corpus")
     status.set_defaults(action="status")
 
+    health = sub.add_parser("health", help="prova funcional do runtime canónico")
+    health.set_defaults(action="health")
+
+    automation_quality = sub.add_parser("automation-quality", help="verificar melhorias integradas")
+    automation_quality.set_defaults(action="automation_quality")
+
+    recovery = sub.add_parser("recover-candidate", help="avaliar recuperacao documental local")
+    recovery.add_argument("source", type=Path)
+    recovery.add_argument("--public-projection", type=Path)
+    recovery.set_defaults(action="recover_candidate")
+
+    evidence = sub.add_parser("private-evidence", help="consulta exata de evidencias privadas")
+    evidence.add_argument("claim_id")
+    evidence.add_argument("--limit", type=int, default=32)
+    evidence.add_argument("--confirm-human-approval", action="store_true")
+    evidence.set_defaults(action="private_evidence")
+
     atlas = sub.add_parser("atlas", help="artefactos estruturais do Atlas")
     atlas_sub = atlas.add_subparsers(dest="atlas_command", required=True)
     graph = atlas_sub.add_parser("graph", help="construir grafo factual local")
@@ -43,6 +61,10 @@ def parser() -> argparse.ArgumentParser:
     research.add_argument("--limit", type=int, default=10)
     research.add_argument("--output", type=Path, default=Path("state") / "research_report.json")
     research.set_defaults(action="research")
+
+    matrizpci = sub.add_parser("matrizpci", help="verificar localmente um candidato documental MatrizPCI")
+    matrizpci.add_argument("source", type=Path, help="ficheiro JSON local; não submete nem publica")
+    matrizpci.set_defaults(action="matrizpci")
 
     atlas_serve = atlas_sub.add_parser("serve", help="webapp só de leitura do Atlas")
     atlas_serve.add_argument("--host", default="127.0.0.1")
@@ -56,12 +78,17 @@ def parser() -> argparse.ArgumentParser:
     ingest.set_defaults(action="ingest")
 
     query = sub.add_parser("query", help="consulta fundamentada")
-    query.add_argument("question")
+    query.add_argument("question", nargs="?", default=None)
+    query.add_argument("--expression-state", choices=["SILENCE"], default=None,
+                       help="preservar uma atuacao silenciosa explicitamente declarada")
     query.add_argument("--limit", type=int, default=5)
-    query.add_argument("--mistral", action="store_true")
-    query.add_argument("--ollama", action="store_true", help="síntese local com Ollama")
+    synthesis_modes = query.add_mutually_exclusive_group()
+    synthesis_modes.add_argument("--mistral", action="store_true")
+    synthesis_modes.add_argument("--ollama", action="store_true", help="síntese local com Ollama")
     query.add_argument("--ollama-model", default="mistral:latest")
-    query.add_argument("--semantic", action="store_true")
+    retrieval_modes = query.add_mutually_exclusive_group()
+    retrieval_modes.add_argument("--semantic", action="store_true")
+    retrieval_modes.add_argument("--indexed", action="store_true", help="consulta lexical no indice canonico V4B")
     query.add_argument("--include-restricted-remote", action="store_true")
     query.set_defaults(action="query")
 
@@ -110,10 +137,43 @@ def parser() -> argparse.ArgumentParser:
 def main(argv: list[str] | None = None) -> int:
     args = parser().parse_args(argv)
     state_dir = args.state_dir.resolve()
+    if args.action == "health":
+        _json(full_health(canonical_root(__file__)))
+        return 0
     if args.action == "manifest":
         root = args.path.resolve()
         _json(build_manifest((p for p in root.rglob("*") if p.is_file()), root))
         return 0
+    if args.action == "private_evidence":
+        from .private_evidence_entrypoint_v1 import lookup
+
+        result = lookup(args.claim_id, human_approved=args.confirm_human_approval, limit=args.limit)
+        _json(result)
+        return int(result["decision"] == "BLOCK")
+
+    if args.action in {"automation_quality", "recover_candidate"}:
+        from .automation_quality_v1 import assess_recovery, report
+
+        try:
+            if args.action == "automation_quality":
+                result = report()
+            else:
+                result = assess_recovery(args.source, public_projection=args.public_projection)
+        except (OSError, ValueError, TypeError, KeyError):
+            result = {"status": "HOLD", "reason": "INVALID_LOCAL_INPUT"}
+        _json(result)
+        return int(result["status"] == "HOLD")
+
+    if args.action == "matrizpci":
+        try:
+            if not args.source.is_file() or args.source.stat().st_size > 8 * 1024 * 1024:
+                raise ValueError("source must be a local JSON file of at most 8 MiB")
+            source = json.loads(args.source.read_text(encoding="utf-8"))
+            _json(inspect_matrizpci_candidate(source))
+            return 0
+        except (OSError, UnicodeError, ValueError, TypeError) as exc:
+            _json({"status": "bloqueado", "reason": str(exc)})
+            return 2
     if args.action == "route":
         task = TaskEnvelope.model_validate_json(args.task.read_text(encoding="utf-8"))
         agent, receipt = route_task(task)
@@ -176,13 +236,25 @@ def main(argv: list[str] | None = None) -> int:
     if args.action == "atlas_serve":
         return atlas_webapp_serve(state_dir, host=args.host, port=args.port)
 
+    from .engine import MilkAI
+
+    if args.action == "query" and args.expression_state == "SILENCE":
+        _json(MilkAI.silence_expression().to_dict())
+        return 0
+    if args.action == "query" and args.question is None:
+        _json({"status": "bloqueado", "reason": "question is required unless expression-state is SILENCE"})
+        return 2
+
     client = None
+    local_provider = None
     if getattr(args, "ollama", False):
-        client = MistralClient(
-            api_key="ollama",
-            base_url="http://127.0.0.1:11434/v1",
-            chat_model=args.ollama_model,
-        )
+        from .model_routing import is_retired_model
+        from .provider_adapter import LocalAdapter
+
+        if is_retired_model(args.ollama_model):
+            _json({"status": "bloqueado", "reason": "RETIRED_MODEL"})
+            return 2
+        local_provider = LocalAdapter(ollama_model_override=args.ollama_model)
     elif getattr(args, "mistral", False):
         try:
             if os.environ.get("MISTRAL_API_KEY", "").strip():
@@ -196,12 +268,25 @@ def main(argv: list[str] | None = None) -> int:
     allowed = {"publica", "licenciavel"}
     if getattr(args, "include_restricted_remote", False):
         allowed.add("restrita")
-    engine = MilkAI(
-        state_dir,
-        mistral=client,
-        semantic=getattr(args, "semantic", False),
-        remote_allowed_layers=allowed,
-    )
+    indexed_only = getattr(args, "indexed", False)
+    if indexed_only and local_provider is None and client is None:
+        from .provider_adapter import LocalAdapter
+
+        local_provider = LocalAdapter(enable_ollama=False)
+    try:
+        engine = MilkAI(
+            state_dir,
+            provider=local_provider,
+            mistral=client,
+            semantic=getattr(args, "semantic", False),
+            remote_allowed_layers=allowed,
+            indexed_only=indexed_only,
+        )
+    except (FileNotFoundError, RuntimeError) as exc:
+        if not indexed_only:
+            raise
+        _json({"status": "bloqueado", "reason": str(exc)})
+        return 2
     if args.action == "status":
         documents = engine.store.documents()
         ollama_available = shutil.which("ollama") is not None
@@ -213,6 +298,7 @@ def main(argv: list[str] | None = None) -> int:
             "ollama_default_model": "mistral:latest",
             "mistral_configured": bool(os.environ.get("MISTRAL_API_KEY")) or _vault_has_active_mistral(),
             "state_dir": str(state_dir),
+            "integrated_runtime": engine.integrated_health,
         })
         return 0
     if args.action == "ingest":

@@ -1,0 +1,70 @@
+{
+  "status": "MILK_CORE_CONSOLIDATION_ORCHESTRATION_MAX_CONFIRMED",
+  "core_orchestration": true,
+  "knowledge_deep": {
+    "files_visible": 7,
+    "domains_visible": 10,
+    "runtime_queryable": true
+  },
+  "milk_capabilities": {
+    "files_visible": 62,
+    "profiles_visible": 1,
+    "runtime_queryable": true,
+    "external_execution_default": "DENY",
+    "secret_values_exposed": false
+  },
+  "deep_relations": {
+    "available": true,
+    "called": false,
+    "reason": "requires_arguments",
+    "required_parameters": [
+      "graph"
+    ],
+    "loader_found": true
+  },
+  "method_repertoire": {
+    "available": true,
+    "loader": {
+      "available": true,
+      "called": false,
+      "reason": "requires_arguments",
+      "required_parameters": [
+        "graph"
+      ]
+    },
+    "counter": {
+      "available": true,
+      "called": true,
+      "result_type": "int"
+    }
+  },
+  "runtime_context": {
+    "orchestration_present": true,
+    "selected_families": [
+      "DEEP_MOTOR",
+      "DEEP_RELATIONS",
+      "M07_M14",
+      "METHOD_REPERTOIRE",
+      "MULTIMODAL",
+      "RETRIEVAL_HYPERGRAPH",
+      "TERRITORIAL_RELATIONAL_MEMORY"
+    ]
+  },
+  "governance": {
+    "external_action_default": "DENY",
+    "automatic_learning": false,
+    "automatic_outreach": false,
+    "network_used": false
+  },
+  "preserved": {
+    "M07": 31,
+    "M08_M14": true,
+    "multimodal": true,
+    "deep_motor": true,
+    "territorial_relational_memory": true,
+    "atlas_vivo_fala": true,
+    "fala_territorial_binding": true,
+    "atlas_vivo_visual": true
+  },
+  "backup": "C:\\Users\\Utilizador\\MILK_AI_STATE_CANONICO\\_MILK_BACKUPS\\CORE_CONSOLIDATION_20260927_192005"
+}

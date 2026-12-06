@@ -1,0 +1,118 @@
+{
+  "reference_profiles": {
+    "schema": "milk.reference.runtime.v1",
+    "active_count": 29,
+    "active_profiles": [
+      "AI_RED_TEAMING",
+      "ARPGU_PT",
+      "CBPR",
+      "CIDOC_CRM_ISO_21127",
+      "CNMD_PT",
+      "CULTURAL_PROBES",
+      "DATA_COLLECTION_GATHERING",
+      "DATA_EQUITY_FRAMEWORK",
+      "DATA_FEMINISM",
+      "EUNIC_FAIR_COLLABORATION",
+      "EUROPEANA_EDM",
+      "EUROSTACK",
+      "FARO_CONVENTION",
+      "FIWARE_NGSI_LD",
+      "GEOJSON_RFC7946",
+      "IAP_PT",
+      "IIIF",
+      "ISO_24495_1_2023",
+      "ISO_IEC_42001_2023",
+      "MOBILE_FRIENDLY",
+      "OASC_MIMS",
+      "RGPD",
+      "THEORY_OF_CHANGE",
+      "UNESCO_ICH_2003",
+      "W3C_PROV_O",
+      "W3C_SHACL",
+      "W3C_WEB_ANNOTATION",
+      "W3C_WOT_THING_DESCRIPTION",
+      "WCAG_2_2"
+    ],
+    "unresolved": [],
+    "canonical_invariant": "External standards are projections, validators, methods or adapters; never replacements for MILK canonical knowledge."
+  },
+  "opening_contract": {
+    "marker": "milk.palavra_ritual.opening.v1",
+    "source_transcription_interpretation_separate": true,
+    "contradictions_preserved": true,
+    "normalization_derivative_only": true,
+    "no_depth_score": true,
+    "dopamine_measurement_claim": false,
+    "mathematics_decides_cultural_meaning": false,
+    "unresolved_can_remain_unresolved": true,
+    "new_relation_does_not_close_prior_possibilities": true
+  },
+  "hypergraph": {
+    "first_load": {
+      "marker": "milk.palavra_ritual.opening.v1",
+      "nodes_added": 29,
+      "edges_added": 17,
+      "edges_skipped_missing_node": 0,
+      "canonical_source": "biblioteca/palavra_ritual/00_FONTE_CANONICA_PALAVRA_RITUAL.md",
+      "no_parallel_store": true,
+      "m01_m19_modified": false
+    },
+    "second_load": {
+      "marker": "milk.palavra_ritual.opening.v1",
+      "nodes_added": 0,
+      "edges_added": 0,
+      "edges_skipped_missing_node": 0,
+      "canonical_source": "biblioteca/palavra_ritual/00_FONTE_CANONICA_PALAVRA_RITUAL.md",
+      "no_parallel_store": true,
+      "m01_m19_modified": false
+    },
+    "idempotent": true
+  },
+  "method_repertoire": {
+    "palavra_ritual_loaded": true,
+    "arquitetura_abertura_loaded": true,
+    "return_type": "dict",
+    "bridge_present": true
+  },
+  "engine": {
+    "reference_profiles_exposed": true,
+    "profiles": {
+      "schema": "milk.reference.runtime.v1",
+      "active_count": 29,
+      "active_profiles": [
+        "AI_RED_TEAMING",
+        "ARPGU_PT",
+        "CBPR",
+        "CIDOC_CRM_ISO_21127",
+        "CNMD_PT",
+        "CULTURAL_PROBES",
+        "DATA_COLLECTION_GATHERING",
+        "DATA_EQUITY_FRAMEWORK",
+        "DATA_FEMINISM",
+        "EUNIC_FAIR_COLLABORATION",
+        "EUROPEANA_EDM",
+        "EUROSTACK",
+        "FARO_CONVENTION",
+        "FIWARE_NGSI_LD",
+        "GEOJSON_RFC7946",
+        "IAP_PT",
+        "IIIF",
+        "ISO_24495_1_2023",
+        "ISO_IEC_42001_2023",
+        "MOBILE_FRIENDLY",
+        "OASC_MIMS",
+        "RGPD",
+        "THEORY_OF_CHANGE",
+        "UNESCO_ICH_2003",
+        "W3C_PROV_O",
+        "W3C_SHACL",
+        "W3C_WEB_ANNOTATION",
+        "W3C_WOT_THING_DESCRIPTION",
+        "WCAG_2_2"
+      ],
+      "unresolved": [],
+      "canonical_invariant": "External standards are projections, validators, methods or adapters; never replacements for MILK canonical knowledge."
+    }
+  },
+  "status": "INTEGRATION_CONFIRMED"
+}

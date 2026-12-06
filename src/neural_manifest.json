@@ -1,0 +1,9 @@
+{
+  "schema_version": "2.0.0-milk-neural-8x",
+  "generated_at": "2026-09-22T17:18:18.231886+00:00",
+  "grafo_hash": "04b10a30fa6c7117b0bd15825fc9222de8fa1719bfe778599497c39dfeb25f59",
+  "evidencias_hash": "2ae5b796a2ea2f62d2e40ab4c22bfe0ff28e9001d4d01fe7a2b36e49c91b9453",
+  "afirmacoes_hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+  "originais_reescritos": false,
+  "nota": "O manifest cobre derivados do grafo; fontes originais permanecem fora deste módulo."
+}

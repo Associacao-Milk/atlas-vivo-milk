@@ -1,0 +1,1493 @@
+{
+  "schema": "milk.canonical.runtime_graph.m07_m14.v1",
+  "scope": {
+    "audit_directories_excluded": true,
+    "tests_excluded_from_runtime": true,
+    "lib_excluded": true,
+    "network_used": false,
+    "system_modified": false
+  },
+  "entrypoints": [
+    "atlas_soberano_total.py",
+    "orquestrador.py",
+    "milk_multiaxial.py",
+    "src\\milk_ai\\engine.py"
+  ],
+  "active_python_files_indexed": 168,
+  "reachable_runtime_files": 23,
+  "reachable_files": [
+    "atlas_soberano_total.py",
+    "milk_multiaxial.py",
+    "orquestrador.py",
+    "src\\milk_ai\\deep_relations.py",
+    "src\\milk_ai\\depth_profile.py",
+    "src\\milk_ai\\depth_registry.py",
+    "src\\milk_ai\\engine.py",
+    "src\\milk_ai\\hypergraph.py",
+    "src\\milk_ai\\ingest.py",
+    "src\\milk_ai\\method_repertoire.py",
+    "src\\milk_ai\\mistral.py",
+    "src\\milk_ai\\model_routing.py",
+    "src\\milk_ai\\models.py",
+    "src\\milk_ai\\palavra_ritual_expansion.py",
+    "src\\milk_ai\\policies.py",
+    "src\\milk_ai\\provenance.py",
+    "src\\milk_ai\\provider_adapter.py",
+    "src\\milk_ai\\reference_profiles.py",
+    "src\\milk_ai\\research_context.py",
+    "src\\milk_ai\\retrieval.py",
+    "src\\milk_ai\\runtime_nomenclature.py",
+    "src\\milk_ai\\runtime_research_bridge.py",
+    "src\\milk_ai\\secret_scan.py"
+  ],
+  "runtime_markers": {
+    "M07": [
+      {
+        "path": "milk_multiaxial.py",
+        "matched": [
+          "multiaxial",
+          "eixoenum"
+        ]
+      },
+      {
+        "path": "orquestrador.py",
+        "matched": [
+          "multiaxial"
+        ]
+      },
+      {
+        "path": "src\\milk_ai\\depth_profile.py",
+        "matched": [
+          "multiaxial"
+        ]
+      }
+    ],
+    "M08": [
+      {
+        "path": "src\\milk_ai\\deep_relations.py",
+        "matched": [
+          "dialogic",
+          "polyphonic"
+        ]
+      },
+      {
+        "path": "src\\milk_ai\\depth_profile.py",
+        "matched": [
+          "dialogic"
+        ]
+      },
+      {
+        "path": "src\\milk_ai\\depth_registry.py",
+        "matched": [
+          "dialogic",
+          "voices"
+        ]
+      }
+    ],
+    "M09": [
+      {
+        "path": "atlas_soberano_total.py",
+        "matched": [
+          "territorial"
+        ]
+      },
+      {
+        "path": "milk_multiaxial.py",
+        "matched": [
+          "territorial"
+        ]
+      },
+      {
+        "path": "orquestrador.py",
+        "matched": [
+          "territorial"
+        ]
+      },
+      {
+        "path": "src\\milk_ai\\deep_relations.py",
+        "matched": [
+          "toponym",
+          "territorial"
+        ]
+      },
+      {
+        "path": "src\\milk_ai\\depth_profile.py",
+        "matched": [
+          "territorial"
+        ]
+      },
+      {
+        "path": "src\\milk_ai\\depth_registry.py",
+        "matched": [
+          "territorial"
+        ]
+      },
+      {
+        "path": "src\\milk_ai\\hypergraph.py",
+        "matched": [
+          "toponym",
+          "territorial"
+        ]
+      },
+      {
+        "path": "src\\milk_ai\\method_repertoire.py",
+        "matched": [
+          "toponym",
+          "toponim",
+          "territorial"
+        ]
+      },
+      {
+        "path": "src\\milk_ai\\research_context.py",
+        "matched": [
+          "toponym",
+          "territorial"
+        ]
+      }
+    ],
+    "M10": [
+      {
+        "path": "src\\milk_ai\\deep_relations.py",
+        "matched": [
+          "resonance"
+        ]
+      },
+      {
+        "path": "src\\milk_ai\\depth_profile.py",
+        "matched": [
+          "resonance"
+        ]
+      },
+      {
+        "path": "src\\milk_ai\\depth_registry.py",
+        "matched": [
+          "resonance"
+        ]
+      },
+      {
+        "path": "src\\milk_ai\\method_repertoire.py",
+        "matched": [
+          "resonance"
+        ]
+      }
+    ],
+    "M11": [
+      {
+        "path": "atlas_soberano_total.py",
+        "matched": [
+          "oble",
+          "fragment"
+        ]
+      },
+      {
+        "path": "milk_multiaxial.py",
+        "matched": [
+          "oble"
+        ]
+      },
+      {
+        "path": "src\\milk_ai\\depth_profile.py",
+        "matched": [
+          "oble"
+        ]
+      },
+      {
+        "path": "src\\milk_ai\\depth_registry.py",
+        "matched": [
+          "oble",
+          "fragment"
+        ]
+      },
+      {
+        "path": "src\\milk_ai\\provider_adapter.py",
+        "matched": [
+          "fragment"
+        ]
+      },
+      {
+        "path": "src\\milk_ai\\retrieval.py",
+        "matched": [
+          "fragment"
+        ]
+      }
+    ],
+    "M12": [
+      {
+        "path": "src\\milk_ai\\deep_relations.py",
+        "matched": [
+          "deep relation",
+          "deep_relation",
+          "deeprelation"
+        ]
+      },
+      {
+        "path": "src\\milk_ai\\depth_profile.py",
+        "matched": [
+          "deeprelation"
+        ]
+      },
+      {
+        "path": "src\\milk_ai\\depth_registry.py",
+        "matched": [
+          "deeprelation"
+        ]
+      },
+      {
+        "path": "src\\milk_ai\\runtime_research_bridge.py",
+        "matched": [
+          "deep_relation"
+        ]
+      }
+    ],
+    "M13": [
+      {
+        "path": "src\\milk_ai\\depth_profile.py",
+        "matched": [
+          "dopafania"
+        ]
+      },
+      {
+        "path": "src\\milk_ai\\depth_registry.py",
+        "matched": [
+          "dopafania"
+        ]
+      },
+      {
+        "path": "src\\milk_ai\\hypergraph.py",
+        "matched": [
+          "insight"
+        ]
+      },
+      {
+        "path": "src\\milk_ai\\method_repertoire.py",
+        "matched": [
+          "dopafania",
+          "prediction error"
+        ]
+      }
+    ],
+    "M14": [
+      {
+        "path": "atlas_soberano_total.py",
+        "matched": [
+          "encontro"
+        ]
+      },
+      {
+        "path": "src\\milk_ai\\deep_relations.py",
+        "matched": [
+          "encontro"
+        ]
+      },
+      {
+        "path": "src\\milk_ai\\depth_registry.py",
+        "matched": [
+          "experience",
+          "encontro"
+        ]
+      },
+      {
+        "path": "src\\milk_ai\\hypergraph.py",
+        "matched": [
+          "experience"
+        ]
+      },
+      {
+        "path": "src\\milk_ai\\method_repertoire.py",
+        "matched": [
+          "experience"
+        ]
+      }
+    ]
+  },
+  "routes": [
+    {
+      "path": "atlas_soberano_total.py",
+      "line": 165,
+      "decorator": "@app.get(\"/\")"
+    },
+    {
+      "path": "atlas_soberano_total.py",
+      "line": 173,
+      "decorator": "@app.post(\"/api/v1/oblequidade/camada-publica/canal-aberto\")"
+    }
+  ],
+  "call_sites": [
+    {
+      "path": "milk_multiaxial.py",
+      "line": 655,
+      "matched": [
+        "ingestao_continua"
+      ],
+      "text": "def ingestao_continua():"
+    },
+    {
+      "path": "milk_multiaxial.py",
+      "line": 689,
+      "matched": [
+        "run("
+      ],
+      "text": "result = subprocess.run("
+    },
+    {
+      "path": "milk_multiaxial.py",
+      "line": 919,
+      "matched": [
+        "ingestao_continua"
+      ],
+      "text": "ing = ingestao_continua() if ingestir else {\"antes\": sum(1 for _ in CORPUS.glob(\"*.json\")), \"depois\": sum(1 for _ in CORPUS.glob(\"*.json\")), \"novos\": 0, \"duplicados_removidos\": 0, \"stats\": {\"skip\": \"ingestao_ja_executada_no_orquestrador\"}}"
+    },
+    {
+      "path": "orquestrador.py",
+      "line": 45,
+      "matched": [
+        "run("
+      ],
+      "text": "return subprocess.run(cmd, capture_output=True, text=True, encoding=\"utf-8\", errors=\"replace\")"
+    },
+    {
+      "path": "orquestrador.py",
+      "line": 51,
+      "matched": [
+        "run("
+      ],
+      "text": "return subprocess.run(cmd, capture_output=True, text=True, encoding=\"utf-8\", errors=\"replace\", env=env)"
+    },
+    {
+      "path": "orquestrador.py",
+      "line": 58,
+      "matched": [
+        "run("
+      ],
+      "text": "result = subprocess.run("
+    },
+    {
+      "path": "orquestrador.py",
+      "line": 110,
+      "matched": [
+        "run("
+      ],
+      "text": "result = subprocess.run("
+    },
+    {
+      "path": "orquestrador.py",
+      "line": 148,
+      "matched": [
+        "milk_multiaxial"
+      ],
+      "text": "spec = importlib.util.spec_from_file_location(\"milk_multiaxial\", STATE_DIR / \"milk_multiaxial.py\")"
+    },
+    {
+      "path": "src\\milk_ai\\deep_relations.py",
+      "line": 400,
+      "matched": [
+        "load_depth_profiles("
+      ],
+      "text": "def load_depth_profiles(graph) -> dict:"
+    },
+    {
+      "path": "src\\milk_ai\\engine.py",
+      "line": 46,
+      "matched": [
+        "HybridRetriever("
+      ],
+      "text": "self.retriever = HybridRetriever(self.store.chunks(), embed=embed, cache_dir=os.path.join(str(self.state_dir), \"retriever_cache\"))"
+    },
+    {
+      "path": "src\\milk_ai\\engine.py",
+      "line": 48,
+      "matched": [
+        "RuntimeResearchBridge("
+      ],
+      "text": "self.research_bridge = RuntimeResearchBridge(self.state_dir)"
+    },
+    {
+      "path": "src\\milk_ai\\engine.py",
+      "line": 52,
+      "matched": [
+        "HybridRetriever("
+      ],
+      "text": "self.retriever = HybridRetriever(self.store.chunks(), embed=embed, cache_dir=os.path.join(str(self.state_dir), \"retriever_cache\"))"
+    },
+    {
+      "path": "src\\milk_ai\\method_repertoire.py",
+      "line": 422,
+      "matched": [
+        "load_method_repertory("
+      ],
+      "text": "def load_method_repertory(graph: SovereignHypergraph) -> dict:"
+    },
+    {
+      "path": "src\\milk_ai\\method_repertoire.py",
+      "line": 577,
+      "matched": [
+        "load_method_repertory("
+      ],
+      "text": "def load_method_repertory(graph):"
+    },
+    {
+      "path": "src\\milk_ai\\runtime_research_bridge.py",
+      "line": 97,
+      "matched": [
+        "load_method_repertory("
+      ],
+      "text": "self.repertoire_load = load_method_repertory("
+    },
+    {
+      "path": "src\\milk_ai\\runtime_research_bridge.py",
+      "line": 102,
+      "matched": [
+        "load_depth_profiles("
+      ],
+      "text": "self.depth_load = load_depth_profiles("
+    },
+    {
+      "path": "src\\milk_ai\\runtime_research_bridge.py",
+      "line": 107,
+      "matched": [
+        "ResearchContextGate("
+      ],
+      "text": "self.gate = ResearchContextGate("
+    }
+  ],
+  "key_structures": {
+    "atlas_soberano_total.py": {
+      "classes": [
+        {
+          "name": "IngestaoCanalAberto",
+          "line": 127,
+          "methods": []
+        },
+        {
+          "name": "AuditoresSentinela",
+          "line": 135,
+          "methods": [
+            {
+              "name": "eixo_1_hermeneutica_oblequidade",
+              "line": 137,
+              "signature_line": "def eixo_1_hermeneutica_oblequidade(payload: Dict[str, Any]) -> bool:"
+            },
+            {
+              "name": "eixo_2_juridico_interoperabilidade",
+              "line": 141,
+              "signature_line": "def eixo_2_juridico_interoperabilidade(payload: Dict[str, Any]) -> bool:"
+            },
+            {
+              "name": "eixo_3_cibernetica_shadow_ia",
+              "line": 145,
+              "signature_line": "def eixo_3_cibernetica_shadow_ia(payload: Dict[str, Any]) -> bool:"
+            },
+            {
+              "name": "eixo_4_wipo_propriedade_intelectual",
+              "line": 149,
+              "signature_line": "def eixo_4_wipo_propriedade_intelectual(payload: Dict[str, Any]) -> bool:"
+            },
+            {
+              "name": "eixo_5_proveniencia_swhid",
+              "line": 155,
+              "signature_line": "def eixo_5_proveniencia_swhid(payload: Dict[str, Any]) -> bool:"
+            },
+            {
+              "name": "eixo_6_acessibilidade_wcag",
+              "line": 159,
+              "signature_line": "def eixo_6_acessibilidade_wcag(payload: Dict[str, Any]) -> bool:"
+            }
+          ]
+        }
+      ],
+      "functions": [
+        {
+          "name": "carregar_segredos",
+          "line": 16,
+          "signature_line": "def carregar_segredos():"
+        },
+        {
+          "name": "root",
+          "line": 166,
+          "signature_line": "def root():"
+        },
+        {
+          "name": "processar_canal_aberto",
+          "line": 174,
+          "signature_line": "async def processar_canal_aberto(entrada: IngestaoCanalAberto):"
+        }
+      ]
+    },
+    "milk_multiaxial.py": {
+      "classes": [
+        {
+          "name": "StatusEnum",
+          "line": 40,
+          "methods": []
+        },
+        {
+          "name": "VisibilityEnum",
+          "line": 47,
+          "methods": []
+        },
+        {
+          "name": "EpistemicEnum",
+          "line": 53,
+          "methods": []
+        },
+        {
+          "name": "EixoEnum",
+          "line": 60,
+          "methods": []
+        },
+        {
+          "name": "RiscoAIAct",
+          "line": 73,
+          "methods": []
+        },
+        {
+          "name": "CamadaEIF",
+          "line": 79,
+          "methods": []
+        }
+      ],
+      "functions": [
+        {
+          "name": "analisar_multiaxial",
+          "line": 230,
+          "signature_line": "def analisar_multiaxial(rec):"
+        },
+        {
+          "name": "testes_multiaxiais",
+          "line": 342,
+          "signature_line": "def testes_multiaxiais(analises):"
+        },
+        {
+          "name": "revisao_arquivos",
+          "line": 399,
+          "signature_line": "def revisao_arquivos():"
+        },
+        {
+          "name": "auto_gerenciamento",
+          "line": 459,
+          "signature_line": "def auto_gerenciamento(ciclo, analises, cruzamentos, revisao):"
+        },
+        {
+          "name": "aprimorar_documentos",
+          "line": 543,
+          "signature_line": "def aprimorar_documentos(analises, ciclo):"
+        },
+        {
+          "name": "ingestao_continua",
+          "line": 655,
+          "signature_line": "def ingestao_continua():"
+        },
+        {
+          "name": "gerar_conhecimento",
+          "line": 763,
+          "signature_line": "def gerar_conhecimento(analises, cruzamentos, ciclo):"
+        },
+        {
+          "name": "ciclo_multiaxial",
+          "line": 914,
+          "signature_line": "def ciclo_multiaxial(ciclo, amostra=None, ingestir=True):"
+        },
+        {
+          "name": "loop_continuo",
+          "line": 996,
+          "signature_line": "def loop_continuo(intervalo=120, max_ciclos=None, amostra=None):"
+        }
+      ]
+    },
+    "orquestrador.py": {
+      "classes": [],
+      "functions": [
+        {
+          "name": "_import_motor",
+          "line": 36,
+          "signature_line": "def _import_motor():"
+        },
+        {
+          "name": "_git",
+          "line": 42,
+          "signature_line": "def _git(args):"
+        },
+        {
+          "name": "_gh",
+          "line": 46,
+          "signature_line": "def _gh(args):"
+        },
+        {
+          "name": "_correr_script",
+          "line": 53,
+          "signature_line": "def _correr_script(nome):"
+        },
+        {
+          "name": "contar_documentos",
+          "line": 65,
+          "signature_line": "def contar_documentos():"
+        },
+        {
+          "name": "fase_ingestao",
+          "line": 72,
+          "signature_line": "def fase_ingestao():"
+        },
+        {
+          "name": "fase_classificacao",
+          "line": 135,
+          "signature_line": "def fase_classificacao():"
+        },
+        {
+          "name": "_import_multiaxial",
+          "line": 146,
+          "signature_line": "def _import_multiaxial():"
+        },
+        {
+          "name": "fase_motor",
+          "line": 153,
+          "signature_line": "def fase_motor(ciclo):"
+        },
+        {
+          "name": "fase_revisao",
+          "line": 168,
+          "signature_line": "def fase_revisao(motor_result):"
+        },
+        {
+          "name": "fase_correcao",
+          "line": 214,
+          "signature_line": "def fase_correcao(motor_result, aprimoramentos):"
+        },
+        {
+          "name": "fase_biblioteca",
+          "line": 246,
+          "signature_line": "def fase_biblioteca(ciclo, motor_result, aprimoramentos):"
+        },
+        {
+          "name": "fase_git",
+          "line": 289,
+          "signature_line": "def fase_git(ciclo, motor_result):"
+        },
+        {
+          "name": "ciclo_orquestrador",
+          "line": 311,
+          "signature_line": "def ciclo_orquestrador(ciclo):"
+        },
+        {
+          "name": "loop_orquestrador",
+          "line": 351,
+          "signature_line": "def loop_orquestrador(intervalo=120, max_ciclos=None):"
+        }
+      ]
+    },
+    "src\\milk_ai\\deep_relations.py": {
+      "classes": [],
+      "functions": [
+        {
+          "name": "load_depth_profiles",
+          "line": 400,
+          "signature_line": "def load_depth_profiles(graph) -> dict:"
+        }
+      ]
+    },
+    "src\\milk_ai\\depth_profile.py": {
+      "classes": [
+        {
+          "name": "ConceptDepthProfile",
+          "line": 43,
+          "methods": [
+            {
+              "name": "to_dict",
+              "line": 89,
+              "signature_line": "def to_dict(self) -> dict[str, Any]:"
+            }
+          ]
+        },
+        {
+          "name": "RelevanceManifold",
+          "line": 127,
+          "methods": [
+            {
+              "name": "to_dict",
+              "line": 149,
+              "signature_line": "def to_dict(self) -> dict[str, float]:"
+            },
+            {
+              "name": "dominant_axes",
+              "line": 152,
+              "signature_line": "def dominant_axes(self, threshold: float = 0.5) -> list[str]:"
+            }
+          ]
+        },
+        {
+          "name": "DeepRelation",
+          "line": 165,
+          "methods": [
+            {
+              "name": "to_dict",
+              "line": 187,
+              "signature_line": "def to_dict(self) -> dict[str, Any]:"
+            }
+          ]
+        }
+      ],
+      "functions": [
+        {
+          "name": "cosmicoxes_projection_for",
+          "line": 263,
+          "signature_line": "def cosmicoxes_projection_for(concept: str) -> str:"
+        }
+      ]
+    },
+    "src\\milk_ai\\depth_registry.py": {
+      "classes": [],
+      "functions": [
+        {
+          "name": "_dp",
+          "line": 44,
+          "signature_line": "def _dp(node_id, **kw):"
+        }
+      ]
+    },
+    "src\\milk_ai\\engine.py": {
+      "classes": [
+        {
+          "name": "MilkAI",
+          "line": 17,
+          "methods": [
+            {
+              "name": "__init__",
+              "line": 30,
+              "signature_line": "def __init__("
+            },
+            {
+              "name": "refresh",
+              "line": 50,
+              "signature_line": "def refresh(self, semantic: bool = False) -> None:"
+            },
+            {
+              "name": "ingest",
+              "line": 54,
+              "signature_line": "def ingest("
+            },
+            {
+              "name": "update_governance",
+              "line": 65,
+              "signature_line": "def update_governance(self, source_id: str, changes: dict[str, Any], **audit: Any) -> dict[str, Any]:"
+            },
+            {
+              "name": "query",
+              "line": 70,
+              "signature_line": "def query("
+            }
+          ]
+        }
+      ],
+      "functions": []
+    },
+    "src\\milk_ai\\hypergraph.py": {
+      "classes": [
+        {
+          "name": "HyperNode",
+          "line": 99,
+          "methods": [
+            {
+              "name": "__post_init__",
+              "line": 114,
+              "signature_line": "def __post_init__(self):"
+            },
+            {
+              "name": "to_dict",
+              "line": 122,
+              "signature_line": "def to_dict(self) -> dict[str, Any]:"
+            }
+          ]
+        },
+        {
+          "name": "HyperEdge",
+          "line": 141,
+          "methods": [
+            {
+              "name": "__post_init__",
+              "line": 156,
+              "signature_line": "def __post_init__(self):"
+            },
+            {
+              "name": "to_dict",
+              "line": 160,
+              "signature_line": "def to_dict(self) -> dict[str, Any]:"
+            }
+          ]
+        },
+        {
+          "name": "ReferenceCapsule",
+          "line": 177,
+          "methods": [
+            {
+              "name": "to_dict",
+              "line": 194,
+              "signature_line": "def to_dict(self) -> dict[str, Any]:"
+            }
+          ]
+        },
+        {
+          "name": "ResearchGap",
+          "line": 210,
+          "methods": [
+            {
+              "name": "to_dict",
+              "line": 222,
+              "signature_line": "def to_dict(self) -> dict[str, Any]:"
+            }
+          ]
+        },
+        {
+          "name": "DiscoveryPath",
+          "line": 240,
+          "methods": [
+            {
+              "name": "to_dict",
+              "line": 251,
+              "signature_line": "def to_dict(self) -> dict[str, Any]:"
+            }
+          ]
+        },
+        {
+          "name": "SovereignHypergraph",
+          "line": 266,
+          "methods": [
+            {
+              "name": "__init__",
+              "line": 273,
+              "signature_line": "def __init__(self):"
+            },
+            {
+              "name": "add_node",
+              "line": 285,
+              "signature_line": "def add_node(self, node: HyperNode) -> None:"
+            },
+            {
+              "name": "get_node",
+              "line": 288,
+              "signature_line": "def get_node(self, node_id: str) -> HyperNode | None:"
+            },
+            {
+              "name": "nodes_by_type",
+              "line": 291,
+              "signature_line": "def nodes_by_type(self, node_type: str) -> list[HyperNode]:"
+            },
+            {
+              "name": "nodes_by_modality",
+              "line": 294,
+              "signature_line": "def nodes_by_modality(self, modality: str) -> list[HyperNode]:"
+            },
+            {
+              "name": "add_edge",
+              "line": 299,
+              "signature_line": "def add_edge(self, edge: HyperEdge) -> None:"
+            },
+            {
+              "name": "edges_by_type",
+              "line": 304,
+              "signature_line": "def edges_by_type(self, edge_type: str) -> list[HyperEdge]:"
+            },
+            {
+              "name": "edges_from",
+              "line": 307,
+              "signature_line": "def edges_from(self, node_id: str) -> list[HyperEdge]:"
+            },
+            {
+              "name": "edges_to",
+              "line": 310,
+              "signature_line": "def edges_to(self, node_id: str) -> list[HyperEdge]:"
+            },
+            {
+              "name": "neighbors",
+              "line": 313,
+              "signature_line": "def neighbors(self, node_id: str) -> list[tuple[HyperEdge, HyperNode]]:"
+            },
+            {
+              "name": "traverse",
+              "line": 324,
+              "signature_line": "def traverse(self, source: str, max_depth: int = 3) -> dict[str, list[str]]:"
+            },
+            {
+              "name": "path_between",
+              "line": 345,
+              "signature_line": "def path_between(self, source: str, target: str, max_depth: int = 4) -> list[list[str]]:"
+            },
+            {
+              "name": "create_capsule",
+              "line": 370,
+              "signature_line": "def create_capsule(self, node_id: str, relevance: float = 1.0) -> ReferenceCapsule | None:"
+            },
+            {
+              "name": "capsules_for_context",
+              "line": 387,
+              "signature_line": "def capsules_for_context(self, node_ids: list[str], max_capsules: int = 20) -> list[ReferenceCapsule]:"
+            },
+            {
+              "name": "create_gap",
+              "line": 400,
+              "signature_line": "def create_gap(self, question: str, missing_evidence: list[str] | None = None,"
+            },
+            {
+              "name": "search_gaps",
+              "line": 410,
+              "signature_line": "def search_gaps(self, query: str) -> list[ResearchGap]:"
+            },
+            {
+              "name": "create_path",
+              "line": 418,
+              "signature_line": "def create_path(self, path_type: str, nodes: list[str], description: str = \"\","
+            },
+            {
+              "name": "register_contradiction",
+              "line": 430,
+              "signature_line": "def register_contradiction(self, node_a: str, node_b: str, evidence_a: str = \"\","
+            },
+            {
+              "name": "link_temporal",
+              "line": 443,
+              "signature_line": "def link_temporal(self, node_id: str, temporal_state: str, description: str = \"\") -> None:"
+            },
+            {
+              "name": "record_outcome",
+              "line": 451,
+              "signature_line": "def record_outcome(self, method_id: str, task_type: str, success: bool,"
+            },
+            {
+              "name": "aesthetic_neighbors",
+              "line": 466,
+              "signature_line": "def aesthetic_neighbors(self, node_id: str, dimension: str = \"\") -> list[HyperNode]:"
+            },
+            {
+              "name": "multimodal_neighbors",
+              "line": 484,
+              "signature_line": "def multimodal_neighbors(self, node_id: str) -> dict[str, list[HyperNode]]:"
+            },
+            {
+              "name": "stats",
+              "line": 494,
+              "signature_line": "def stats(self) -> dict[str, Any]:"
+            },
+            {
+              "name": "node_count",
+              "line": 510,
+              "signature_line": "def node_count(self) -> int:"
+            },
+            {
+              "name": "edge_count",
+              "line": 514,
+              "signature_line": "def edge_count(self) -> int:"
+            }
+          ]
+        }
+      ],
+      "functions": [
+        {
+          "name": "_now",
+          "line": 86,
+          "signature_line": "def _now() -> str:"
+        },
+        {
+          "name": "_uuid",
+          "line": 90,
+          "signature_line": "def _uuid() -> str:"
+        }
+      ]
+    },
+    "src\\milk_ai\\method_repertoire.py": {
+      "classes": [],
+      "functions": [
+        {
+          "name": "_node",
+          "line": 395,
+          "signature_line": "def _node(node_id, label, ntype, operation, modality):"
+        },
+        {
+          "name": "_addendum_node",
+          "line": 404,
+          "signature_line": "def _addendum_node(entry):"
+        },
+        {
+          "name": "load_method_repertory",
+          "line": 422,
+          "signature_line": "def load_method_repertory(graph: SovereignHypergraph) -> dict:"
+        },
+        {
+          "name": "method_repertoire_count",
+          "line": 534,
+          "signature_line": "def method_repertoire_count() -> int:"
+        },
+        {
+          "name": "curatorial_method_nodes",
+          "line": 544,
+          "signature_line": "def curatorial_method_nodes() -> list[dict]:"
+        },
+        {
+          "name": "load_method_repertory",
+          "line": 577,
+          "signature_line": "def load_method_repertory(graph):"
+        }
+      ]
+    },
+    "src\\milk_ai\\provider_adapter.py": {
+      "classes": [
+        {
+          "name": "ProviderAdapter",
+          "line": 53,
+          "methods": [
+            {
+              "name": "available",
+              "line": 57,
+              "signature_line": "def available(self) -> bool: ..."
+            },
+            {
+              "name": "embeddings",
+              "line": 59,
+              "signature_line": "def embeddings(self, texts: list[str]) -> list[list[float]]: ..."
+            },
+            {
+              "name": "grounded_answer",
+              "line": 61,
+              "signature_line": "def grounded_answer("
+            }
+          ]
+        },
+        {
+          "name": "LocalAdapter",
+          "line": 67,
+          "methods": [
+            {
+              "name": "set_channel",
+              "line": 82,
+              "signature_line": "def set_channel(self, channel: str) -> str:"
+            },
+            {
+              "name": "available",
+              "line": 91,
+              "signature_line": "def available(self) -> bool:"
+            },
+            {
+              "name": "embeddings",
+              "line": 94,
+              "signature_line": "def embeddings(self, texts: list[str]) -> list[list[float]]:"
+            },
+            {
+              "name": "grounded_answer",
+              "line": 97,
+              "signature_line": "def grounded_answer("
+            }
+          ]
+        }
+      ],
+      "functions": [
+        {
+          "name": "_ollama_chat",
+          "line": 25,
+          "signature_line": "def _ollama_chat(prompt: str, model: str, timeout: int = 300) -> str | None:"
+        },
+        {
+          "name": "_ollama_list",
+          "line": 43,
+          "signature_line": "def _ollama_list() -> list[str]:"
+        },
+        {
+          "name": "select_provider",
+          "line": 150,
+          "signature_line": "def select_provider("
+        },
+        {
+          "name": "assert_core_sovereign",
+          "line": 160,
+          "signature_line": "def assert_core_sovereign(loaded_modules: set[str]) -> list[str]:"
+        }
+      ]
+    },
+    "src\\milk_ai\\research_context.py": {
+      "classes": [
+        {
+          "name": "ResearchTrace",
+          "line": 51,
+          "methods": [
+            {
+              "name": "__post_init__",
+              "line": 71,
+              "signature_line": "def __post_init__(self):"
+            },
+            {
+              "name": "to_dict",
+              "line": 75,
+              "signature_line": "def to_dict(self) -> dict[str, Any]:"
+            }
+          ]
+        },
+        {
+          "name": "EvidenceBundle",
+          "line": 99,
+          "methods": [
+            {
+              "name": "to_dict",
+              "line": 113,
+              "signature_line": "def to_dict(self) -> dict[str, Any]:"
+            }
+          ]
+        },
+        {
+          "name": "ResearchContextGate",
+          "line": 158,
+          "methods": [
+            {
+              "name": "__init__",
+              "line": 168,
+              "signature_line": "def __init__(self, graph: SovereignHypergraph,"
+            },
+            {
+              "name": "retrieve_candidates",
+              "line": 181,
+              "signature_line": "def retrieve_candidates(self, query: str, limit: int = 10) -> list:"
+            },
+            {
+              "name": "research",
+              "line": 186,
+              "signature_line": "def research(self, *, task_id: str, query: str, worker: str = \"\","
+            },
+            {
+              "name": "traces",
+              "line": 306,
+              "signature_line": "def traces(self) -> list[ResearchTrace]:"
+            },
+            {
+              "name": "metrics",
+              "line": 309,
+              "signature_line": "def metrics(self) -> dict[str, Any]:"
+            }
+          ]
+        }
+      ],
+      "functions": [
+        {
+          "name": "_now",
+          "line": 38,
+          "signature_line": "def _now() -> str:"
+        },
+        {
+          "name": "_uuid",
+          "line": 42,
+          "signature_line": "def _uuid(seed: str = \"\") -> str:"
+        },
+        {
+          "name": "detect_domains",
+          "line": 149,
+          "signature_line": "def detect_domains(query: str) -> list[str]:"
+        },
+        {
+          "name": "_default_retriever",
+          "line": 318,
+          "signature_line": "def _default_retriever(query: str, graph: SovereignHypergraph, limit: int) -> list[tuple[str, float]]:"
+        }
+      ]
+    },
+    "src\\milk_ai\\retrieval.py": {
+      "classes": [
+        {
+          "name": "HybridRetriever",
+          "line": 105,
+          "methods": [
+            {
+              "name": "__init__",
+              "line": 108,
+              "signature_line": "def __init__("
+            },
+            {
+              "name": "_vectorise_counts",
+              "line": 181,
+              "signature_line": "def _vectorise_counts(self, counts: Counter[str]) -> dict[str, float]:"
+            },
+            {
+              "name": "_lexical_scores",
+              "line": 189,
+              "signature_line": "def _lexical_scores(self, query: str) -> list[float]:"
+            },
+            {
+              "name": "search",
+              "line": 196,
+              "signature_line": "def search(self, query: str, limit: int = 5, visibility: set[str] | None = None) -> list[RetrievalHit]:"
+            }
+          ]
+        }
+      ],
+      "functions": [
+        {
+          "name": "_features",
+          "line": 20,
+          "signature_line": "def _features(text: str) -> list[str]:"
+        },
+        {
+          "name": "_normalise_sparse",
+          "line": 29,
+          "signature_line": "def _normalise_sparse(vector: dict[str, float]) -> dict[str, float]:"
+        },
+        {
+          "name": "_cosine",
+          "line": 34,
+          "signature_line": "def _cosine(left: list[float], right: list[float]) -> float:"
+        },
+        {
+          "name": "_normalise_scores",
+          "line": 44,
+          "signature_line": "def _normalise_scores(scores: list[float]) -> list[float]:"
+        },
+        {
+          "name": "_signature",
+          "line": 54,
+          "signature_line": "def _signature("
+        }
+      ]
+    },
+    "src\\milk_ai\\runtime_research_bridge.py": {
+      "classes": [
+        {
+          "name": "RuntimeResearchBridge",
+          "line": 78,
+          "methods": [
+            {
+              "name": "__init__",
+              "line": 83,
+              "signature_line": "def __init__("
+            },
+            {
+              "name": "_graph_retriever",
+              "line": 131,
+              "signature_line": "def _graph_retriever("
+            },
+            {
+              "name": "research",
+              "line": 231,
+              "signature_line": "def research("
+            },
+            {
+              "name": "_persist_trace",
+              "line": 278,
+              "signature_line": "def _persist_trace("
+            },
+            {
+              "name": "_context_payload",
+              "line": 357,
+              "signature_line": "def _context_payload("
+            },
+            {
+              "name": "contextualize_question",
+              "line": 506,
+              "signature_line": "def contextualize_question("
+            },
+            {
+              "name": "stats",
+              "line": 552,
+              "signature_line": "def stats(self) -> dict[str, Any]:"
+            }
+          ]
+        }
+      ],
+      "functions": [
+        {
+          "name": "_norm",
+          "line": 40,
+          "signature_line": "def _norm(value: str) -> str:"
+        },
+        {
+          "name": "_tokens",
+          "line": 51,
+          "signature_line": "def _tokens(value: str) -> list[str]:"
+        }
+      ]
+    }
+  },
+  "capabilities": {
+    "numpy": true,
+    "scipy": true,
+    "sklearn": true,
+    "networkx": true,
+    "librosa": false,
+    "soundfile": false,
+    "parselmouth": false,
+    "praatio": false,
+    "phonemizer": false,
+    "spacy": false,
+    "stanza": false,
+    "nltk": false,
+    "PIL": true,
+    "cv2": false,
+    "torch": true,
+    "transformers": true,
+    "sentence_transformers": true,
+    "whisper": false,
+    "faster_whisper": false
+  },
+  "executables": {
+    "ffmpeg": null,
+    "ffprobe": null,
+    "git": "C:\\Program Files\\Git\\cmd\\git.EXE"
+  },
+  "models": {
+    "file_count": 34,
+    "largest_40": [
+      {
+        "path": "models\\checkpoint_cl_experiment.npz",
+        "bytes": 10923716
+      },
+      {
+        "path": "models\\milk_neural.npz",
+        "bytes": 10923716
+      },
+      {
+        "path": "models\\milk_neural_candidate_torch.npz",
+        "bytes": 10923716
+      },
+      {
+        "path": "models\\backup_pre_retrain\\milk_neural.npz",
+        "bytes": 10923716
+      },
+      {
+        "path": "models\\backup_torch_baseline\\milk_neural.npz",
+        "bytes": 10923716
+      },
+      {
+        "path": "models\\checkpoints_torch\\epoch_001.npz",
+        "bytes": 10923716
+      },
+      {
+        "path": "models\\checkpoints_torch\\epoch_002.npz",
+        "bytes": 10923716
+      },
+      {
+        "path": "models\\checkpoints_torch\\epoch_003.npz",
+        "bytes": 10923716
+      },
+      {
+        "path": "models\\checkpoints_torch\\epoch_004.npz",
+        "bytes": 10923716
+      },
+      {
+        "path": "models\\checkpoints_torch\\epoch_005.npz",
+        "bytes": 10923716
+      },
+      {
+        "path": "models\\checkpoints_torch\\epoch_006.npz",
+        "bytes": 10923716
+      },
+      {
+        "path": "models\\checkpoints_torch\\epoch_007.npz",
+        "bytes": 10923716
+      },
+      {
+        "path": "models\\checkpoints_torch\\epoch_008.npz",
+        "bytes": 10923716
+      },
+      {
+        "path": "models\\checkpoints_torch\\epoch_009.npz",
+        "bytes": 10923716
+      },
+      {
+        "path": "models\\checkpoints_torch\\epoch_010.npz",
+        "bytes": 10923716
+      },
+      {
+        "path": "models\\checkpoints_torch\\epoch_011.npz",
+        "bytes": 10923716
+      },
+      {
+        "path": "models\\checkpoints_torch\\epoch_012.npz",
+        "bytes": 10923716
+      },
+      {
+        "path": "models\\checkpoints_torch\\epoch_013.npz",
+        "bytes": 10923716
+      },
+      {
+        "path": "models\\checkpoints_torch\\epoch_014.npz",
+        "bytes": 10923716
+      },
+      {
+        "path": "models\\checkpoints_torch\\epoch_015.npz",
+        "bytes": 10923716
+      },
+      {
+        "path": "models\\checkpoints_torch\\epoch_016.npz",
+        "bytes": 10923716
+      },
+      {
+        "path": "models\\checkpoints_torch\\epoch_017.npz",
+        "bytes": 10923716
+      },
+      {
+        "path": "models\\checkpoints_torch\\epoch_018.npz",
+        "bytes": 10923716
+      },
+      {
+        "path": "models\\checkpoints_torch\\epoch_019.npz",
+        "bytes": 10923716
+      },
+      {
+        "path": "models\\checkpoints_torch\\epoch_020.npz",
+        "bytes": 10923716
+      },
+      {
+        "path": "models\\snapshot_retrain_5f727f5\\milk_neural.npz",
+        "bytes": 10923716
+      },
+      {
+        "path": "models\\milk_vec.pkl",
+        "bytes": 206148
+      },
+      {
+        "path": "models\\backup_pre_retrain\\milk_vec.pkl",
+        "bytes": 206148
+      },
+      {
+        "path": "models\\backup_torch_baseline\\milk_vec.pkl",
+        "bytes": 206148
+      },
+      {
+        "path": "models\\snapshot_retrain_5f727f5\\milk_vec.pkl",
+        "bytes": 206148
+      },
+      {
+        "path": "models\\milk_hist.json",
+        "bytes": 1652
+      },
+      {
+        "path": "models\\snapshot_retrain_5f727f5\\milk_hist.json",
+        "bytes": 1390
+      },
+      {
+        "path": "models\\backup_pre_retrain\\milk_hist.json",
+        "bytes": 1227
+      },
+      {
+        "path": "models\\milk_thresholds.json",
+        "bytes": 240
+      }
+    ]
+  },
+  "critical_questions": {
+    "milk_multiaxial_reachable": true,
+    "milk_ai_engine_reachable": true,
+    "research_runtime_bridge_reachable": true,
+    "conceptual_engine_reachable": false,
+    "complexity_reachable": false,
+    "hypergraph_reachable": true,
+    "deep_relations_reachable": true
+  },
+  "next_patch_contract": {
+    "NOEMA_only": true,
+    "source_primary_immutable": true,
+    "operators_are_partial_views": true,
+    "operator_activation_by_evidence": true,
+    "unsupported_is_valid": true,
+    "no_axis_is_tribunal": true,
+    "no_depth_score": true,
+    "no_identity_inference": true,
+    "no_mental_state_diagnosis": true,
+    "no_dopamine_measurement": true,
+    "escuta_identitaria_is_MILK_Mauer": true,
+    "contradictions_preserved": true,
+    "M15_requires_human_gesture": true,
+    "learning_firewall_bypassed": false
+  }
+}

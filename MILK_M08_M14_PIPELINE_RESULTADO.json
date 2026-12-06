@@ -1,0 +1,37 @@
+{
+  "schema": "milk.m08_m14.pipeline.validation.v1",
+  "status": "M08_M14_RELATIONAL_PIPELINE_CONFIRMED",
+  "M07": true,
+  "M08": "ACTIVE",
+  "M09": "RESEARCH_REQUIRED",
+  "M10": "ACTIVE",
+  "M11": "ACTIVE",
+  "M12": "ACTIVE",
+  "M13": "CONDITIONS_OPEN",
+  "M14": "ACTIVE",
+  "M15_executed": false,
+  "dialogic_C_candidates": 8,
+  "scientific_axes_available": 31,
+  "scientific_support_in_context": 16,
+  "contracts": {
+    "no_depth_score": true,
+    "dopafania_not_claimed": true,
+    "dopamine_not_measured": true,
+    "non_equivalence": true,
+    "contradictions_preserved": true,
+    "M15_requires_human_gesture": true,
+    "automatic_learning": false
+  },
+  "architecture": {
+    "runtime_bridge": true,
+    "M07_consumed": true,
+    "hypergraph_consumed": true,
+    "research_context_consumed": true,
+    "scientific_library_consumed": true,
+    "legacy_multiaxial_modified": false,
+    "corpus_modified": false,
+    "M01_M19_modified": false,
+    "network_used": false,
+    "remote_push": false
+  }
+}

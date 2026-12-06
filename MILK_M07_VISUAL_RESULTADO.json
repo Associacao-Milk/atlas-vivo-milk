@@ -1,0 +1,27 @@
+{
+  "status": "M07_VISUAL_PERCEPTION_CONFIRMED",
+  "operators_preserved": 31,
+  "visual_axes_active": [
+    "semiotica",
+    "sensorial",
+    "multimodal"
+  ],
+  "direct_image_analysis": true,
+  "runtime_bridge": true,
+  "objective_visual_observations": [
+    "dimensions",
+    "orientation",
+    "luminance",
+    "contrast",
+    "entropy",
+    "edge_energy"
+  ],
+  "image_semantic_autoclaim": false,
+  "identity_inference": false,
+  "object_recognition_claim": false,
+  "image_only_multimodal_false_positive": false,
+  "source_modified": false,
+  "automatic_learning": false,
+  "network_used": false,
+  "M01_M19_modified": false
+}

@@ -1,0 +1,80 @@
+{
+  "ev-2fd41341fae96a5fd0dc": {
+    "nivel": "E0",
+    "fonte_id": "milk_browser:BR-20260922155843-0808bc89",
+    "fonte_uri": "",
+    "localizacao": "",
+    "excerto_hash": "b0eb217531f0812c4e12d7a5909b58513ee8567f99a242dabf52a0862137fae6",
+    "transformacao": "leitura por 5 camadas + gate de sensibilidade (milk_browser)",
+    "agente": "milk_browser",
+    "versao_agente": "v2-integrada",
+    "observado_em": "2026-09-22T15:58:43.073524+00:00",
+    "notas": "",
+    "evidence_id": "ev-2fd41341fae96a5fd0dc"
+  },
+  "ev-26fe4bc1bd558b08b892": {
+    "nivel": "E0",
+    "fonte_id": "milk_browser:BR-20260922171817-6d832228",
+    "fonte_uri": "",
+    "localizacao": "",
+    "excerto_hash": "4de13dc5dc7fb06d6156a9e2df91a53daeb0d1d8eec9b305dd1b62fea6982eb3",
+    "transformacao": "leitura por 5 camadas + gate de sensibilidade (milk_browser)",
+    "agente": "milk_browser",
+    "versao_agente": "v2-integrada",
+    "observado_em": "2026-09-22T17:18:17.460045+00:00",
+    "notas": "",
+    "evidence_id": "ev-26fe4bc1bd558b08b892"
+  },
+  "ev-b116121f17ebbd990fcb": {
+    "nivel": "E0",
+    "fonte_id": "milk_browser:BR-20260922171817-a4b1aff5",
+    "fonte_uri": "",
+    "localizacao": "",
+    "excerto_hash": "68911d640f6b9cb860ba52230fc4085433f581a089eec6de641470d06ba65a4b",
+    "transformacao": "leitura por 5 camadas + gate de sensibilidade (milk_browser)",
+    "agente": "milk_browser",
+    "versao_agente": "v2-integrada",
+    "observado_em": "2026-09-22T17:18:17.652866+00:00",
+    "notas": "",
+    "evidence_id": "ev-b116121f17ebbd990fcb"
+  },
+  "ev-9dffea893327ee336da2": {
+    "nivel": "E0",
+    "fonte_id": "milk_browser:BR-20260922171817-6eafbacf",
+    "fonte_uri": "",
+    "localizacao": "",
+    "excerto_hash": "164d53e48bd3a96a413812c39f51d414c99adb007435dfbd8813a5fd14d8c8cd",
+    "transformacao": "leitura por 5 camadas + gate de sensibilidade (milk_browser)",
+    "agente": "milk_browser",
+    "versao_agente": "v2-integrada",
+    "observado_em": "2026-09-22T17:18:17.835744+00:00",
+    "notas": "",
+    "evidence_id": "ev-9dffea893327ee336da2"
+  },
+  "ev-ab00f36e23258bc4f837": {
+    "nivel": "E0",
+    "fonte_id": "milk_browser:BR-20260922171818-53ce8300",
+    "fonte_uri": "",
+    "localizacao": "",
+    "excerto_hash": "436f46c5408935016d9a1e1a059824ff53226c5f814e17cc6a7b31dcaf0365a7",
+    "transformacao": "leitura por 5 camadas + gate de sensibilidade (milk_browser)",
+    "agente": "milk_browser",
+    "versao_agente": "v2-integrada",
+    "observado_em": "2026-09-22T17:18:18.016664+00:00",
+    "notas": "",
+    "evidence_id": "ev-ab00f36e23258bc4f837"
+  },
+  "ev-c51989519a1812364aaf": {
+    "nivel": "E0",
+    "fonte_id": "milk_browser:BR-20260922171818-56ec3f00",
+    "fonte_uri": "",
+    "localizacao": "",
+    "excerto_hash": "ce4ca9a7450eb583fa3248bd1a36bbc5e3be210f8db09406a99933a34f9624ee",
+    "transformacao": "leitura por 5 camadas + gate de sensibilidade (milk_browser)",
+    "agente": "milk_browser",
+    "versao_agente": "v2-integrada",
+    "observado_em": "2026-09-22T17:18:18.212626+00:00",
+    "notas": "",
+    "evidence_id": "ev-c51989519a1812364aaf"
+  }
+}

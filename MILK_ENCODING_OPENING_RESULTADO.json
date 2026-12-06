@@ -1,0 +1,122 @@
+{
+  "schema": "milk.encoding.opening.v2",
+  "status": "MAXIMIZATION_CONFIRMED",
+  "encoding": {
+    "cp1252_supported": true,
+    "latin1_supported": true,
+    "multi_pass_max": 3,
+    "technical_improvement_required": true,
+    "box_drawing_test": "│ └── ▼",
+    "portuguese_test": "coração",
+    "legitimate_text_preserved": true
+  },
+  "retrieval_derivative": {
+    "total_runtime_chunks": 251212,
+    "chunks_repaired_in_runtime": 66,
+    "stored_corpus_rewritten": false,
+    "source_files_rewritten": false
+  },
+  "palavra_ritual": {
+    "sha256": "8c9f7310d61e6251cc6945205688c395da036b5854e229fe21399b4e649dcd70",
+    "canonical_chunks": 171,
+    "runtime_chunks": 171,
+    "chunk_62_repair_needed": false,
+    "chunk_62_runtime_repaired": true,
+    "source_sha_unchanged": true
+  },
+  "retrieval_tests": {
+    "tested": 8,
+    "canonical_recovered": 7,
+    "details": {
+      "devolver sabor à palavra alijada pelo saber": {
+        "canonical_recovered": true,
+        "positions": [
+          1,
+          2,
+          4,
+          6
+        ]
+      },
+      "palavra dobrada pelo chão": {
+        "canonical_recovered": true,
+        "positions": [
+          1,
+          8,
+          10
+        ]
+      },
+      "superlativo do nada": {
+        "canonical_recovered": true,
+        "positions": [
+          2,
+          7
+        ]
+      },
+      "Curadoria da Sabotagem": {
+        "canonical_recovered": true,
+        "positions": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "Palavra Salivada": {
+        "canonical_recovered": true,
+        "positions": [
+          1,
+          2,
+          10
+        ]
+      },
+      "Isoglossa Ritual": {
+        "canonical_recovered": true,
+        "positions": [
+          3,
+          5,
+          10
+        ]
+      },
+      "Escuta Identitária": {
+        "canonical_recovered": true,
+        "positions": [
+          2,
+          3,
+          5,
+          8,
+          9,
+          10
+        ]
+      },
+      "Dopafania": {
+        "canonical_recovered": false,
+        "positions": []
+      }
+    }
+  },
+  "cache": {
+    "content_signature_v2": true,
+    "cache_files_before": 3,
+    "cache_files_after": 4,
+    "new_cache_files": [
+      "C:\\Users\\Utilizador\\MILK_AI_STATE_CANONICO\\retriever_cache\\retriever_e1e20710ca20a389257c78a2853680add74c7270.pkl"
+    ]
+  },
+  "architecture": {
+    "parallel_corpus_created": false,
+    "M01_M19_modified": false,
+    "learning_firewall_bypassed": false,
+    "network_used": false,
+    "remote_push": false
+  },
+  "opening_principle": {
+    "original_trace_preserved": true,
+    "retrieval_representation_repaired": true,
+    "encoding_anomaly_can_remain_provenance": true
+  }
+}

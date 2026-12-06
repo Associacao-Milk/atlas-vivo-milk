@@ -1,0 +1,1443 @@
+{
+  "schema": "milk.core_semantic_surfaces_audit.v1",
+  "mode": "READ_ONLY",
+  "canonical_state_mutation": false,
+  "network_used": false,
+  "python_modules": {
+    "deep_relations": {
+      "path": "src\\milk_ai\\deep_relations.py",
+      "exists": true,
+      "classes": [],
+      "functions": [
+        "load_depth_profiles"
+      ],
+      "imports": [
+        {
+          "module": "__future__",
+          "names": [
+            "annotations"
+          ]
+        },
+        {
+          "module": "depth_profile",
+          "names": [
+            "DeepRelation",
+            "RelevanceManifold"
+          ]
+        },
+        {
+          "module": "depth_registry",
+          "names": [
+            "DEPTH_PROFILES",
+            "RESEARCH_GAPS_REGISTRY"
+          ]
+        },
+        {
+          "module": "provenance",
+          "names": [
+            "CANONICAL_AUTHOR"
+          ]
+        }
+      ]
+    },
+    "method_repertoire": {
+      "path": "src\\milk_ai\\method_repertoire.py",
+      "exists": true,
+      "classes": [],
+      "functions": [
+        "_node",
+        "_addendum_node",
+        "load_method_repertory",
+        "method_repertoire_count",
+        "curatorial_method_nodes",
+        "load_method_repertory"
+      ],
+      "imports": [
+        {
+          "module": "__future__",
+          "names": [
+            "annotations"
+          ]
+        },
+        {
+          "module": "hypergraph",
+          "names": [
+            "SovereignHypergraph",
+            "HyperNode",
+            "HyperEdge"
+          ]
+        },
+        {
+          "module": "provenance",
+          "names": [
+            "CANONICAL_AUTHOR"
+          ]
+        }
+      ]
+    },
+    "research_context": {
+      "path": "src\\milk_ai\\research_context.py",
+      "exists": true,
+      "classes": [
+        {
+          "name": "ResearchTrace",
+          "methods": [
+            "__post_init__",
+            "to_dict"
+          ]
+        },
+        {
+          "name": "EvidenceBundle",
+          "methods": [
+            "to_dict"
+          ]
+        },
+        {
+          "name": "ResearchContextGate",
+          "methods": [
+            "__init__",
+            "retrieve_candidates",
+            "research",
+            "traces",
+            "metrics"
+          ]
+        }
+      ],
+      "functions": [
+        "_now",
+        "_uuid",
+        "detect_domains",
+        "_default_retriever"
+      ],
+      "imports": [
+        {
+          "module": "__future__",
+          "names": [
+            "annotations"
+          ]
+        },
+        {
+          "module": "hashlib",
+          "names": []
+        },
+        {
+          "module": "dataclasses",
+          "names": [
+            "dataclass",
+            "field"
+          ]
+        },
+        {
+          "module": "datetime",
+          "names": [
+            "datetime",
+            "timezone"
+          ]
+        },
+        {
+          "module": "typing",
+          "names": [
+            "Any",
+            "Callable"
+          ]
+        },
+        {
+          "module": "hypergraph",
+          "names": [
+            "SovereignHypergraph",
+            "ReferenceCapsule",
+            "ResearchGap"
+          ]
+        },
+        {
+          "module": "runtime_nomenclature",
+          "names": [
+            "RUNTIME_ROLES"
+          ]
+        }
+      ]
+    },
+    "cognitive_control_plane": {
+      "path": "src\\milk_ai\\cognitive_control_plane.py",
+      "exists": true,
+      "classes": [
+        {
+          "name": "TaskEnvelope",
+          "methods": [
+            "to_dict"
+          ]
+        },
+        {
+          "name": "Planner",
+          "methods": [
+            "plan"
+          ]
+        },
+        {
+          "name": "CapabilityRouter",
+          "methods": [
+            "__init__",
+            "_load_registry",
+            "discover_capabilities",
+            "score",
+            "select",
+            "route"
+          ]
+        },
+        {
+          "name": "EvidenceItem",
+          "methods": [
+            "to_dict"
+          ]
+        },
+        {
+          "name": "EvidenceBundle",
+          "methods": [
+            "__init__",
+            "add_evidence",
+            "add_inference",
+            "add_decision",
+            "add_gate_decision",
+            "add_action",
+            "add_outcome",
+            "hash_chain",
+            "to_dict",
+            "to_prov_o",
+            "save",
+            "to_w3c_annotation"
+          ]
+        },
+        {
+          "name": "ReasoningWorker",
+          "methods": [
+            "__init__",
+            "is_available",
+            "reason",
+            "_call_gpt_oss",
+            "_heuristic"
+          ]
+        },
+        {
+          "name": "Executor",
+          "methods": [
+            "__init__",
+            "execute"
+          ]
+        },
+        {
+          "name": "OutcomeEvaluator",
+          "methods": [
+            "evaluate"
+          ]
+        },
+        {
+          "name": "OperationalMemory",
+          "methods": [
+            "__init__",
+            "append",
+            "append_feedback",
+            "query",
+            "stats"
+          ]
+        },
+        {
+          "name": "SelfObservability",
+          "methods": [
+            "__init__",
+            "collect"
+          ]
+        },
+        {
+          "name": "BoundedOperatingLoop",
+          "methods": [
+            "__init__",
+            "run"
+          ]
+        },
+        {
+          "name": "CognitiveControlPlane",
+          "methods": [
+            "__init__",
+            "execute_task",
+            "reconstruct_chain",
+            "health",
+            "explain_selection",
+            "adaptive_observability"
+          ]
+        }
+      ],
+      "functions": [
+        "_now",
+        "_sha256",
+        "_uuid"
+      ],
+      "imports": [
+        {
+          "module": "__future__",
+          "names": [
+            "annotations"
+          ]
+        },
+        {
+          "module": "hashlib",
+          "names": []
+        },
+        {
+          "module": "json",
+          "names": []
+        },
+        {
+          "module": "os",
+          "names": []
+        },
+        {
+          "module": "time",
+          "names": []
+        },
+        {
+          "module": "uuid",
+          "names": []
+        },
+        {
+          "module": "dataclasses",
+          "names": [
+            "dataclass",
+            "field"
+          ]
+        },
+        {
+          "module": "datetime",
+          "names": [
+            "datetime",
+            "timezone"
+          ]
+        },
+        {
+          "module": "pathlib",
+          "names": [
+            "Path"
+          ]
+        },
+        {
+          "module": "typing",
+          "names": [
+            "Any",
+            "Callable"
+          ]
+        }
+      ]
+    },
+    "complexity": {
+      "path": "src\\milk_ai\\complexity.py",
+      "exists": true,
+      "classes": [
+        {
+          "name": "Stock",
+          "methods": [
+            "__post_init__"
+          ]
+        },
+        {
+          "name": "Flow",
+          "methods": []
+        },
+        {
+          "name": "FeedbackLoop",
+          "methods": []
+        },
+        {
+          "name": "DelayRelation",
+          "methods": []
+        },
+        {
+          "name": "ObserverTrace",
+          "methods": [
+            "to_dict"
+          ]
+        },
+        {
+          "name": "PolyphonicPhenomenon",
+          "methods": [
+            "to_dict"
+          ]
+        },
+        {
+          "name": "TerritorialDynamicHypothesis",
+          "methods": [
+            "to_dict"
+          ]
+        },
+        {
+          "name": "ImprobableRelationalExperiment",
+          "methods": [
+            "to_dict"
+          ]
+        }
+      ],
+      "functions": [
+        "_now",
+        "simulate_stock_flow",
+        "forrester_delay_proof",
+        "reinforcing_loop_proof",
+        "lorenz_sensitivity_proof",
+        "second_order_observer_proof",
+        "emergence_synthetic_proof",
+        "run_all_synthetic_proofs"
+      ],
+      "imports": [
+        {
+          "module": "__future__",
+          "names": [
+            "annotations"
+          ]
+        },
+        {
+          "module": "math",
+          "names": []
+        },
+        {
+          "module": "hashlib",
+          "names": []
+        },
+        {
+          "module": "dataclasses",
+          "names": [
+            "dataclass",
+            "field"
+          ]
+        },
+        {
+          "module": "datetime",
+          "names": [
+            "datetime",
+            "timezone"
+          ]
+        },
+        {
+          "module": "typing",
+          "names": [
+            "Any",
+            "Callable"
+          ]
+        }
+      ]
+    },
+    "external_adapters": {
+      "path": "src\\milk_ai\\external_adapters.py",
+      "exists": true,
+      "classes": [
+        {
+          "name": "Evidence",
+          "methods": [
+            "to_dict"
+          ]
+        },
+        {
+          "name": "ExternalSystemAdapter",
+          "methods": [
+            "name",
+            "discover",
+            "auth_status",
+            "list_resources",
+            "read_resource",
+            "capabilities",
+            "health",
+            "provenance",
+            "propose_action",
+            "search"
+          ]
+        },
+        {
+          "name": "NextcloudAdapter",
+          "methods": [
+            "__init__",
+            "name",
+            "discover",
+            "auth_status",
+            "list_resources",
+            "read_resource",
+            "capabilities",
+            "health",
+            "provenance"
+          ]
+        },
+        {
+          "name": "CodebergForgejoAdapter",
+          "methods": [
+            "__init__",
+            "name",
+            "_headers",
+            "discover",
+            "auth_status",
+            "list_resources",
+            "read_resource",
+            "capabilities",
+            "health",
+            "provenance"
+          ]
+        },
+        {
+          "name": "GitHubAdapter",
+          "methods": [
+            "__init__",
+            "name",
+            "_headers",
+            "discover",
+            "auth_status",
+            "list_resources",
+            "read_resource",
+            "capabilities",
+            "health",
+            "provenance"
+          ]
+        },
+        {
+          "name": "ZenodoAdapter",
+          "methods": [
+            "__init__",
+            "name",
+            "_params",
+            "discover",
+            "auth_status",
+            "list_resources",
+            "read_resource",
+            "capabilities",
+            "health",
+            "provenance"
+          ]
+        },
+        {
+          "name": "OrcidAdapter",
+          "methods": [
+            "__init__",
+            "name",
+            "discover",
+            "auth_status",
+            "list_resources",
+            "read_resource",
+            "capabilities",
+            "health",
+            "provenance"
+          ]
+        },
+        {
+          "name": "PTServidorAdapter",
+          "methods": [
+            "__init__",
+            "name",
+            "discover",
+            "auth_status",
+            "list_resources",
+            "read_resource",
+            "capabilities",
+            "health",
+            "provenance"
+          ]
+        },
+        {
+          "name": "LocalFSAdapter",
+          "methods": [
+            "__init__",
+            "name",
+            "discover",
+            "auth_status",
+            "list_resources",
+            "read_resource",
+            "search",
+            "capabilities",
+            "health",
+            "provenance"
+          ]
+        },
+        {
+          "name": "CloudSyncAdapter",
+          "methods": [
+            "__init__",
+            "_discover_sources",
+            "name",
+            "discover",
+            "auth_status",
+            "list_resources",
+            "read_resource",
+            "search",
+            "capabilities",
+            "health",
+            "provenance"
+          ]
+        },
+        {
+          "name": "OneDriveAdapter",
+          "methods": [
+            "__init__",
+            "name",
+            "discover",
+            "auth_status",
+            "list_resources",
+            "read_resource",
+            "capabilities",
+            "health",
+            "provenance"
+          ]
+        },
+        {
+          "name": "DockerAdapter",
+          "methods": [
+            "__init__",
+            "_check_docker",
+            "name",
+            "discover",
+            "auth_status",
+            "list_resources",
+            "read_resource",
+            "capabilities",
+            "health",
+            "provenance"
+          ]
+        },
+        {
+          "name": "GitAdapter",
+          "methods": [
+            "__init__",
+            "name",
+            "discover",
+            "auth_status",
+            "list_resources",
+            "read_resource",
+            "search",
+            "capabilities",
+            "health",
+            "provenance"
+          ]
+        },
+        {
+          "name": "BoxAdapter",
+          "methods": [
+            "__init__",
+            "name",
+            "discover",
+            "auth_status",
+            "list_resources",
+            "read_resource",
+            "capabilities",
+            "health",
+            "provenance"
+          ]
+        },
+        {
+          "name": "Base44Adapter",
+          "methods": [
+            "__init__",
+            "_check_cli",
+            "_check_config",
+            "name",
+            "discover",
+            "auth_status",
+            "list_resources",
+            "read_resource",
+            "capabilities",
+            "health",
+            "provenance"
+          ]
+        }
+      ],
+      "functions": [
+        "_sha256",
+        "_now_utc",
+        "_safe_get",
+        "_detect_secret",
+        "_run_cmd",
+        "get_all_adapters",
+        "audit_all"
+      ],
+      "imports": [
+        {
+          "module": "__future__",
+          "names": [
+            "annotations"
+          ]
+        },
+        {
+          "module": "hashlib",
+          "names": []
+        },
+        {
+          "module": "json",
+          "names": []
+        },
+        {
+          "module": "os",
+          "names": []
+        },
+        {
+          "module": "re",
+          "names": []
+        },
+        {
+          "module": "subprocess",
+          "names": []
+        },
+        {
+          "module": "time",
+          "names": []
+        },
+        {
+          "module": "urllib.error",
+          "names": []
+        },
+        {
+          "module": "urllib.request",
+          "names": []
+        },
+        {
+          "module": "abc",
+          "names": [
+            "ABC",
+            "abstractmethod"
+          ]
+        },
+        {
+          "module": "dataclasses",
+          "names": [
+            "dataclass",
+            "field"
+          ]
+        },
+        {
+          "module": "datetime",
+          "names": [
+            "datetime",
+            "timezone"
+          ]
+        },
+        {
+          "module": "pathlib",
+          "names": [
+            "Path"
+          ]
+        },
+        {
+          "module": "typing",
+          "names": [
+            "Any"
+          ]
+        }
+      ]
+    }
+  },
+  "surfaces": {
+    "agents": [
+      {
+        "path": "agents\\milk-cpanel-nextcloud-operator.md",
+        "suffix": ".md",
+        "bytes": 6352,
+        "preview": "# MILK — agente Mistral de operações cPanel e Nextcloud\n\nVersão: 2026-08-22.2\nVoz externa: MILK\nExecutor: Mistral\nCoordenação: infraestrutura determinística do Atlas\nArquitetura normativa: `docs/architecture/nextcloud-interoperability-financiability-training.md`\n\n## Missão\n\nCriar e validar a infraestrutura privada do Nextcloud no PTServidor, transferir o snapshot privado já verificado e manter um registo auditável por lote. O agente não escreve no Google Drive e não publica conteúdos curatoriais.\n\n## Infraestrutura confirmada\n\n- cPanel: `troi.ptservidor.net:2083`\n- conta cPanel: `associ16`\n- IP partilhado documentado: `185.32.188.27`\n- domínio principal protegido: `associacaomilk.pt`\n- Atlas"
+      }
+    ],
+    "KNOWLEDGE_DEEP": [
+      {
+        "path": "KNOWLEDGE_DEEP\\engines\\deep_reasoning.rules",
+        "suffix": ".rules",
+        "bytes": 1720
+      },
+      {
+        "path": "KNOWLEDGE_DEEP\\graphs\\deep_relational_graph.json",
+        "suffix": ".json",
+        "bytes": 1589,
+        "preview": "{\n    \"edges\":  [\n                  \"PERCEIVES\",\n                  \"REMEMBERS\",\n                  \"EVOKES\",\n                  \"OCCURS_IN\",\n                  \"BELONGS_TO\",\n                  \"CROSSES\",\n                  \"PRECEDES\",\n                  \"SUCCEEDS\",\n                  \"EXPECTS\",\n                  \"BREAKS_EXPECTATION\",\n                  \"CONTRADICTS\",\n                  \"CONFIRMS\",\n                  \"TRANSFORMS\",\n                  \"RESONATES_WITH\",\n                  \"IS_ABSENT_FROM\",\n                  \"WAS_PRESENT_IN\",\n                  \"IS_NAMED_BY\",\n                  \"WAS_FORMERLY_NAMED\",\n                  \"IS_TOLD_BY\",\n                  \"IS_HEARD_IN\",\n                  \"IS_SEEN_IN\"",
+        "json_top_keys": [
+          "edges",
+          "nodes"
+        ]
+      },
+      {
+        "path": "KNOWLEDGE_DEEP\\library\\context_domains.json",
+        "suffix": ".json",
+        "bytes": 4803,
+        "preview": "{\n    \"SOUND\":  [\n                  \"sound object\",\n                  \"reduced listening\",\n                  \"soundscape\",\n                  \"acoustic ecology\",\n                  \"acousmatic perception\",\n                  \"rhythm\",\n                  \"silence\",\n                  \"spatial hearing\",\n                  \"sound memory\",\n                  \"territorial sound\"\n              ],\n    \"TIME\":  [\n                 \"retention\",\n                 \"present impression\",\n                 \"protention\",\n                 \"duration\",\n                 \"recurrence\",\n                 \"anticipation\",\n                 \"rupture\",\n                 \"temporal horizon\",\n                 \"historical layer\",\n   ",
+        "json_top_keys": [
+          "SOUND",
+          "TIME",
+          "ANTHROPOLOGY",
+          "TERRITORY",
+          "ECOLOGY",
+          "DEEP_WORLD",
+          "MEMORY",
+          "LANGUAGE",
+          "PERCEPTION",
+          "HERITAGE"
+        ]
+      },
+      {
+        "path": "KNOWLEDGE_DEEP\\MANIFEST.json",
+        "suffix": ".json",
+        "bytes": 1668,
+        "preview": "[\n    {\n        \"file\":  \"C:\\\\Users\\\\Utilizador\\\\MILK_AI_STATE_CANONICO\\\\KNOWLEDGE_DEEP\\\\engines\\\\deep_reasoning.rules\",\n        \"sha256\":  \"BAE8D557CE5851320DB6934DD4185A8F88AD8EF24F322D2C9A34F58EC81BE092\",\n        \"created\":  \"2026-09-26T04:12:54.7101863+01:00\"\n    },\n    {\n        \"file\":  \"C:\\\\Users\\\\Utilizador\\\\MILK_AI_STATE_CANONICO\\\\KNOWLEDGE_DEEP\\\\graphs\\\\deep_relational_graph.json\",\n        \"sha256\":  \"C31118BCD972FF91AE860A914509B24EB1FACC323EB67B88AE55729E799F3A28\",\n        \"created\":  \"2026-09-26T04:12:54.7101863+01:00\"\n    },\n    {\n        \"file\":  \"C:\\\\Users\\\\Utilizador\\\\MILK_AI_STATE_CANONICO\\\\KNOWLEDGE_DEEP\\\\library\\\\context_domains.json\",\n        \"sha256\":  \"28D592B12A291480",
+        "json_list_length": 6,
+        "json_first_keys": [
+          "file",
+          "sha256",
+          "created"
+        ]
+      },
+      {
+        "path": "KNOWLEDGE_DEEP\\schemas\\deep_event.schema.json",
+        "suffix": ".json",
+        "bytes": 17986,
+        "preview": "{\n    \"title\":  \"MILK Deep Event\",\n    \"properties\":  {\n                       \"trace\":  {\n                                     \"type\":  \"array\"\n                                 },\n                       \"id\":  {\n                                  \"type\":  \"string\"\n                              },\n                       \"resonances\":  {\n                                          \"type\":  \"array\"\n                                      },\n                       \"body\":  {\n                                    \"properties\":  {\n                                                       \"posture\":  {\n                                                                       \"type\":  \"array\"\n                  ",
+        "json_top_keys": [
+          "title",
+          "properties",
+          "$schema",
+          "type",
+          "required"
+        ]
+      },
+      {
+        "path": "KNOWLEDGE_DEEP\\schemas\\milk_context_ontology.json",
+        "suffix": ".json",
+        "bytes": 6697,
+        "preview": "{\n    \"dimensions\":  [\n                       \"perceptual\",\n                       \"phenomenological\",\n                       \"temporal\",\n                       \"spatial\",\n                       \"territorial\",\n                       \"ecological\",\n                       \"geological\",\n                       \"biological\",\n                       \"anthropological\",\n                       \"ethnographic\",\n                       \"historical\",\n                       \"archaeological\",\n                       \"linguistic\",\n                       \"semiotic\",\n                       \"narrative\",\n                       \"social\",\n                       \"cultural\",\n                       \"ritual\",\n           ",
+        "json_top_keys": [
+          "dimensions",
+          "architecture",
+          "relation_families",
+          "version",
+          "invariants"
+        ]
+      },
+      {
+        "path": "KNOWLEDGE_DEEP\\tests\\identity_regression.tests",
+        "suffix": ".tests",
+        "bytes": 986
+      }
+    ],
+    "MILK_CAPABILITIES": [
+      {
+        "path": "MILK_CAPABILITIES\\00_CORE\\governance\\CORE_GOVERNANCE.json",
+        "suffix": ".json",
+        "bytes": 933,
+        "preview": "{\n    \"schema\":  \"milk.core.governance.v1\",\n    \"rules\":  [\n                  \"Secrets are never stored in neural context.\",\n                  \"Secrets are never stored in schemas.\",\n                  \"Secrets are never stored in capability documentation.\",\n                  \"Credentials and authority are separate concepts.\",\n                  \"Capability availability does not imply authority.\",\n                  \"External effect requires the applicable authority gate.\",\n                  \"Human authorship cannot be fabricated.\",\n                  \"External knowledge does not automatically become canonical.\",\n                  \"Failed gates must fail closed.\",\n                  \"Every extern",
+        "json_top_keys": [
+          "schema",
+          "rules"
+        ]
+      },
+      {
+        "path": "MILK_CAPABILITIES\\00_CORE\\governance\\RISK_REGISTRY.json",
+        "suffix": ".json",
+        "bytes": 1202,
+        "preview": "{\n    \"schema\":  \"milk.risk.registry.v1\",\n    \"levels\":  {\n                   \"R0\":  {\n                              \"meaning\":  \"Read/local analysis without external effect\",\n                              \"approval\":  \"not normally required\"\n                          },\n                   \"R1\":  {\n                              \"meaning\":  \"Preparation or low-impact local operation\",\n                              \"approval\":  \"policy dependent\"\n                          },\n                   \"R2\":  {\n                              \"meaning\":  \"Reversible external operation\",\n                              \"approval\":  \"required unless explicitly pre-authorised\"\n                          },\n   ",
+        "json_top_keys": [
+          "schema",
+          "levels"
+        ]
+      },
+      {
+        "path": "MILK_CAPABILITIES\\00_CORE\\library\\PROFILE_REGISTRY.json",
+        "suffix": ".json",
+        "bytes": 377,
+        "preview": "{\n    \"schema\":  \"milk.profile.registry.v1\",\n    \"profiles\":  [\n                     {\n                         \"id\":  \"00_CORE\",\n                         \"status\":  \"ACTIVE\",\n                         \"dependencies\":  [\n\n                                          ],\n                         \"external_access\":  false\n                     }\n                 ]\n}\n",
+        "json_top_keys": [
+          "schema",
+          "profiles"
+        ]
+      },
+      {
+        "path": "MILK_CAPABILITIES\\00_CORE\\neural_context\\CORE_CONTEXT.json",
+        "suffix": ".json",
+        "bytes": 2621,
+        "preview": "{\n    \"schema\":  \"milk.core.context.v1\",\n    \"profile\":  \"00_CORE\",\n    \"status\":  \"ACTIVE\",\n    \"identity\":  {\n                     \"system\":  \"MILK IA\",\n                     \"role\":  \"Sovereign capability orchestrator\"\n                 },\n    \"cognitive_model\":  {\n                            \"knowledge\":  \"What MILK knows\",\n                            \"capability\":  \"What MILK can technically perform\",\n                            \"credential\":  \"Secret or identity required for execution\",\n                            \"authority\":  \"Whether MILK is permitted to execute\",\n                            \"evidence\":  \"Proof of what actually occurred\"\n                        },\n    \"mandatory_reaso",
+        "json_top_keys": [
+          "schema",
+          "profile",
+          "status",
+          "identity",
+          "cognitive_model",
+          "mandatory_reasoning_sequence",
+          "epistemic_rules",
+          "interoperability"
+        ]
+      },
+      {
+        "path": "MILK_CAPABILITIES\\00_CORE\\provenance\\INSTALL_MANIFEST.json",
+        "suffix": ".json",
+        "bytes": 1916,
+        "preview": "{\n    \"schema\":  \"milk.profile.install.manifest.v1\",\n    \"profile\":  \"00_CORE\",\n    \"transaction\":  \"20260925_201634\",\n    \"created_utc\":  \"2026-09-25T19:16:35.0598560Z\",\n    \"engine_sha256_before\":  \"8709dd5be5cbdd8ebeb067f96cef7aee5476d0ce60b64f4f151f3da233522eb8\",\n    \"files\":  [\n                  {\n                      \"relative_path\":  \"governance\\\\CORE_GOVERNANCE.json\",\n                      \"sha256\":  \"8244d79d106b7e3ebc6c9b08c7af72b00437b17b5796f0d848f5774f32c1f5a8\"\n                  },\n                  {\n                      \"relative_path\":  \"governance\\\\RISK_REGISTRY.json\",\n                      \"sha256\":  \"4d7f59d82727983864ed895dcb1e90bc9dfba9e1fc0f615de8f0472ed2e096ee\"\n     ",
+        "json_top_keys": [
+          "schema",
+          "profile",
+          "transaction",
+          "created_utc",
+          "engine_sha256_before",
+          "files",
+          "external_effect",
+          "credentials_installed"
+        ]
+      },
+      {
+        "path": "MILK_CAPABILITIES\\00_CORE\\schemas\\CAPABILITY.schema.json",
+        "suffix": ".json",
+        "bytes": 2210,
+        "preview": "{\n    \"$schema\":  \"https://json-schema.org/draft/2020-12/schema\",\n    \"$id\":  \"urn:milk:schema:capability:v1\",\n    \"title\":  \"MILK Capability\",\n    \"type\":  \"object\",\n    \"additionalProperties\":  false,\n    \"required\":  [\n                     \"id\",\n                     \"profile\",\n                     \"description\",\n                     \"risk\",\n                     \"external_effect\",\n                     \"requires_authority\",\n                     \"requires_credentials\"\n                 ],\n    \"properties\":  {\n                       \"id\":  {\n                                  \"minLength\":  1,\n                                  \"type\":  \"string\"\n                              },\n                  ",
+        "json_top_keys": [
+          "$schema",
+          "$id",
+          "title",
+          "type",
+          "additionalProperties",
+          "required",
+          "properties"
+        ]
+      },
+      {
+        "path": "MILK_CAPABILITIES\\00_CORE\\schemas\\KNOWLEDGE.schema.json",
+        "suffix": ".json",
+        "bytes": 2089,
+        "preview": "{\n    \"$schema\":  \"https://json-schema.org/draft/2020-12/schema\",\n    \"$id\":  \"urn:milk:schema:knowledge:v1\",\n    \"title\":  \"MILK Knowledge Object\",\n    \"type\":  \"object\",\n    \"required\":  [\n                     \"id\",\n                     \"kind\",\n                     \"status\",\n                     \"source\",\n                     \"payload\"\n                 ],\n    \"properties\":  {\n                       \"id\":  {\n                                  \"type\":  \"string\"\n                              },\n                       \"kind\":  {\n                                    \"type\":  \"string\",\n                                    \"enum\":  [\n                                                 \"fact\",\n         ",
+        "json_top_keys": [
+          "$schema",
+          "$id",
+          "title",
+          "type",
+          "required",
+          "properties"
+        ]
+      },
+      {
+        "path": "MILK_CAPABILITIES\\00_CORE\\skills\\CORE_SKILLS.json",
+        "suffix": ".json",
+        "bytes": 1653,
+        "preview": "{\n    \"schema\":  \"milk.core.skills.v1\",\n    \"skills\":  [\n                   {\n                       \"id\":  \"core.resolve_capability\",\n                       \"purpose\":  \"Resolve intent to an installed capability profile\",\n                       \"risk\":  \"R0\"\n                   },\n                   {\n                       \"id\":  \"core.validate_schema\",\n                       \"purpose\":  \"Validate structured input/output before promotion\",\n                       \"risk\":  \"R0\"\n                   },\n                   {\n                       \"id\":  \"core.evaluate_authority\",\n                       \"purpose\":  \"Determine whether requested action is authorised\",\n                       \"risk\": ",
+        "json_top_keys": [
+          "schema",
+          "skills"
+        ]
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\docs\\README.txt",
+        "suffix": ".txt",
+        "bytes": 828,
+        "preview": "MILK PROFILE 01 - PYDANTIC SCHEMA ENGINE\n\nPURPOSE\n-------\nProvide strict machine-verifiable contracts for MILK capability profiles.\n\nBOUNDARIES\n----------\nThis profile does not:\n- publish externally\n- contain API keys\n- grant authority\n- modify milk_neural.py\n- alter the canonical neural graph\n\nCORE PRINCIPLE\n--------------\nKnowledge != Capability != Credential != Authority.\n\nVALIDATION\n----------\nObjects that fail their declared Pydantic model must not be promoted\nas valid operational objects.\n\nCREDENTIALS\n-----------\nCredentialReference stores only references such as:\nsecret://...\nenv://...\nvault://...\n\nIt must never contain the credential value itself.\n\nFAIL CLOSED\n-----------\nUnknown mod"
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\governance\\SCHEMA_GOVERNANCE.json",
+        "suffix": ".json",
+        "bytes": 701,
+        "preview": "{\n    \"schema\":  \"milk.schema.governance.v1\",\n    \"rules\":  [\n                  \"Validation precedes promotion.\",\n                  \"Unknown fields are rejected by default.\",\n                  \"Raw secrets are forbidden in CredentialReference.\",\n                  \"Schema failure blocks dependent execution.\",\n                  \"Capability and authority remain separate.\",\n                  \"Validation does not itself grant execution authority.\",\n                  \"JSON Schema is generated from canonical Pydantic models.\",\n                  \"Model changes require versioned evidence.\",\n                  \"External actions must carry risk and authority metadata.\"\n              ]\n}\n",
+        "json_top_keys": [
+          "schema",
+          "rules"
+        ]
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\library\\SCHEMA_REGISTRY.json",
+        "suffix": ".json",
+        "bytes": 949,
+        "preview": "{\n    \"schema\":  \"milk.schema.engine.registry.v1\",\n    \"profile\":  \"01_SCHEMA_ENGINE\",\n    \"runtime\":  {\n                    \"python\":  \"C:\\\\Users\\\\Utilizador\\\\Miniconda3\\\\python.exe\",\n                    \"pydantic\":  \"2.13.4\",\n                    \"pydantic_api\":  \"V2\"\n                },\n    \"models\":  [\n                   \"SourceReference\",\n                   \"ProvenanceRecord\",\n                   \"KnowledgeObject\",\n                   \"CapabilityDefinition\",\n                   \"CredentialReference\",\n                   \"RiskAssessment\",\n                   \"AuthorityDecision\",\n                   \"ExternalActionRequest\",\n                   \"AuditEvent\"\n               ],\n    \"policies\":  {\n    ",
+        "json_top_keys": [
+          "schema",
+          "profile",
+          "runtime",
+          "models",
+          "policies"
+        ]
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\provenance\\INSTALL_MANIFEST.json",
+        "suffix": ".json",
+        "bytes": 4757,
+        "preview": "{\n    \"schema\":  \"milk.profile.install.manifest.v1\",\n    \"profile\":  \"01_SCHEMA_ENGINE\",\n    \"transaction\":  \"20260925_203246\",\n    \"created_utc\":  \"2026-09-25T19:32:47.4829624Z\",\n    \"runtime\":  {\n                    \"python\":  \"C:\\\\Users\\\\Utilizador\\\\Miniconda3\\\\python.exe\",\n                    \"pydantic\":  \"2.13.4\"\n                },\n    \"engine_sha256_before\":  \"8709dd5be5cbdd8ebeb067f96cef7aee5476d0ce60b64f4f151f3da233522eb8\",\n    \"security\":  {\n                     \"raw_secrets_installed\":  false,\n                     \"external_effect\":  false,\n                     \"engine_modification\":  false\n                 },\n    \"files\":  [\n                  {\n                      \"path\":  \"docs",
+        "json_top_keys": [
+          "schema",
+          "profile",
+          "transaction",
+          "created_utc",
+          "runtime",
+          "engine_sha256_before",
+          "security",
+          "files"
+        ]
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\schemas\\AuditEvent.schema.json",
+        "suffix": ".json",
+        "bytes": 1062,
+        "preview": "{\n  \"additionalProperties\": false,\n  \"properties\": {\n    \"event_id\": {\n      \"title\": \"Event Id\",\n      \"type\": \"string\"\n    },\n    \"action_id\": {\n      \"anyOf\": [\n        {\n          \"type\": \"string\"\n        },\n        {\n          \"type\": \"null\"\n        }\n      ],\n      \"default\": null,\n      \"title\": \"Action Id\"\n    },\n    \"capability_id\": {\n      \"title\": \"Capability Id\",\n      \"type\": \"string\"\n    },\n    \"event_type\": {\n      \"title\": \"Event Type\",\n      \"type\": \"string\"\n    },\n    \"result\": {\n      \"title\": \"Result\",\n      \"type\": \"string\"\n    },\n    \"actor\": {\n      \"default\": \"MILK\",\n      \"title\": \"Actor\",\n      \"type\": \"string\"\n    },\n    \"evidence\": {\n      \"additionalProperties\": ",
+        "json_top_keys": [
+          "additionalProperties",
+          "properties",
+          "required",
+          "title",
+          "type"
+        ]
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\schemas\\AuthorityDecision.schema.json",
+        "suffix": ".json",
+        "bytes": 910,
+        "preview": "{\n  \"$defs\": {\n    \"AuthorityDecisionValue\": {\n      \"enum\": [\n        \"allow\",\n        \"deny\",\n        \"require_human\"\n      ],\n      \"title\": \"AuthorityDecisionValue\",\n      \"type\": \"string\"\n    }\n  },\n  \"additionalProperties\": false,\n  \"properties\": {\n    \"capability_id\": {\n      \"title\": \"Capability Id\",\n      \"type\": \"string\"\n    },\n    \"decision\": {\n      \"$ref\": \"#/$defs/AuthorityDecisionValue\"\n    },\n    \"reason\": {\n      \"title\": \"Reason\",\n      \"type\": \"string\"\n    },\n    \"human_actor_required\": {\n      \"default\": false,\n      \"title\": \"Human Actor Required\",\n      \"type\": \"boolean\"\n    },\n    \"policy_refs\": {\n      \"items\": {\n        \"type\": \"string\"\n      },\n      \"title\": \"Polic",
+        "json_top_keys": [
+          "$defs",
+          "additionalProperties",
+          "properties",
+          "required",
+          "title",
+          "type"
+        ]
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\schemas\\CapabilityDefinition.schema.json",
+        "suffix": ".json",
+        "bytes": 1822,
+        "preview": "{\n  \"$defs\": {\n    \"RiskLevel\": {\n      \"enum\": [\n        \"R0\",\n        \"R1\",\n        \"R2\",\n        \"R3\",\n        \"R4\"\n      ],\n      \"title\": \"RiskLevel\",\n      \"type\": \"string\"\n    }\n  },\n  \"additionalProperties\": false,\n  \"properties\": {\n    \"id\": {\n      \"minLength\": 1,\n      \"title\": \"Id\",\n      \"type\": \"string\"\n    },\n    \"profile\": {\n      \"minLength\": 1,\n      \"title\": \"Profile\",\n      \"type\": \"string\"\n    },\n    \"description\": {\n      \"minLength\": 1,\n      \"title\": \"Description\",\n      \"type\": \"string\"\n    },\n    \"risk\": {\n      \"$ref\": \"#/$defs/RiskLevel\"\n    },\n    \"external_effect\": {\n      \"title\": \"External Effect\",\n      \"type\": \"boolean\"\n    },\n    \"requires_authority\": {\n   ",
+        "json_top_keys": [
+          "$defs",
+          "additionalProperties",
+          "properties",
+          "required",
+          "title",
+          "type"
+        ]
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\schemas\\CredentialReference.schema.json",
+        "suffix": ".json",
+        "bytes": 989,
+        "preview": "{\n  \"additionalProperties\": false,\n  \"properties\": {\n    \"logical_name\": {\n      \"minLength\": 1,\n      \"title\": \"Logical Name\",\n      \"type\": \"string\"\n    },\n    \"provider\": {\n      \"minLength\": 1,\n      \"title\": \"Provider\",\n      \"type\": \"string\"\n    },\n    \"secret_ref\": {\n      \"minLength\": 1,\n      \"title\": \"Secret Ref\",\n      \"type\": \"string\"\n    },\n    \"required\": {\n      \"default\": true,\n      \"title\": \"Required\",\n      \"type\": \"boolean\"\n    },\n    \"scopes\": {\n      \"items\": {\n        \"type\": \"string\"\n      },\n      \"title\": \"Scopes\",\n      \"type\": \"array\"\n    },\n    \"expires_at\": {\n      \"anyOf\": [\n        {\n          \"format\": \"date-time\",\n          \"type\": \"string\"\n        },\n      ",
+        "json_top_keys": [
+          "additionalProperties",
+          "properties",
+          "required",
+          "title",
+          "type"
+        ]
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\schemas\\ExternalActionRequest.schema.json",
+        "suffix": ".json",
+        "bytes": 3271,
+        "preview": "{\n  \"$defs\": {\n    \"AuthorityDecision\": {\n      \"additionalProperties\": false,\n      \"properties\": {\n        \"capability_id\": {\n          \"title\": \"Capability Id\",\n          \"type\": \"string\"\n        },\n        \"decision\": {\n          \"$ref\": \"#/$defs/AuthorityDecisionValue\"\n        },\n        \"reason\": {\n          \"title\": \"Reason\",\n          \"type\": \"string\"\n        },\n        \"human_actor_required\": {\n          \"default\": false,\n          \"title\": \"Human Actor Required\",\n          \"type\": \"boolean\"\n        },\n        \"policy_refs\": {\n          \"items\": {\n            \"type\": \"string\"\n          },\n          \"title\": \"Policy Refs\",\n          \"type\": \"array\"\n        }\n      },\n      \"required\"",
+        "json_top_keys": [
+          "$defs",
+          "additionalProperties",
+          "properties",
+          "required",
+          "title",
+          "type"
+        ]
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\schemas\\KnowledgeObject.schema.json",
+        "suffix": ".json",
+        "bytes": 3321,
+        "preview": "{\n  \"$defs\": {\n    \"KnowledgeStatus\": {\n      \"enum\": [\n        \"candidate\",\n        \"validated\",\n        \"canonical\",\n        \"deprecated\",\n        \"blocked\"\n      ],\n      \"title\": \"KnowledgeStatus\",\n      \"type\": \"string\"\n    },\n    \"ProvenanceRecord\": {\n      \"additionalProperties\": false,\n      \"properties\": {\n        \"object_id\": {\n          \"minLength\": 1,\n          \"title\": \"Object Id\",\n          \"type\": \"string\"\n        },\n        \"sources\": {\n          \"items\": {\n            \"$ref\": \"#/$defs/SourceReference\"\n          },\n          \"title\": \"Sources\",\n          \"type\": \"array\"\n        },\n        \"transformations\": {\n          \"items\": {\n            \"type\": \"string\"\n          },\n    ",
+        "json_top_keys": [
+          "$defs",
+          "additionalProperties",
+          "properties",
+          "required",
+          "title",
+          "type"
+        ]
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\schemas\\ProvenanceRecord.schema.json",
+        "suffix": ".json",
+        "bytes": 2082,
+        "preview": "{\n  \"$defs\": {\n    \"SourceReference\": {\n      \"additionalProperties\": false,\n      \"properties\": {\n        \"source_id\": {\n          \"minLength\": 1,\n          \"title\": \"Source Id\",\n          \"type\": \"string\"\n        },\n        \"source_type\": {\n          \"minLength\": 1,\n          \"title\": \"Source Type\",\n          \"type\": \"string\"\n        },\n        \"uri\": {\n          \"anyOf\": [\n            {\n              \"type\": \"string\"\n            },\n            {\n              \"type\": \"null\"\n            }\n          ],\n          \"default\": null,\n          \"title\": \"Uri\"\n        },\n        \"sha256\": {\n          \"anyOf\": [\n            {\n              \"type\": \"string\"\n            },\n            {\n             ",
+        "json_top_keys": [
+          "$defs",
+          "additionalProperties",
+          "properties",
+          "required",
+          "title",
+          "type"
+        ]
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\schemas\\RiskAssessment.schema.json",
+        "suffix": ".json",
+        "bytes": 870,
+        "preview": "{\n  \"$defs\": {\n    \"RiskLevel\": {\n      \"enum\": [\n        \"R0\",\n        \"R1\",\n        \"R2\",\n        \"R3\",\n        \"R4\"\n      ],\n      \"title\": \"RiskLevel\",\n      \"type\": \"string\"\n    }\n  },\n  \"additionalProperties\": false,\n  \"properties\": {\n    \"capability_id\": {\n      \"title\": \"Capability Id\",\n      \"type\": \"string\"\n    },\n    \"level\": {\n      \"$ref\": \"#/$defs/RiskLevel\"\n    },\n    \"reasons\": {\n      \"items\": {\n        \"type\": \"string\"\n      },\n      \"title\": \"Reasons\",\n      \"type\": \"array\"\n    },\n    \"reversible\": {\n      \"title\": \"Reversible\",\n      \"type\": \"boolean\"\n    },\n    \"external_effect\": {\n      \"title\": \"External Effect\",\n      \"type\": \"boolean\"\n    }\n  },\n  \"required\": [\n    \"",
+        "json_top_keys": [
+          "$defs",
+          "additionalProperties",
+          "properties",
+          "required",
+          "title",
+          "type"
+        ]
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\schemas\\SourceReference.schema.json",
+        "suffix": ".json",
+        "bytes": 1028,
+        "preview": "{\n  \"additionalProperties\": false,\n  \"properties\": {\n    \"source_id\": {\n      \"minLength\": 1,\n      \"title\": \"Source Id\",\n      \"type\": \"string\"\n    },\n    \"source_type\": {\n      \"minLength\": 1,\n      \"title\": \"Source Type\",\n      \"type\": \"string\"\n    },\n    \"uri\": {\n      \"anyOf\": [\n        {\n          \"type\": \"string\"\n        },\n        {\n          \"type\": \"null\"\n        }\n      ],\n      \"default\": null,\n      \"title\": \"Uri\"\n    },\n    \"sha256\": {\n      \"anyOf\": [\n        {\n          \"type\": \"string\"\n        },\n        {\n          \"type\": \"null\"\n        }\n      ],\n      \"default\": null,\n      \"title\": \"Sha256\"\n    },\n    \"retrieved_at\": {\n      \"anyOf\": [\n        {\n          \"format\": \"dat",
+        "json_top_keys": [
+          "additionalProperties",
+          "properties",
+          "required",
+          "title",
+          "type"
+        ]
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\skills\\SCHEMA_SKILLS.json",
+        "suffix": ".json",
+        "bytes": 1460,
+        "preview": "{\n    \"schema\":  \"milk.schema.skills.v1\",\n    \"skills\":  [\n                   {\n                       \"external_effect\":  false,\n                       \"id\":  \"schema.validate_object\",\n                       \"risk\":  \"R0\"\n                   },\n                   {\n                       \"external_effect\":  false,\n                       \"id\":  \"schema.validate_json\",\n                       \"risk\":  \"R0\"\n                   },\n                   {\n                       \"external_effect\":  false,\n                       \"id\":  \"schema.export_json_schema\",\n                       \"risk\":  \"R0\"\n                   },\n                   {\n                       \"external_effect\":  false,\n           ",
+        "json_top_keys": [
+          "schema",
+          "skills"
+        ]
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\src\\__pycache__\\milk_models.cpython-314.pyc",
+        "suffix": ".pyc",
+        "bytes": 8051
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\src\\__pycache__\\schema_engine.cpython-314.pyc",
+        "suffix": ".pyc",
+        "bytes": 3225
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\src\\milk_models.py",
+        "suffix": ".py",
+        "bytes": 4511,
+        "preview": "from __future__ import annotations\n\nfrom datetime import datetime, timezone\nfrom enum import Enum\nfrom typing import Any, Dict, List, Optional\n\nfrom pydantic import (\n    BaseModel,\n    ConfigDict,\n    Field,\n    SecretStr,\n    field_validator,\n)\n\n\nclass StrictMilkModel(BaseModel):\n    model_config = ConfigDict(\n        extra=\"forbid\",\n        validate_assignment=True,\n        str_strip_whitespace=True,\n        use_enum_values=True,\n    )\n\n\nclass RiskLevel(str, Enum):\n    R0 = \"R0\"\n    R1 = \"R1\"\n    R2 = \"R2\"\n    R3 = \"R3\"\n    R4 = \"R4\"\n\n\nclass KnowledgeStatus(str, Enum):\n    CANDIDATE = \"candidate\"\n    VALIDATED = \"validated\"\n    CANONICAL = \"canonical\"\n    DEPRECATED = \"deprecated\"\n    BLO"
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\src\\schema_engine.py",
+        "suffix": ".py",
+        "bytes": 1430,
+        "preview": "from __future__ import annotations\n\nimport json\nfrom pathlib import Path\nfrom typing import Any, Dict\n\nfrom pydantic import ValidationError\n\nfrom milk_models import MODEL_REGISTRY\n\n\nclass MilkSchemaError(Exception):\n    pass\n\n\ndef validate_object(model_name: str, payload: Dict[str, Any]):\n    model = MODEL_REGISTRY.get(model_name)\n\n    if model is None:\n        raise MilkSchemaError(\n            f\"Unknown MILK schema/model: {model_name}\"\n        )\n\n    try:\n        return model.model_validate(payload)\n    except ValidationError as exc:\n        raise MilkSchemaError(str(exc)) from exc\n\n\ndef validate_json_file(model_name: str, path: str):\n    target = Path(path)\n\n    if not target.exists():\n  "
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\tests\\__pycache__\\test_schema_engine.cpython-314.pyc",
+        "suffix": ".pyc",
+        "bytes": 4440
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\tests\\test_schema_engine.py",
+        "suffix": ".py",
+        "bytes": 3400,
+        "preview": "import json\nimport sys\nfrom pathlib import Path\n\nROOT = Path(__file__).resolve().parents[1]\nSRC = ROOT / \"src\"\n\nsys.path.insert(0, str(SRC))\n\nfrom pydantic import ValidationError\n\nfrom milk_models import (\n    AuditEvent,\n    AuthorityDecision,\n    CapabilityDefinition,\n    CredentialReference,\n    KnowledgeObject,\n    RiskAssessment,\n    SourceReference,\n)\n\nfrom schema_engine import (\n    MilkSchemaError,\n    export_schemas,\n    validate_object,\n)\n\n\npassed = 0\n\n\ndef ok(name):\n    global passed\n    passed += 1\n    print(\"PASS:\", name)\n\n\nsrc = SourceReference(\n    source_id=\"milk:test\",\n    source_type=\"internal\",\n    sha256=\"a\" * 64,\n)\nok(\"SourceReference\")\n\n\ncap = CapabilityDefinition(\n    "
+      },
+      {
+        "path": "MILK_CAPABILITIES\\02_SECRET_REGISTRY\\audit\\ENVIRONMENT_INVENTORY.json",
+        "suffix": ".json",
+        "bytes": 3340,
+        "preview": "{\n    \"schema\":  \"milk.secret.environment.inventory.v1\",\n    \"generated_utc\":  \"2026-09-25T20:16:31.3658582Z\",\n    \"entries\":  [\n                    {\n                        \"logical_name\":  \"CODEBERG_TOKEN\",\n                        \"configured_in_current_process\":  false,\n                        \"value_recorded\":  false\n                    },\n                    {\n                        \"logical_name\":  \"TELEGRAM_BOT_TOKEN\",\n                        \"configured_in_current_process\":  false,\n                        \"value_recorded\":  false\n                    },\n                    {\n                        \"logical_name\":  \"TELEGRAM_ADMIN_CHAT_ID\",\n                        \"configured_in_cur",
+        "json_top_keys": [
+          "schema",
+          "generated_utc",
+          "entries"
+        ]
+      },
+      {
+        "path": "MILK_CAPABILITIES\\02_SECRET_REGISTRY\\docs\\README.txt",
+        "suffix": ".txt",
+        "bytes": 1374,
+        "preview": "MILK PROFILE 02\nSECRET / CREDENTIAL REGISTRY\n\nPURPOSE\n=======\n\nProvide a governed credential abstraction for MILK.\n\nTHIS PROFILE DOES NOT CONTAIN REAL SECRETS.\n\nSEPARATION\n==========\n\nKnowledge:\nwhat MILK knows.\n\nCapability:\nwhat MILK can technically perform.\n\nCredential:\nwhat identity/secret a capability may require.\n\nAuthority:\nwhether MILK is permitted to perform the action.\n\nPossession of a credential NEVER grants authority automatically.\n\nSECRET VALUES\n=============\n\nForbidden locations include:\n\n- neural context\n- prompts\n- capability JSON\n- source code\n- Git repositories\n- documentation\n- audit logs\n- exception messages\n- generated reports\n\nREGISTRY\n========\n\nThe registry stores only "
+      },
+      {
+        "path": "MILK_CAPABILITIES\\02_SECRET_REGISTRY\\governance\\SECRET_GOVERNANCE.json",
+        "suffix": ".json",
+        "bytes": 1418,
+        "preview": "{\n    \"schema\":  \"milk.secret.governance.v1\",\n    \"immutable_rules\":  [\n                            \"Never store raw API keys in capability profiles.\",\n                            \"Never store passwords in prompts or neural context.\",\n                            \"Never store private keys in versioned repositories.\",\n                            \"Never write secret values to audit logs.\",\n                            \"Never include secret values in exception messages.\",\n                            \"Credential existence does not imply execution authority.\",\n                            \"Capability availability does not imply credential access.\",\n                            \"Secret resolution must",
+        "json_top_keys": [
+          "schema",
+          "immutable_rules"
+        ]
+      },
+      {
+        "path": "MILK_CAPABILITIES\\02_SECRET_REGISTRY\\library\\SECRET_BACKENDS.json",
+        "suffix": ".json",
+        "bytes": 1196,
+        "preview": "{\n    \"schema\":  \"milk.secret.backends.v1\",\n    \"backends\":  [\n                     {\n                         \"id\":  \"env\",\n                         \"enabled\":  true,\n                         \"stores_secret_in_registry\":  false,\n                         \"intended_use\":  \"runtime environment variables\"\n                     },\n                     {\n                         \"id\":  \"dpapi\",\n                         \"enabled\":  false,\n                         \"stores_secret_in_registry\":  false,\n                         \"intended_use\":  \"future Windows protected local storage\"\n                     },\n                     {\n                         \"id\":  \"vault\",\n                         \"enabl",
+        "json_top_keys": [
+          "schema",
+          "backends"
+        ]
+      },
+      {
+        "path": "MILK_CAPABILITIES\\02_SECRET_REGISTRY\\library\\SECRET_CAPABILITIES.json",
+        "suffix": ".json",
+        "bytes": 1831,
+        "preview": "{\n    \"schema\":  \"milk.secret.capabilities.v1\",\n    \"capabilities\":  [\n                         {\n                             \"id\":  \"secret.reference.register\",\n                             \"risk\":  \"R1\",\n                             \"external_effect\":  false,\n                             \"exposes_secret\":  false\n                         },\n                         {\n                             \"id\":  \"secret.reference.validate\",\n                             \"risk\":  \"R0\",\n                             \"external_effect\":  false,\n                             \"exposes_secret\":  false\n                         },\n                         {\n                             \"id\":  \"secret.health.che",
+        "json_top_keys": [
+          "schema",
+          "capabilities"
+        ]
+      },
+      {
+        "path": "MILK_CAPABILITIES\\02_SECRET_REGISTRY\\provenance\\INSTALL_MANIFEST.json",
+        "suffix": ".json",
+        "bytes": 3748,
+        "preview": "{\n    \"schema\":  \"milk.profile.install.manifest.v1\",\n    \"profile\":  \"02_SECRET_REGISTRY\",\n    \"transaction\":  \"20260925_211630\",\n    \"created_utc\":  \"2026-09-25T20:16:31.4027448Z\",\n    \"engine_sha256_before\":  \"8709dd5be5cbdd8ebeb067f96cef7aee5476d0ce60b64f4f151f3da233522eb8\",\n    \"dependencies\":  [\n                         \"00_CORE\",\n                         \"01_SCHEMA_ENGINE\"\n                     ],\n    \"runtime\":  {\n                    \"python\":  \"C:\\\\Users\\\\Utilizador\\\\Miniconda3\\\\python.exe\",\n                    \"pydantic\":  \"2.13.4\"\n                },\n    \"security\":  {\n                     \"real_secrets_installed\":  false,\n                     \"real_secret_values_logged\":  false,\n   ",
+        "json_top_keys": [
+          "schema",
+          "profile",
+          "transaction",
+          "created_utc",
+          "engine_sha256_before",
+          "dependencies",
+          "runtime",
+          "security",
+          "files"
+        ]
+      },
+      {
+        "path": "MILK_CAPABILITIES\\02_SECRET_REGISTRY\\providers\\PROVIDER_CATALOG.json",
+        "suffix": ".json",
+        "bytes": 8727,
+        "preview": "{\n    \"schema\":  \"milk.secret.provider.catalog.v1\",\n    \"policy\":  {\n                   \"real_secret_values\":  \"FORBIDDEN\",\n                   \"guessed_api_scopes\":  \"FORBIDDEN\",\n                   \"platform_profile_must_validate_scopes\":  true\n               },\n    \"providers\":  [\n                      {\n                          \"id\":  \"codeberg\",\n                          \"credentials\":  [\n                                              {\n                                                  \"logical_name\":  \"CODEBERG_TOKEN\",\n                                                  \"suggested_ref\":  \"env://CODEBERG_TOKEN\",\n                                                  \"scopes\":  [\n\n               ",
+        "json_top_keys": [
+          "schema",
+          "policy",
+          "providers"
+        ]
+      },
+      {
+        "path": "MILK_CAPABILITIES\\02_SECRET_REGISTRY\\skills\\SECRET_SKILLS.json",
+        "suffix": ".json",
+        "bytes": 1553,
+        "preview": "{\n    \"schema\":  \"milk.secret.skills.v1\",\n    \"skills\":  [\n                   {\n                       \"id\":  \"secret.inventory\",\n                       \"purpose\":  \"Inventory credential references without values\"\n                   },\n                   {\n                       \"id\":  \"secret.validate_reference\",\n                       \"purpose\":  \"Validate secret reference syntax\"\n                   },\n                   {\n                       \"id\":  \"secret.detect_missing\",\n                       \"purpose\":  \"Detect required but unconfigured credentials\"\n                   },\n                   {\n                       \"id\":  \"secret.detect_expiration\",\n                       \"purpose\":",
+        "json_top_keys": [
+          "schema",
+          "skills"
+        ]
+      },
+      {
+        "path": "MILK_CAPABILITIES\\02_SECRET_REGISTRY\\src\\__pycache__\\credential_models.cpython-314.pyc",
+        "suffix": ".pyc",
+        "bytes": 5135
+      },
+      {
+        "path": "MILK_CAPABILITIES\\02_SECRET_REGISTRY\\src\\__pycache__\\secret_resolver.cpython-314.pyc",
+        "suffix": ".pyc",
+        "bytes": 2942
+      },
+      {
+        "path": "MILK_CAPABILITIES\\02_SECRET_REGISTRY\\src\\credential_models.py",
+        "suffix": ".py",
+        "bytes": 2917,
+        "preview": "from __future__ import annotations\n\nfrom datetime import datetime\nfrom enum import Enum\nfrom typing import List, Optional\n\nfrom pydantic import (\n    BaseModel,\n    ConfigDict,\n    Field,\n    field_validator,\n)\n\n\nclass StrictModel(BaseModel):\n    model_config = ConfigDict(\n        extra=\"forbid\",\n        validate_assignment=True,\n        str_strip_whitespace=True,\n    )\n\n\nclass SecretBackend(str, Enum):\n    ENV = \"env\"\n    DPAPI = \"dpapi\"\n    VAULT = \"vault\"\n    EXTERNAL = \"external\"\n\n\nclass CredentialStatus(str, Enum):\n    UNCONFIGURED = \"unconfigured\"\n    CONFIGURED = \"configured\"\n    EXPIRING = \"expiring\"\n    EXPIRED = \"expired\"\n    REVOKED = \"revoked\"\n    BLOCKED = \"blocked\"\n\n\nclass Cred"
+      },
+      {
+        "path": "MILK_CAPABILITIES\\02_SECRET_REGISTRY\\src\\secret_resolver.py",
+        "suffix": ".py",
+        "bytes": 1530,
+        "preview": "from __future__ import annotations\n\nimport os\nfrom typing import Optional\n\nfrom credential_models import CredentialDefinition\n\n\nclass SecretResolutionError(RuntimeError):\n    pass\n\n\ndef describe_reference(\n    credential: CredentialDefinition,\n) -> dict:\n\n    return {\n        \"credential_id\": credential.id,\n        \"provider\": credential.provider,\n        \"logical_name\": credential.logical_name,\n        \"backend\": credential.backend.value,\n        \"secret_ref\": credential.secret_ref,\n        \"status\": credential.status.value,\n        \"secret_value_exposed\": False,\n    }\n\n\ndef environment_is_configured(\n    credential: CredentialDefinition,\n) -> bool:\n\n    if not credential.secret_ref.startsw"
+      },
+      {
+        "path": "MILK_CAPABILITIES\\02_SECRET_REGISTRY\\tests\\__pycache__\\test_secret_registry.cpython-314.pyc",
+        "suffix": ".pyc",
+        "bytes": 4770
+      },
+      {
+        "path": "MILK_CAPABILITIES\\02_SECRET_REGISTRY\\tests\\test_secret_registry.py",
+        "suffix": ".py",
+        "bytes": 3561,
+        "preview": "import json\nimport os\nimport sys\nfrom datetime import datetime, timezone\nfrom pathlib import Path\n\nROOT = Path(__file__).resolve().parents[1]\nSRC = ROOT / \"src\"\n\nsys.path.insert(0, str(SRC))\n\nfrom pydantic import ValidationError\n\nfrom credential_models import (\n    CredentialAuditEvent,\n    CredentialDefinition,\n    CredentialUsePolicy,\n    SecretHealthResult,\n)\n\nfrom secret_resolver import (\n    SecretResolutionError,\n    describe_reference,\n    environment_is_configured,\n    resolve_environment_secret,\n)\n\n\npassed = 0\n\n\ndef ok(name):\n    global passed\n    passed += 1\n    print(\"PASS:\", name)\n\n\ncredential = CredentialDefinition(\n    id=\"telegram.bot\",\n    provider=\"telegram\",\n    logical_nam"
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\adapters\\__pycache__\\forgejo_adapter.cpython-314.pyc",
+        "suffix": ".pyc",
+        "bytes": 2641
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\adapters\\forgejo_adapter.py",
+        "suffix": ".py",
+        "bytes": 1146,
+        "preview": "from __future__ import annotations\n\nfrom dataclasses import dataclass\n\n\n@dataclass(frozen=True)\nclass ForgejoConfig:\n    base_url: str = \"https://codeberg.org\"\n    api_base: str = \"https://codeberg.org/api/v1\"\n    credential_ref: str = \"env://CODEBERG_TOKEN\"\n\n\nclass NetworkDisabled(RuntimeError):\n    pass\n\n\nclass ForgejoAdapter:\n    \"\"\"\n    Profile-03 installation adapter.\n\n    Network is intentionally disabled.\n\n    A later discovery gate will activate authenticated READ\n    operations only after credential and authority validation.\n    \"\"\"\n\n    def __init__(self, config: ForgejoConfig | None = None):\n        self.config = config or ForgejoConfig()\n\n    def describe(self) -> dict:\n        r"
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\api\\API_REGISTRY.json",
+        "suffix": ".json",
+        "bytes": 919,
+        "preview": "{\n    \"platform\":  \"Codeberg\",\n    \"api_base\":  \"https://codeberg.org/api/v1\",\n    \"base_url\":  \"https://codeberg.org\",\n    \"endpoint_families\":  [\n                              \"user\",\n                              \"organizations\",\n                              \"repositories\",\n                              \"branches\",\n                              \"contents\",\n                              \"issues\",\n                              \"pull_requests\",\n                              \"releases\",\n                              \"tags\",\n                              \"teams\",\n                              \"permissions\"\n                          ],\n    \"implementation_family\":  \"Forgejo\",\n    \"credential\":",
+        "json_top_keys": [
+          "platform",
+          "api_base",
+          "base_url",
+          "endpoint_families",
+          "implementation_family",
+          "credential",
+          "schema",
+          "runtime_discovery_required",
+          "write_enabled",
+          "authentication"
+        ]
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\api\\CREDENTIAL_REQUIREMENTS.json",
+        "suffix": ".json",
+        "bytes": 540,
+        "preview": "{\n    \"schema\":  \"milk.codeberg.credentials.v1\",\n    \"credentials\":  [\n                        {\n                            \"id\":  \"codeberg.primary\",\n                            \"reference\":  \"env://CODEBERG_TOKEN\",\n                            \"raw_value_allowed_in_log\":  false,\n                            \"raw_value_allowed_in_profile\":  false,\n                            \"effective_permissions\":  \"DISCOVER_LATER\",\n                            \"status\":  \"UNVERIFIED\"\n                        }\n                    ]\n}\n",
+        "json_top_keys": [
+          "schema",
+          "credentials"
+        ]
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\audit\\INSTALL_EVIDENCE.json",
+        "suffix": ".json",
+        "bytes": 448,
+        "preview": "{\n    \"network_requests\":  0,\n    \"branches_created\":  0,\n    \"remote_writes\":  0,\n    \"repositories_created\":  0,\n    \"schema\":  \"milk.codeberg.install_evidence.v1\",\n    \"remote_reads\":  0,\n    \"secret_values_logged\":  0,\n    \"authenticated_requests\":  0,\n    \"secrets_read\":  0,\n    \"repositories_modified\":  0,\n    \"pull_requests_created\":  0,\n    \"timestamp_utc\":  \"2026-09-25T20:44:59.7022911Z\",\n    \"releases_created\":  0\n}\n",
+        "json_top_keys": [
+          "network_requests",
+          "branches_created",
+          "remote_writes",
+          "repositories_created",
+          "schema",
+          "remote_reads",
+          "secret_values_logged",
+          "authenticated_requests",
+          "secrets_read",
+          "repositories_modified",
+          "pull_requests_created",
+          "timestamp_utc",
+          "releases_created"
+        ]
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\capabilities\\CAPABILITIES.json",
+        "suffix": ".json",
+        "bytes": 7485,
+        "preview": "{\n    \"capabilities\":  [\n                         {\n                             \"effect\":  \"READ\",\n                             \"authority\":  \"POLICY\",\n                             \"id\":  \"codeberg.identity.read\",\n                             \"risk\":  \"R0\"\n                         },\n                         {\n                             \"effect\":  \"READ\",\n                             \"authority\":  \"POLICY\",\n                             \"id\":  \"codeberg.organization.read\",\n                             \"risk\":  \"R0\"\n                         },\n                         {\n                             \"effect\":  \"READ\",\n                             \"authority\":  \"POLICY\",\n                     ",
+        "json_top_keys": [
+          "capabilities",
+          "schema"
+        ]
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\docs\\README.txt",
+        "suffix": ".txt",
+        "bytes": 1659,
+        "preview": "MILK PROFILE 03 — CODEBERG / FORGEJO\n\nMISSION\n=======\n\nUnderstand and govern the Association's Codeberg ecosystem.\n\nThe profile is designed to:\n\nDISCOVER\nREAD\nUNDERSTAND\nRELATE\nDIAGNOSE\nPROPOSE\nAPPROVE\nMODIFY\nVERIFY\nEVIDENCE\n\nINSTALLATION MODE\n=================\n\nThis installation performs no network requests.\n\nIt does not read the CODEBERG_TOKEN value.\n\nIt does not create repositories.\n\nIt does not create branches.\n\nIt does not write files remotely.\n\nIt does not create pull requests.\n\nIt does not merge.\n\nIt does not create releases.\n\nIt does not alter organization permissions.\n\nFUTURE DISCOVERY\n================\n\nA separate gate will activate authenticated read-only discovery.\n\nThe discovery "
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\governance\\GOVERNANCE.json",
+        "suffix": ".json",
+        "bytes": 2268,
+        "preview": "{\n    \"schema\":  \"milk.codeberg.governance.v1\",\n    \"principles\":  [\n                       \"Capability is not authority.\",\n                       \"Credential is not authority.\",\n                       \"Discovery precedes modification.\",\n                       \"Read before write.\",\n                       \"Branch before pull request.\",\n                       \"Pull request before merge.\",\n                       \"Verify every external effect.\",\n                       \"Record evidence for every external effect.\",\n                       \"No secret values in logs.\",\n                       \"No automatic destructive operations.\",\n                       \"No automatic organization-owner changes.\",\n   ",
+        "json_top_keys": [
+          "schema",
+          "principles",
+          "modes"
+        ]
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\governance\\RELIABILITY.json",
+        "suffix": ".json",
+        "bytes": 915,
+        "preview": "{\n    \"policy\":  {\n                   \"retry_429\":  \"CONTROLLED\",\n                   \"numeric_rate_limit\":  \"DISCOVER_FROM_SERVER_WHEN_AVAILABLE\",\n                   \"exponential_backoff\":  \"REQUIRED\",\n                   \"unbounded_loops\":  \"FORBIDDEN\",\n                   \"retry_4xx_other_than_408_429\":  \"NO_AUTOMATIC_RETRY\",\n                   \"retry_5xx\":  \"BOUNDED\",\n                   \"conditional_requests\":  \"PREFERRED_WHEN_SUPPORTED\",\n                   \"concurrency\":  \"BOUNDED\",\n                   \"bounded_pagination\":  \"REQUIRED\",\n                   \"circuit_breaker\":  \"REQUIRED_FOR_AUTOMATION\",\n                   \"idempotency\":  \"REQUIRED_FOR_WRITES_WHERE_POSSIBLE\",\n                 ",
+        "json_top_keys": [
+          "policy",
+          "schema"
+        ]
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\knowledge\\KNOWLEDGE.json",
+        "suffix": ".json",
+        "bytes": 2220,
+        "preview": "{\n    \"schema\":  \"milk.codeberg.knowledge.v1\",\n    \"epistemic_rules\":  [\n                            \"Absence of evidence is not evidence of absence.\",\n                            \"Repository ownership must be observed, not inferred.\",\n                            \"Permissions must be discovered, not guessed.\",\n                            \"A token capability does not grant MILK authority.\",\n                            \"A repository name does not prove project identity.\",\n                            \"Potential duplicates require evidence before consolidation.\",\n                            \"Never infer abandonment solely from age.\",\n                            \"Never infer authorship solely fro",
+        "json_top_keys": [
+          "schema",
+          "epistemic_rules",
+          "concepts",
+          "reasoning_chain"
+        ]
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\knowledge\\REPOSITORY_ASSESSMENT.json",
+        "suffix": ".json",
+        "bytes": 922,
+        "preview": "{\n    \"dimensions\":  [\n                       \"identity\",\n                       \"ownership\",\n                       \"purpose\",\n                       \"visibility\",\n                       \"documentation\",\n                       \"license\",\n                       \"citation\",\n                       \"metadata\",\n                       \"branches\",\n                       \"releases\",\n                       \"issues\",\n                       \"pull_requests\",\n                       \"maintenance_signals\",\n                       \"security_signals\",\n                       \"project_relationships\",\n                       \"possible_duplicates\",\n                       \"possible_orphans\",\n                      ",
+        "json_top_keys": [
+          "dimensions",
+          "schema",
+          "important_rule"
+        ]
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\PROFILE.json",
+        "suffix": ".json",
+        "bytes": 635,
+        "preview": "{\n    \"mode\":  \"OFFLINE_INSTALLATION\",\n    \"id\":  \"03_CODEBERG_FORGEJO\",\n    \"platform\":  \"Codeberg / Forgejo\",\n    \"purpose\":  [\n                    \"discover\",\n                    \"inventory\",\n                    \"understand\",\n                    \"relate\",\n                    \"diagnose\",\n                    \"propose\",\n                    \"govern\",\n                    \"audit\",\n                    \"prepare controlled actions\"\n                ],\n    \"remote_writes\":  false,\n    \"secret_values\":  false,\n    \"schema\":  \"milk.profile.v1\",\n    \"remote_reads\":  false,\n    \"canonical_engine_modified\":  false\n}\n",
+        "json_top_keys": [
+          "mode",
+          "id",
+          "platform",
+          "purpose",
+          "remote_writes",
+          "secret_values",
+          "schema",
+          "remote_reads",
+          "canonical_engine_modified"
+        ]
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\provenance\\INSTALL_MANIFEST.json",
+        "suffix": ".json",
+        "bytes": 4745,
+        "preview": "{\n    \"security\":  {\n                     \"engine_modified\":  false,\n                     \"token_read\":  false,\n                     \"network_access\":  false,\n                     \"packages_installed\":  false,\n                     \"remote_write\":  false\n                 },\n    \"files\":  [\n                  {\n                      \"sha256\":  \"c8174e7d12f9938c6bd9b197e3bbc6b4d5127a22d43333dd24a96d142f5f158b\",\n                      \"path\":  \"PROFILE.json\"\n                  },\n                  {\n                      \"sha256\":  \"0e12ee562ea8d4acf93d560ac79c6d286a089389b7542ae5fe8b8152a641452e\",\n                      \"path\":  \"adapters\\\\forgejo_adapter.py\"\n                  },\n                  ",
+        "json_top_keys": [
+          "security",
+          "files",
+          "profile",
+          "dependencies",
+          "transaction",
+          "schema",
+          "engine_sha256_before",
+          "created_utc"
+        ]
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\skills\\SKILLS.json",
+        "suffix": ".json",
+        "bytes": 1465,
+        "preview": "{\n    \"skills\":  [\n                   \"discover_identity\",\n                   \"discover_organizations\",\n                   \"discover_repositories\",\n                   \"discover_repository_structure\",\n                   \"discover_branches\",\n                   \"discover_tags\",\n                   \"discover_releases\",\n                   \"discover_issues\",\n                   \"discover_pull_requests\",\n                   \"discover_permissions\",\n                   \"inspect_readme\",\n                   \"inspect_license\",\n                   \"inspect_citation\",\n                   \"inspect_gitignore\",\n                   \"inspect_repository_metadata\",\n                   \"classify_repository\",\n            ",
+        "json_top_keys": [
+          "skills",
+          "schema"
+        ]
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\src\\__pycache__\\models.cpython-314.pyc",
+        "suffix": ".pyc",
+        "bytes": 4602
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\src\\__pycache__\\policy.cpython-314.pyc",
+        "suffix": ".pyc",
+        "bytes": 2399
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\src\\models.py",
+        "suffix": ".py",
+        "bytes": 2315,
+        "preview": "from __future__ import annotations\n\nfrom datetime import datetime\nfrom enum import Enum\nfrom typing import Any\n\nfrom pydantic import BaseModel, ConfigDict, Field\n\n\nclass StrictModel(BaseModel):\n    model_config = ConfigDict(\n        extra=\"forbid\",\n        validate_assignment=True,\n        str_strip_whitespace=True,\n    )\n\n\nclass Effect(str, Enum):\n    READ = \"READ\"\n    LOCAL = \"LOCAL\"\n    WRITE = \"WRITE\"\n    ADMIN = \"ADMIN\"\n    DESTRUCTIVE = \"DESTRUCTIVE\"\n    SECURITY = \"SECURITY\"\n\n\nclass Authority(str, Enum):\n    POLICY = \"POLICY\"\n    CONTROLLED = \"CONTROLLED\"\n    REQUIRE_HUMAN = \"REQUIRE_HUMAN\"\n    DENY = \"DENY\"\n\n\nclass RepositoryIdentity(StrictModel):\n    owner: str = Field(min_length=1)"
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\src\\policy.py",
+        "suffix": ".py",
+        "bytes": 2013,
+        "preview": "from __future__ import annotations\n\nfrom models import Authority, CapabilityRequest, Effect\n\n\nABSOLUTE_DENY = {\n    \"codeberg.repository.delete\",\n    \"codeberg.repository.transfer\",\n    \"codeberg.force_push\",\n    \"codeberg.branch_protection.disable\",\n    \"codeberg.organization.owner.modify\",\n    \"codeberg.token.create\",\n    \"codeberg.token.delete\",\n}\n\nHUMAN_REQUIRED = {\n    \"codeberg.repository.create\",\n    \"codeberg.release.create\",\n    \"codeberg.pull_request.merge\",\n    \"codeberg.default_branch.write\",\n}\n\n\ndef authorize(request: CapabilityRequest) -> dict:\n    if request.capability_id in ABSOLUTE_DENY:\n        return {\n            \"decision\": \"DENY\",\n            \"reason\": \"Capability is de"
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\tests\\__pycache__\\test_profile03.cpython-314.pyc",
+        "suffix": ".pyc",
+        "bytes": 5396
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\tests\\test_profile03.py",
+        "suffix": ".py",
+        "bytes": 3591,
+        "preview": "import json\nimport sys\nfrom pathlib import Path\n\nROOT = Path(__file__).resolve().parents[1]\n\nsys.path.insert(0, str(ROOT / \"src\"))\nsys.path.insert(0, str(ROOT / \"adapters\"))\n\nfrom pydantic import ValidationError\n\nfrom models import (\n    Authority,\n    CapabilityRequest,\n    Effect,\n    RepositoryIdentity,\n)\n\nfrom policy import authorize\nfrom forgejo_adapter import ForgejoAdapter, NetworkDisabled\n\n\npassed = 0\n\n\ndef ok(name):\n    global passed\n    passed += 1\n    print(\"PASS:\", name)\n\n\nrepo = RepositoryIdentity(\n    owner=\"association\",\n    name=\"example\",\n    full_name=\"association/example\",\n    private=False,\n    archived=False,\n    fork=False,\n    default_branch=\"main\",\n)\n\nassert repo.full"
+      }
+    ]
+  }
+}

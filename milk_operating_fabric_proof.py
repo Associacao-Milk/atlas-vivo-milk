@@ -6,7 +6,7 @@ A. MILK query using local + external evidence
 B. Real reads from each authenticable source
 C. Zenodo authenticated safe operation (or public read if no token)
 D. Atlas analysis: gap -> evidence -> correction -> Action Gate -> receipt
-E. Health checks: 8766, 8009, active adapters
+E. Health checks: 8766, 11434, active adapters
 F. Tests for adapters/gap engine/action gate
 """
 from __future__ import annotations
@@ -261,7 +261,7 @@ def main():
     import urllib.request
     health = {}
     for url, name in [("http://127.0.0.1:8766/api/fabric/status", "fabric:8766"),
-                      ("http://127.0.0.1:8009/health", "gpt_oss:8009")]:
+                      ("http://127.0.0.1:11434/api/tags", "ollama:11434")]:
         try:
             req = urllib.request.Request(url)
             with urllib.request.urlopen(req, timeout=5) as resp:

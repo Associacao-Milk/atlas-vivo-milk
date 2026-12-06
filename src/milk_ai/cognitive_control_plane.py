@@ -4,10 +4,11 @@ Pipeline: TaskEnvelope -> Planner -> Router -> Retrieval/Adapters ->
 EvidenceBundle -> Reasoning Worker -> SovereignActionGate -> Executor ->
 OutcomeEvaluator -> OperationalMemory.
 
-Local-first, vendor-independent. GPT-OSS is a worker, never the orchestrator.
+Local-first, vendor-independent. Models execute reasoning within the control plane.
 No learning alters source documents. Operational memory is separate from corpus.
 """
 from __future__ import annotations
+from milk_ai.sovereign_transport_guard_v1 import guarded_urlopen
 
 import hashlib
 import json
@@ -18,6 +19,8 @@ from dataclasses import dataclass, field
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Callable
+
+from .model_routing import RIGOR_MODEL, is_retired_model
 
 # ---------------------------------------------------------------------------
 # Paths and helpers
@@ -142,10 +145,18 @@ class CapabilityRouter:
         # Local AI services
         local_ai = self._registry.get("local_ai", {})
         for name, info in local_ai.items():
-            if isinstance(info, dict) and info.get("online"):
+            if not isinstance(info, dict):
+                continue
+            if is_retired_model(name) or is_retired_model(str(info.get("model", ""))):
+                continue
+            if name == "ollama" and "models" in info:
+                models = info["models"]
+                if not isinstance(models, list) or RIGOR_MODEL not in models:
+                    continue
+            if info.get("online"):
                 caps.append({
                     "id": f"local_ai:{name}",
-                    "type": "reasoning" if name in ("gpt_oss", "ollama") else "embedding",
+                    "type": "reasoning" if name in ("mistral", "ollama") else "embedding",
                     "endpoint": info.get("endpoint", ""),
                     "online": True,
                     "sovereignty": 1.0,  # local
@@ -427,75 +438,80 @@ class EvidenceBundle:
         from .annotation import AnnotationRelationalEngine
         engine = AnnotationRelationalEngine()
         anno = engine.from_evidence_bundle(self.to_dict(), target_chunk, motivation)
-        return anno.to_w3c()
+        return anno.to_w3c(strict=True)
 
 
 # ---------------------------------------------------------------------------
-# Reasoning Worker — calls GPT-OSS or falls back to heuristic
+# Reasoning Worker
 # ---------------------------------------------------------------------------
 
 class ReasoningWorker:
-    """Calls local GPT-OSS or falls back to heuristic synthesis."""
-
-    ENDPOINT = "http://127.0.0.1:8009"
-
-    def __init__(self, endpoint: str | None = None):
-        self.endpoint = endpoint or self.ENDPOINT
+    """Synthesizes evidence via local Mistral with a heuristic fallback."""
 
     def is_available(self) -> bool:
+        from .provider_adapter import _ollama_list
+
+        return RIGOR_MODEL in _ollama_list()
+
+    def reason(self, query: str, evidence_texts: list[str],
+               *, expression_state: str | None = None) -> dict:
+        """Synthesize evidence, or retain an explicitly declared silent expression."""
+        if expression_state not in (None, "SILENCE"):
+            raise ValueError("Unsupported explicit expression state")
+        if expression_state == "SILENCE":
+            from .provider_adapter import LocalAdapter
+            contexts = [{"chunk_id": "worker-source:" + _sha256(text), "text": text}
+                        for text in evidence_texts if isinstance(text, str)]
+            result = LocalAdapter().grounded_answer(
+                query, contexts, expression_state="SILENCE")
+            return {**result, "output": result["text"],
+                    "method": "legitimate_silence_expression",
+                    "worker_role": "reasoning_worker",
+                    "epistemic_status": "EXPRESSION_NOT_PROPOSITION",
+                    "model_version": "not_applicable"}
+        return self._reason_locally(query, evidence_texts)
+
+    def _reason_locally(self, query: str, evidence_texts: list[str]) -> dict:
+        contexts = [
+            {"chunk_id": "worker-source:" + _sha256(text), "text": text}
+            for text in evidence_texts if isinstance(text, str) and text
+        ]
+        evidence = "\n".join(item["text"] for item in contexts)
+        error = "ollama_unavailable" if evidence.strip() else "no_evidence"
         try:
-            import urllib.request
-            req = urllib.request.Request(f"{self.endpoint}/health")
-            with urllib.request.urlopen(req, timeout=5) as resp:
-                return resp.getcode() == 200
-        except Exception:
-            return False
-
-    def reason(self, query: str, evidence_texts: list[str]) -> dict:
-        """Synthesize evidence into a response. Uses GPT-OSS if available."""
-        evidence_summary = "\n".join(e[:500] for e in evidence_texts[:5])
-        if self.is_available():
-            try:
-                return self._call_gpt_oss(query, evidence_summary)
-            except Exception as e:
-                return self._heuristic(query, evidence_summary, error=str(e))
-        return self._heuristic(query, evidence_summary)
-
-    def _call_gpt_oss(self, query: str, evidence: str) -> dict:
-        import urllib.request
-        prompt = f"Query: {query}\n\nEvidence:\n{evidence}\n\nSynthesize a brief answer."
-        body = json.dumps({
-            "model": "gpt-oss-20b",
-            "messages": [{"role": "user", "content": prompt}],
-            "max_tokens": 64,
-        }).encode("utf-8")
-        req = urllib.request.Request(
-            f"{self.endpoint}/v1/chat/completions",
-            data=body,
-            headers={"Content-Type": "application/json"},
-        )
-        with urllib.request.urlopen(req, timeout=10) as resp:
-            data = json.loads(resp.read())
-            output = data.get("choices", [{}])[0].get("message", {}).get("content", "")
-        return {
-            "model": "gpt-oss-20b",
-            "model_version": "local",
-            "output": output,
-            "method": "gpt_oss_api",
-            "worker_role": "reasoning_worker",
-        }
+            from .provider_adapter import LocalAdapter
+            provider = LocalAdapter()
+            provider.set_channel("dominio_milk")
+            native = provider.grounded_answer(query, contexts)
+            if str(native.get("model", "")).startswith("ollama/"):
+                return {
+                    "model": native["model"], "model_version": "local",
+                    "output": native["text"], "method": "ollama_local",
+                    "worker_role": "reasoning_worker",
+                    "source_records": contexts, "citations": native.get("citations", []),
+                    "source_preservation": "FULL_INPUT_RECORDS_RETAINED",
+                    "epistemic_status": "GENERATED_CANDIDATE_NOT_VERIFIED",
+                    "requires_semantic_review": True, "publication_authorized": False,
+                }
+        except Exception as exc:
+            error = error + ";native_provider:" + type(exc).__name__
+        result = self._heuristic(query, evidence, error=error)
+        result.update(source_records=contexts,
+                      epistemic_status="DETERMINISTIC_FALLBACK_NOT_MODEL_INFERENCE",
+                      requires_semantic_review=True, publication_authorized=False)
+        return result
 
     def _heuristic(self, query: str, evidence: str, error: str = "") -> dict:
         output = f"Heuristic synthesis for '{query[:60]}': based on {len(evidence)} chars of evidence."
         if error:
-            output += f" (GPT-OSS fallback: {error})"
+            output += f" (Local reasoning fallback: {error})"
         return {
             "model": "heuristic",
             "model_version": "local-v1",
             "output": output,
             "method": "heuristic_fallback",
             "worker_role": "reasoning_worker",
-            "fallback_reason": error or "gpt_oss_unavailable",
+            "fallback_reason": error or "ollama_unavailable",
         }
 
 
@@ -651,11 +667,11 @@ class SelfObservability:
 
         # Services
         services = {}
-        for port, name in [(8009, "gpt_oss"), (8766, "fabric"), (11434, "ollama")]:
+        for port, name, path in [(8766, "fabric", "/health"), (11434, "ollama", "/api/tags")]:
             try:
                 import urllib.request
-                req = urllib.request.Request(f"http://127.0.0.1:{port}/health")
-                with urllib.request.urlopen(req, timeout=3) as resp:
+                req = urllib.request.Request(f"http://127.0.0.1:{port}{path}")
+                with guarded_urlopen(req, timeout=3) as resp:
                     services[name] = {"healthy": True, "status": resp.getcode()}
             except Exception:
                 services[name] = {"healthy": False}
@@ -875,9 +891,12 @@ class BoundedOperatingLoop:
 # ---------------------------------------------------------------------------
 
 class CognitiveControlPlane:
-    """The main orchestrator. GPT-OSS is a worker, never the orchestrator."""
+    """The main orchestrator for retrieval, reasoning and governed execution."""
 
-    def __init__(self, op_mem_dir: Path | None = None, adaptive_engine=None):
+    def __init__(self, op_mem_dir: Path | None = None, adaptive_engine=None,
+                 *, retriever=None, corpus_dir: Path | None = None):
+        self.retriever = retriever
+        self.corpus_dir = Path(corpus_dir) if corpus_dir is not None else _ROOT / "corpus"
         self.planner = Planner()
         # Adaptive learning engine (create if not provided). When an isolated
         # op_mem_dir is given (tests/simulation), the policy MUST be isolated
@@ -910,8 +929,41 @@ class CognitiveControlPlane:
             self.gate = None
         self.executor = Executor(self.gate) if self.gate else None
 
-    def execute_task(self, query: str, intent: str = "retrieve_and_decide") -> dict:
-        """Execute a full task through the cognitive control plane."""
+    def _retrieve_evidence(self, query: str, limit: int):
+        """Reuse a supplied native retriever, or build it from existing corpus.
+
+        No corpus constructor, ingestion or index-cache writes on this path.
+        Empty/unavailable corpus produces no evidence, never a synthetic source.
+        """
+        if self.retriever is None:
+            documents = self.corpus_dir / "documents"
+            if not documents.is_dir():
+                return []
+            for part in [documents, *documents.parents]:
+                if part.is_symlink() or (hasattr(part, "is_junction") and part.is_junction()):
+                    raise ValueError("Linked corpus path rejected")
+            for path in documents.glob("*.json"):
+                if path.is_symlink() or not path.is_file():
+                    raise ValueError("Non-regular corpus document rejected")
+            from .ingest import CorpusStore
+            from .retrieval import HybridRetriever
+            # Read through the existing native derivative logic without mkdir.
+            store = CorpusStore.__new__(CorpusStore)
+            store.root = self.corpus_dir
+            store.documents_dir = documents
+            self.retriever = HybridRetriever(store.chunks(), cache_dir=None)
+        return self.retriever.search(query, limit=limit)
+
+    def execute_task(self, query: str, intent: str = "retrieve_and_decide",
+                     *, expression_state: str | None = None) -> dict:
+        """Execute a task or preserve an explicit silent actuation."""
+        if expression_state not in (None, "SILENCE"):
+            raise ValueError("Unsupported explicit expression state")
+        if expression_state == "SILENCE":
+            result = self.worker.reason(query, [], expression_state="SILENCE")
+            return {"status": "expression_preserved", "expression": result,
+                    "execution_log": [], "publication_authorized": False,
+                    "automatic_learning": False, "automatic_execution": False}
         task = TaskEnvelope(query=query, intent=intent)
         task.status = "planning"
         self.op_mem.append("task", task.to_dict())
@@ -934,17 +986,30 @@ class CognitiveControlPlane:
             cap_id = cap.get("id", "none")
 
             if step_action == "retrieve":
-                # Use local corpus retrieval (simulated — would call retrieval pipeline)
-                bundle.add_evidence(
-                    source="retrieval:corpus",
-                    source_uri="local:corpus",
-                    content=f"Retrieved for: {query[:200]}",
-                    retrieval_method="candidate_canonical",
-                    reranking="bge-reranker-v2-m3",
-                    metadata={"strategy": "A_TFIDF_BGE_RRF"},
-                )
-                execution_log.append({"step": step["step"], "action": step_action,
-                                      "capability": cap_id, "result": "evidence_added"})
+                try:
+                    hits = self._retrieve_evidence(
+                        query, task.constraints.get("max_retrieval_results", 10))
+                    for hit in hits:
+                        bundle.add_evidence(
+                            source="retrieval:corpus",
+                            source_uri="local:chunk:" + hit.chunk_id,
+                            content=hit.text, content_hash=_sha256(hit.text),
+                            retrieval_method="native_hybrid_retriever",
+                            metadata={**hit.metadata, "source_id": hit.source_id,
+                                      "chunk_id": hit.chunk_id,
+                                      "retrieval_score": hit.score,
+                                      "lexical_score": hit.lexical_score,
+                                      "semantic_score": hit.semantic_score,
+                                      "score_is_not_truth_or_human_value": True})
+                    execution_log.append({"step": step["step"], "action": step_action,
+                                          "capability": cap_id, "result": "retrieval_completed",
+                                          "retrieved_count": len(hits),
+                                          "knowledge_state": "RETRIEVED_NOT_VERIFIED" if hits else "UNKNOWN"})
+                except Exception as exc:
+                    execution_log.append({"step": step["step"], "action": step_action,
+                                          "capability": cap_id, "result": "retrieval_failed",
+                                          "error_type": type(exc).__name__, "retrieved_count": 0,
+                                          "knowledge_state": "UNREADABLE_OR_UNAVAILABLE"})
 
             elif step_action == "gather_external":
                 # Use adapters for external evidence
@@ -977,7 +1042,7 @@ class CognitiveControlPlane:
                                       "capability": cap_id, "result": "external_evidence"})
 
             elif step_action == "reason":
-                # Use reasoning worker (GPT-OSS or heuristic)
+                # Use reasoning worker (Mistral via Ollama or heuristic fallback)
                 evidence_texts = [i.content for i in bundle.items]
                 result = self.worker.reason(query, evidence_texts)
                 bundle.add_inference(
@@ -990,15 +1055,19 @@ class CognitiveControlPlane:
             elif step_action == "decide":
                 # Make decision
                 bundle.add_decision(
-                    decision="evidence_based_answer",
-                    rationale=f"Based on {len(bundle.items)} evidence items and {len(bundle.inferences)} inferences",
+                    decision="candidate_answer_for_review" if bundle.items else "continue_investigation",
+                    rationale=f"Observed {len(bundle.items)} source items and {len(bundle.inferences)} candidate inferences; no automatic truth certification",
                 )
                 execution_log.append({"step": step["step"], "action": step_action,
                                       "result": "decision_made"})
 
             elif step_action == "gate":
                 # Pass through Sovereign Action Gate (reversible/dry-safe)
-                if self.executor:
+                if not bundle.items:
+                    execution_log.append({"step": step["step"], "action": step_action,
+                                          "result": "no_source_evidence_for_staging",
+                                          "investigation_remains_open": True})
+                elif self.executor:
                     receipt = self.executor.execute("stage_derived", bundle,
                                                     target=f"task:{task.task_id}")
                     execution_log.append({"step": step["step"], "action": step_action,

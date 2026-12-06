@@ -44,21 +44,94 @@ def effective_suffix(path: Path) -> str:
     return path.suffix.lower()
 
 
+# MILK_ENCODING_OPENING_V2
+_MOJIBAKE_WEIGHTS = {
+    "\ufffd": 20,
+    "ï¿½": 16,
+    "â€”": 12,
+    "â€“": 12,
+    "â€™": 10,
+    "â€œ": 10,
+    "â€": 8,
+    "â”": 12,
+    "â–": 12,
+    "â†": 10,
+    "â‰": 10,
+    "âˆ": 10,
+    "â€¢": 10,
+    "Ã": 2,
+    "Â": 2,
+}
+_MOJIBAKE_MARKERS = tuple(dict.fromkeys(token[0] for token in _MOJIBAKE_WEIGHTS))
+
+
 def _quality(text: str) -> int:
-    return sum(text.count(token) for token in ("Ã", "Â", "â€", "�"))
+    """Heurística técnica de mojibake; não é classificação semântica."""
+    if not any(marker in text for marker in _MOJIBAKE_MARKERS):
+        return 0
+
+    return sum(
+        weight * text.count(token)
+        for token, weight in _MOJIBAKE_WEIGHTS.items()
+    )
 
 
 def repair_mojibake(text: str) -> tuple[str, bool]:
-    original_quality = _quality(text)
-    if not original_quality:
-        return unicodedata.normalize("NFC", text), False
-    try:
-        candidate = text.encode("latin-1").decode("utf-8")
-    except (UnicodeEncodeError, UnicodeDecodeError):
-        return unicodedata.normalize("NFC", text), False
-    if _quality(candidate) < original_quality:
-        return unicodedata.normalize("NFC", candidate), True
-    return unicodedata.normalize("NFC", text), False
+    """
+    Corrige apenas quando uma transformação reduz objetivamente
+    sinais técnicos de mojibake.
+
+    Pode atravessar até três camadas de codificação.
+    A fonte original em disco nunca é modificada aqui.
+    """
+    if text.isascii():
+        return text, False
+
+    current = unicodedata.normalize("NFC", text)
+    changed = False
+
+    for _ in range(3):
+
+        before_quality = _quality(current)
+
+        if before_quality == 0:
+            break
+
+        best = current
+        best_quality = before_quality
+
+        for encoding in ("cp1252", "latin-1"):
+
+            try:
+                candidate = (
+                    current
+                    .encode(encoding)
+                    .decode("utf-8")
+                )
+            except (
+                UnicodeEncodeError,
+                UnicodeDecodeError,
+            ):
+                continue
+
+            candidate = unicodedata.normalize(
+                "NFC",
+                candidate,
+            )
+
+            quality = _quality(candidate)
+
+            if quality < best_quality:
+                best = candidate
+                best_quality = quality
+
+        if best == current:
+            break
+
+        current = best
+        changed = True
+
+    return current, changed
 
 
 def _read_text(path: Path) -> tuple[str, list[str]]:
@@ -479,7 +552,42 @@ class CorpusStore:
         return {"source_id": source_id, "updated": sorted(changes), "audit": log_entry}
 
     def documents(self) -> list[dict[str, Any]]:
-        return [json.loads(path.read_text(encoding="utf-8")) for path in sorted(self.documents_dir.glob("*.json"))]
+        return list(self._iter_documents())
+
+    def _iter_documents(self):
+        for path in sorted(self.documents_dir.glob("*.json")):
+            yield json.loads(path.read_text(encoding="utf-8"))
 
     def chunks(self) -> list[dict[str, Any]]:
-        return [chunk for document in self.documents() for chunk in document.get("chunks", [])]
+        # MILK_RETRIEVAL_DERIVATIVE_ENCODING_V1
+        #
+        # Documento armazenado e fonte original permanecem intocados.
+        # Apenas a representação entregue ao retrieval é reparada.
+        result: list[dict[str, Any]] = []
+
+        for document in self._iter_documents():
+            for stored_chunk in document.get("chunks", []):
+                chunk = dict(stored_chunk)
+
+                raw_text = str(chunk.get("text", ""))
+                repaired_text, changed = repair_mojibake(raw_text)
+
+                if changed:
+                    chunk["text"] = repaired_text
+
+                    metadata = dict(
+                        chunk.get("metadata", {})
+                    )
+
+                    metadata.update({
+                        "indexed_text_repaired": True,
+                        "encoding_repair_scope": "retrieval_derivative_only",
+                        "source_preserved_unchanged": True,
+                        "encoding_anomaly_retained_as_provenance": True,
+                    })
+
+                    chunk["metadata"] = metadata
+
+                result.append(chunk)
+
+        return result

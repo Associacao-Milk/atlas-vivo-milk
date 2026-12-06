@@ -1,0 +1,43 @@
+{
+  "status": "MULTIMODAL_EVENT_FUSION_CONFIRMED",
+  "operators_M07": 31,
+  "sources_preserved": [
+    "audio",
+    "image",
+    "text"
+  ],
+  "cross_modal_relations": 12,
+  "source_pairs": [
+    [
+      "audio",
+      "image"
+    ],
+    [
+      "audio",
+      "text"
+    ],
+    [
+      "image",
+      "text"
+    ]
+  ],
+  "M08": "ACTIVE",
+  "M12": "ACTIVE",
+  "M13": "CONDITIONS_OPEN",
+  "M14": "ACTIVE",
+  "negative_control": {
+    "status": "PERCEPTION_ONLY_NO_CONTEXT_ANCHOR",
+    "cross_relations": 0,
+    "deep_pipeline": false
+  },
+  "guards": {
+    "sources_remain_distinct": true,
+    "source_modified": false,
+    "cross_modal_non_equivalence": true,
+    "dopafania_auto_claim": false,
+    "dopamine_measurement": false,
+    "M15_auto": false,
+    "automatic_learning": false
+  },
+  "network_used": false
+}

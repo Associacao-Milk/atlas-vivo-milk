@@ -564,3 +564,27 @@ def curatorial_method_nodes() -> list[dict]:
             d.update(extra)
             out.append(d)
     return out
+
+
+# ============================================================
+# MILK_PALAVRA_RITUAL_OPENING_BRIDGE_V1
+# Extensao aditiva: reusa SovereignHypergraph existente.
+# Nao substitui repertorio, M01-M19, corpus, retrieval ou proveniencia.
+# ============================================================
+
+_milk_base_load_method_repertory_palavra_ritual = load_method_repertory
+
+def load_method_repertory(graph):
+    result = _milk_base_load_method_repertory_palavra_ritual(graph)
+    from .palavra_ritual_expansion import load_palavra_ritual_expansion
+    expansion = load_palavra_ritual_expansion(graph)
+    if result is None:
+        result = {}
+    elif not isinstance(result, dict):
+        result = {"base_result": result}
+    else:
+        result = dict(result)
+    result["palavra_ritual_opening"] = expansion
+    return result
+
+# /MILK_PALAVRA_RITUAL_OPENING_BRIDGE_V1

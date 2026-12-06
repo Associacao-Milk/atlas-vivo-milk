@@ -211,6 +211,10 @@ class TaskEnvelope(StrictModel):
         self.action = ActionLevel(self.action)
         if not isinstance(self.source_ids, list) or any(not isinstance(value, str) for value in self.source_ids):
             raise ValidationError("source_ids deve ser uma lista de texto")
+        if self.target is not None and not isinstance(self.target, str):
+            raise ValidationError("target deve ser texto ou null")
+        if type(self.requires_external_write) is not bool:
+            raise ValidationError("requires_external_write deve ser booleano JSON")
         if not isinstance(self.payload, dict):
             raise ValidationError("payload deve ser um objecto")
         if self.requires_external_write and self.action == ActionLevel.READ:

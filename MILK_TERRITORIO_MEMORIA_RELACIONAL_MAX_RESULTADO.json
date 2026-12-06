@@ -1,0 +1,77 @@
+{
+  "status": "TERRITORIAL_RELATIONAL_MEMORY_MAX_CONFIRMED",
+  "field_ledger_entries": 83,
+  "field_provenance_entries": 56599,
+  "hypergraph": {
+    "nodes_registered": 6442,
+    "edges_registered": 8008,
+    "canonical_graph_found": true
+  },
+  "memory": {
+    "restricted_contact_records": 4145,
+    "hypertext_records": 4145,
+    "field_provenance_entries": 56599,
+    "corpus_bridge_documents": 308,
+    "field_ledger_entries": 83
+  },
+  "operationalized_fields": {
+    "festas": {
+      "organizer_type": 623,
+      "organizer_contact": 643,
+      "responsibles": 223,
+      "festival_website": 134,
+      "festival_facebook": 3,
+      "festival_instagram": 3,
+      "source_site": 417,
+      "origin": 677,
+      "public_email": 71,
+      "invitation": 677,
+      "question_invitation": 223,
+      "junta_site_in_festival": 139,
+      "junta_facebook_in_festival": 193,
+      "contact_state": 677
+    },
+    "juntas": {
+      "email": 3248,
+      "phone": 2940,
+      "address": 3248,
+      "locality": 3248,
+      "postal_code": 3248,
+      "NIF": 3248,
+      "president": 3248,
+      "official_site": 38,
+      "facebook": 52,
+      "instagram": 10,
+      "associated_festivals": 258
+    },
+    "camaras": {
+      "email": 220,
+      "phone": 0,
+      "site": 0,
+      "events_page": 0
+    }
+  },
+  "corpus": {
+    "bridge_documents": 308,
+    "chunks_before": 251316,
+    "chunks_after": 252200,
+    "chunk_delta": 884
+  },
+  "privacy": {
+    "raw_contacts_in_hypergraph": false,
+    "raw_contacts_in_general_corpus": false,
+    "raw_contacts_in_default_context": false,
+    "exact_geometry_in_general_corpus": false,
+    "governed_lookup_fail_closed": true
+  },
+  "architecture": {
+    "M07": 31,
+    "M08_M14": true,
+    "deep_motor": true,
+    "multimodal": true,
+    "learning_automatic": false,
+    "outreach_automatic": false,
+    "network_used": false
+  },
+  "backup": "C:\\Users\\Utilizador\\MILK_AI_STATE_CANONICO\\_MILK_BACKUPS\\TERRITORIO_MEMORIA_RELACIONAL_MAX_20260927_164710"
+}

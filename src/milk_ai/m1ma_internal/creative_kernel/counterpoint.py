@@ -1,0 +1,2 @@
+def build_counterpoint(content):
+    return ["voz que confirma a leitura mais imediata","voz que a contradiz","voz marginal/periférica que pergunta quem ficou fora","leitura lúdica ou absurda que desloca a regra","leitura territorial que pergunta onde isto toca o chão","leitura corporal que pergunta o que muda quando a coisa é vivida","silêncio: aquilo que a entrada torna perceptível por não dizer"]

@@ -98,7 +98,11 @@ class Answer:
     unknowns: list[str]
     warnings: list[str]
     model: str | None = None
+    expression: dict[str, Any] | None = None
 
     def to_dict(self) -> dict[str, Any]:
-        return asdict(self)
+        result = asdict(self)
+        if self.expression is None:
+            result.pop("expression")
+        return result
 

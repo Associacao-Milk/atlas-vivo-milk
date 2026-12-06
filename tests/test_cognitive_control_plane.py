@@ -70,11 +70,22 @@ class TestPlanner:
 # ---- CapabilityRouter tests ----
 
 class TestCapabilityRouter:
-    def test_discover_capabilities(self):
-        r = CapabilityRouter()
+    def test_discover_capabilities(self, tmp_path):
+        registry = tmp_path / "registry.json"
+        registry.write_text(json.dumps({"local_ai": {
+            "mistral": {"online": True, "model": "mistral:latest"},
+            "ollama": {"online": True, "model": "mistral:latest"},
+            "gpt_oss": {"online": True, "model": "gpt-oss-20b"},
+            "old_alias": {"online": True, "model": "gpt-oss:20b"},
+        }}))
+        r = CapabilityRouter(registry_path=registry)
+        assert {c["id"] for c in r.discover_capabilities() if c["type"] == "reasoning"} == {
+            "local_ai:mistral", "local_ai:ollama",
+        }
         caps = r.discover_capabilities()
         assert len(caps) >= 5
         types = {c["type"] for c in caps}
+        assert all(c["id"] != "local_ai:old_alias" for c in caps)
         assert "retrieval" in types
         assert "reasoning" in types
         assert "external_read" in types
@@ -110,8 +121,10 @@ class TestCapabilityRouter:
         for i in range(len(results) - 1):
             assert results[i]["score"] >= results[i + 1]["score"]
 
-    def test_route_assigns_capabilities(self):
-        r = CapabilityRouter()
+    def test_route_assigns_capabilities(self, tmp_path):
+        registry = tmp_path / "registry.json"
+        registry.write_text(json.dumps({"local_ai": {"mistral": {"online": True}}}))
+        r = CapabilityRouter(registry_path=registry)
         steps = [{"step": 1, "action": "retrieve", "capability_needed": "retrieval"},
                  {"step": 2, "action": "reason", "capability_needed": "reasoning"}]
         routed = r.route(steps)
@@ -314,11 +327,15 @@ class TestCognitiveControlPlaneIntegration:
         assert "task" in stats["by_type"]
         assert "episode" in stats["by_type"]
 
-    def test_gpt_oss_is_worker_not_orchestrator(self):
-        """GPT-OSS should be a worker, never the orchestrator."""
-        ccp = CognitiveControlPlane()
-        # The orchestrator is CognitiveControlPlane, not GPT-OSS
-        # Worker is ReasoningWorker which calls GPT-OSS
+    @pytest.mark.parametrize("ollama_answer", ["Resposta com evidência.", None])
+    def test_mistral_worker_and_offline_fallback(self, tmp_path, monkeypatch, ollama_answer):
+        def chat(prompt, model):
+            assert model == "mistral:latest"
+            assert "Evidencia:" in prompt
+            return ollama_answer
+
+        monkeypatch.setattr("milk_ai.provider_adapter._ollama_chat", chat)
+        ccp = CognitiveControlPlane(op_mem_dir=tmp_path)
         assert ccp.worker is not None
         assert hasattr(ccp.worker, "reason")
         # Worker returns model info, not orchestration decisions
@@ -326,6 +343,12 @@ class TestCognitiveControlPlaneIntegration:
         assert "model" in result
         assert "worker_role" in result
         assert result["worker_role"] == "reasoning_worker"
+        if ollama_answer:
+            assert result["output"] == ollama_answer
+            assert result["model"] == "ollama/mistral:latest"
+        else:
+            assert result["method"] == "heuristic_fallback"
+            assert result["fallback_reason"] == "ollama_unavailable"
 
     def test_health_observability(self):
         """Health should return service status."""
@@ -349,15 +372,25 @@ class TestCognitiveControlPlaneIntegration:
         assert result["steps_executed"] > 0
         assert result["hash_chain"] != ""
 
-    def test_no_source_documents_altered(self, tmp_path):
+    def test_no_source_documents_altered(self, tmp_path, monkeypatch):
         """No learning should alter source documents."""
-        ccp = CognitiveControlPlane(op_mem_dir=tmp_path / "op_mem")
-        ccp.execute_task("Test that corpus is not modified")
-        # Check corpus is unchanged
-        corpus_dir = Path(__file__).resolve().parents[1] / "corpus" / "documents"
-        doc_count = len(list(corpus_dir.glob("*.json")))
-        # Should still be 10576 (verified canonical corpus size)
-        assert doc_count == 10576
+        from milk_ai.ingest import CorpusStore
+
+        source = tmp_path / "source.txt"
+        source.write_text("MILK synthetic preservation test.", encoding="utf-8")
+        corpus = tmp_path / "corpus"
+        store = CorpusStore(corpus)
+        store.ingest(source)
+        documents = list(store.documents_dir.glob("*.json"))
+        assert documents
+        originals = {path: path.read_bytes() for path in [source, *documents]}
+
+        monkeypatch.setattr("milk_ai.provider_adapter._ollama_chat", lambda *args: None)
+        ccp = CognitiveControlPlane(op_mem_dir=tmp_path / "op_mem", corpus_dir=corpus)
+        ccp.execute_task("MILK synthetic preservation test")
+
+        assert set(store.documents_dir.glob("*.json")) == set(documents)
+        assert {path: path.read_bytes() for path in originals} == originals
 
     def test_feedback_recorded(self, tmp_path):
         """Human feedback should be recorded as learning events."""

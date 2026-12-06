@@ -1,0 +1,7 @@
+{
+  "status": "ROLLED_BACK",
+  "error_type": "RuntimeError",
+  "error": "real runtime graph not discovered",
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\UTILIZ~1\\AppData\\Local\\Temp\\MILK_COGNITIVE_GRAPH_9c6842e610cd46a1b7f98a475b80d5a1\\MILK_COGNITIVE_CONTROL_GRAPH_MAX_PACK_20260927\\INSTALL.py\", line 194, in main\n    raise RuntimeError(\"real runtime graph not discovered\")\nRuntimeError: real runtime graph not discovered\n",
+  "backup": "C:\\Users\\Utilizador\\MILK_AI_STATE_CANONICO\\_MILK_BACKUPS\\COGNITIVE_CONTROL_GRAPH_20260927_192848"
+}

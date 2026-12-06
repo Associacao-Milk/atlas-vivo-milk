@@ -1,0 +1,29 @@
+{
+  "status": "MULTIMODAL_M08_M14_CONFIRMED",
+  "image": {
+    "M08": "ACTIVE",
+    "M12": "ACTIVE",
+    "M14": "ACTIVE",
+    "grounded_relations": 8
+  },
+  "audio": {
+    "M08": "ACTIVE",
+    "M12": "ACTIVE",
+    "M14": "ACTIVE",
+    "grounded_relations": 8
+  },
+  "negative_controls": {
+    "image_without_context": "NO_CONTEXT_ANCHOR",
+    "audio_without_context": "NO_CONTEXT_ANCHOR",
+    "false_deep_relations": 0
+  },
+  "guards": {
+    "dopafania_auto_claim": false,
+    "dopamine_measurement": false,
+    "M15_auto_execution": false,
+    "depth_score": false,
+    "automatic_learning": false
+  },
+  "network_used": false,
+  "source_modified": false
+}

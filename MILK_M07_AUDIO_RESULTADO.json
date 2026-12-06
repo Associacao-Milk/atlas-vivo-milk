@@ -1,0 +1,18 @@
+{
+  "status": "M07_AUDIO_PERCEPTION_CONFIRMED",
+  "operators_preserved": 31,
+  "fonetica": "ACTIVE",
+  "prosodia": "ACTIVE",
+  "sensorial": "ACTIVE",
+  "audio_transcript_multimodal": "ACTIVE",
+  "periodicity_candidate_hz": 179.77528089887642,
+  "silence_false_activation": false,
+  "speaker_identity_inference": false,
+  "emotion_inference": false,
+  "phonetic_transcription_claim": false,
+  "source_modified": false,
+  "automatic_learning": false,
+  "network_used": false,
+  "external_packages_installed": false,
+  "M01_M19_modified": false
+}

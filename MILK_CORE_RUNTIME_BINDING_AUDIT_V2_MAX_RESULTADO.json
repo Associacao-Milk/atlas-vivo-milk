@@ -1,0 +1,1703 @@
+{
+  "schema": "milk.core_runtime_binding_audit.v2.fix1.result.v1",
+  "profiler": "cProfile",
+  "python_level_trace_callback": false,
+  "mode": "OBSERVATIONAL_ONLY",
+  "canonical_state_mutation": false,
+  "network_used": false,
+  "application_boundary": {
+    "MILK_IA": "CORE_IDENTITY",
+    "Atlas_Vivo": "APPLICATION",
+    "FALA": "APPLICATION",
+    "WebGL": "APPLICATION_PROJECTION"
+  },
+  "runtime_bridge_static": {
+    "imports": [
+      {
+        "module": "__future__",
+        "names": [
+          "annotations"
+        ]
+      },
+      {
+        "module": "hashlib",
+        "names": []
+      },
+      {
+        "module": "json",
+        "names": []
+      },
+      {
+        "module": "time",
+        "names": []
+      },
+      {
+        "module": "unicodedata",
+        "names": []
+      },
+      {
+        "module": "pathlib",
+        "names": [
+          "Path"
+        ]
+      },
+      {
+        "module": "typing",
+        "names": [
+          "Any"
+        ]
+      },
+      {
+        "module": "hypergraph",
+        "names": [
+          "SovereignHypergraph"
+        ]
+      },
+      {
+        "module": "method_repertoire",
+        "names": [
+          "load_method_repertory"
+        ]
+      },
+      {
+        "module": "deep_relations",
+        "names": [
+          "load_depth_profiles"
+        ]
+      },
+      {
+        "module": "research_context",
+        "names": [
+          "ResearchContextGate"
+        ]
+      },
+      {
+        "module": "m07_active_mesh",
+        "names": [
+          "M07ActiveMesh"
+        ]
+      },
+      {
+        "module": "m08_m14_relational_pipeline",
+        "names": [
+          "M08M14RelationalPipeline"
+        ]
+      },
+      {
+        "module": "m07_multimodal_event",
+        "names": [
+          "M07MultimodalEventComposer"
+        ]
+      },
+      {
+        "module": "deep_motor_continuity",
+        "names": [
+          "DeepMotorContinuity"
+        ]
+      },
+      {
+        "module": "territorial_interoperability",
+        "names": [
+          "TerritorialInteroperabilityStore"
+        ]
+      },
+      {
+        "module": "territorial_relational_memory",
+        "names": [
+          "TerritorialRelationalMemory"
+        ]
+      },
+      {
+        "module": "atlas_vivo_fala",
+        "names": [
+          "AtlasVivoFALA"
+        ]
+      },
+      {
+        "module": "fala_territorial_binding",
+        "names": [
+          "FALATerritorialBinding"
+        ]
+      },
+      {
+        "module": "atlas_vivo_visual_projection",
+        "names": [
+          "AtlasVivoVisualProjection"
+        ]
+      }
+    ],
+    "self_assignments": [
+      {
+        "attribute": "state_dir",
+        "constructor_or_value": "Path"
+      },
+      {
+        "attribute": "persist_traces",
+        "constructor_or_value": null
+      },
+      {
+        "attribute": "max_context_chars",
+        "constructor_or_value": null
+      },
+      {
+        "attribute": "graph",
+        "constructor_or_value": "SovereignHypergraph"
+      },
+      {
+        "attribute": "repertoire_load",
+        "constructor_or_value": "load_method_repertory"
+      },
+      {
+        "attribute": "depth_load",
+        "constructor_or_value": "load_depth_profiles"
+      },
+      {
+        "attribute": "gate",
+        "constructor_or_value": "ResearchContextGate"
+      },
+      {
+        "attribute": "m07",
+        "constructor_or_value": "M07ActiveMesh"
+      },
+      {
+        "attribute": "m08_m14",
+        "constructor_or_value": "M08M14RelationalPipeline"
+      },
+      {
+        "attribute": "multimodal_event",
+        "constructor_or_value": "M07MultimodalEventComposer"
+      },
+      {
+        "attribute": "deep_motor_continuity",
+        "constructor_or_value": "DeepMotorContinuity"
+      },
+      {
+        "attribute": "territorial_interoperability",
+        "constructor_or_value": "TerritorialInteroperabilityStore"
+      },
+      {
+        "attribute": "territorial_relational_memory",
+        "constructor_or_value": "TerritorialRelationalMemory"
+      },
+      {
+        "attribute": "atlas_vivo_fala",
+        "constructor_or_value": "AtlasVivoFALA"
+      },
+      {
+        "attribute": "fala_territorial_binding",
+        "constructor_or_value": "FALATerritorialBinding"
+      },
+      {
+        "attribute": "atlas_vivo_visual",
+        "constructor_or_value": "AtlasVivoVisualProjection"
+      },
+      {
+        "attribute": "last_bundle",
+        "constructor_or_value": null
+      },
+      {
+        "attribute": "trace_dir",
+        "constructor_or_value": null
+      },
+      {
+        "attribute": "last_bundle",
+        "constructor_or_value": null
+      }
+    ],
+    "self_calls": [
+      {
+        "component": "territorial_relational_memory",
+        "method": "register_with_runtime"
+      },
+      {
+        "component": "atlas_vivo_fala",
+        "method": "register_with_runtime"
+      },
+      {
+        "component": "m07",
+        "method": "analyze_image_path"
+      },
+      {
+        "component": "m07",
+        "method": "analyze_audio_path"
+      },
+      {
+        "component": "m08_m14",
+        "method": "run"
+      },
+      {
+        "component": "multimodal_event",
+        "method": "fuse"
+      },
+      {
+        "component": "multimodal_event",
+        "method": "cross_modal_relations"
+      },
+      {
+        "component": "m08_m14",
+        "method": "run"
+      },
+      {
+        "component": "territorial_relational_memory",
+        "method": "governed_lookup"
+      },
+      {
+        "component": "atlas_vivo_fala",
+        "method": "contribution_gate"
+      },
+      {
+        "component": "atlas_vivo_fala",
+        "method": "export_readiness"
+      },
+      {
+        "component": "fala_territorial_binding",
+        "method": "webgl_projection"
+      },
+      {
+        "component": "gate",
+        "method": "research"
+      },
+      {
+        "component": "m07",
+        "method": "analyze"
+      },
+      {
+        "component": "deep_motor_continuity",
+        "method": "context_for"
+      },
+      {
+        "component": "territorial_relational_memory",
+        "method": "context_for"
+      },
+      {
+        "component": "atlas_vivo_fala",
+        "method": "context_for"
+      },
+      {
+        "component": "fala_territorial_binding",
+        "method": "context_for"
+      },
+      {
+        "component": "m08_m14",
+        "method": "run"
+      },
+      {
+        "component": "trace_dir",
+        "method": "mkdir"
+      },
+      {
+        "component": "multimodal_event",
+        "method": "text_evidence_ref"
+      },
+      {
+        "component": "m07",
+        "method": "analyze"
+      },
+      {
+        "component": "m07",
+        "method": "analyze_image_path"
+      },
+      {
+        "component": "m07",
+        "method": "analyze_audio_path"
+      },
+      {
+        "component": "graph",
+        "method": "get_node"
+      },
+      {
+        "component": "graph",
+        "method": "neighbors"
+      },
+      {
+        "component": "graph",
+        "method": "stats"
+      },
+      {
+        "component": "gate",
+        "method": "metrics"
+      }
+    ],
+    "methods": [
+      "__init__",
+      "_context_payload",
+      "_graph_retriever",
+      "_multimodal_deep_pipeline",
+      "_norm",
+      "_persist_trace",
+      "_tokens",
+      "analyze_audio_path",
+      "analyze_audio_relational_path",
+      "analyze_image_path",
+      "analyze_image_relational_path",
+      "analyze_multimodal_event",
+      "atlas_vivo_contribution_gate",
+      "atlas_vivo_export_readiness",
+      "atlas_vivo_territorial_projection",
+      "contextualize_question",
+      "lookup_territorial_interoperability",
+      "research",
+      "stats"
+    ]
+  },
+  "module_count": 64,
+  "surfaces": {
+    "agents": [
+      {
+        "path": "agents\\milk-cpanel-nextcloud-operator.md",
+        "suffix": ".md",
+        "bytes": 6352
+      }
+    ],
+    "KNOWLEDGE_DEEP": [
+      {
+        "path": "KNOWLEDGE_DEEP\\engines\\deep_reasoning.rules",
+        "suffix": ".rules",
+        "bytes": 1720
+      },
+      {
+        "path": "KNOWLEDGE_DEEP\\graphs\\deep_relational_graph.json",
+        "suffix": ".json",
+        "bytes": 1589
+      },
+      {
+        "path": "KNOWLEDGE_DEEP\\library\\context_domains.json",
+        "suffix": ".json",
+        "bytes": 4803
+      },
+      {
+        "path": "KNOWLEDGE_DEEP\\MANIFEST.json",
+        "suffix": ".json",
+        "bytes": 1668
+      },
+      {
+        "path": "KNOWLEDGE_DEEP\\schemas\\deep_event.schema.json",
+        "suffix": ".json",
+        "bytes": 17986
+      },
+      {
+        "path": "KNOWLEDGE_DEEP\\schemas\\milk_context_ontology.json",
+        "suffix": ".json",
+        "bytes": 6697
+      },
+      {
+        "path": "KNOWLEDGE_DEEP\\tests\\identity_regression.tests",
+        "suffix": ".tests",
+        "bytes": 986
+      }
+    ],
+    "PERCEPTIO": [
+      {
+        "path": "PERCEPTIO\\CANONICO\\perceptio_core.json",
+        "suffix": ".json",
+        "bytes": 3654
+      },
+      {
+        "path": "PERCEPTIO\\CANONICO\\source_integrity.json",
+        "suffix": ".json",
+        "bytes": 438
+      },
+      {
+        "path": "PERCEPTIO\\ENGINES\\perceptio_deep_reasoning.rules",
+        "suffix": ".rules",
+        "bytes": 4176
+      },
+      {
+        "path": "PERCEPTIO\\GRAPHS\\perceptio_relational_graph.json",
+        "suffix": ".json",
+        "bytes": 3157
+      },
+      {
+        "path": "PERCEPTIO\\LIBRARY\\perceptio_axes_knowledge.json",
+        "suffix": ".json",
+        "bytes": 9859
+      },
+      {
+        "path": "PERCEPTIO\\LIBRARY\\perceptio_devices.json",
+        "suffix": ".json",
+        "bytes": 3615
+      },
+      {
+        "path": "PERCEPTIO\\LIBRARY\\perceptual_multimodal_context.json",
+        "suffix": ".json",
+        "bytes": 3966
+      },
+      {
+        "path": "PERCEPTIO\\LIBRARY\\territorial_context.json",
+        "suffix": ".json",
+        "bytes": 2810
+      },
+      {
+        "path": "PERCEPTIO\\MANIFESTS\\PERCEPTIO_MANIFEST_20260926_043651.json",
+        "suffix": ".json",
+        "bytes": 4282
+      },
+      {
+        "path": "PERCEPTIO\\POLICIES\\arrival_progressive_revelation.json",
+        "suffix": ".json",
+        "bytes": 1920
+      },
+      {
+        "path": "PERCEPTIO\\POLICIES\\rights_and_consent.json",
+        "suffix": ".json",
+        "bytes": 2199
+      },
+      {
+        "path": "PERCEPTIO\\SCHEMAS\\perceptio_response.schema.json",
+        "suffix": ".json",
+        "bytes": 4721
+      },
+      {
+        "path": "PERCEPTIO\\SOURCE_ARCHIVE\\PERCEPTIO_MATRIZ_COMPLETA_20260926_043651.docx",
+        "suffix": ".docx",
+        "bytes": 22477
+      },
+      {
+        "path": "PERCEPTIO\\TESTS\\perceptio_identity_regression.tests",
+        "suffix": ".tests",
+        "bytes": 1264
+      },
+      {
+        "path": "PERCEPTIO\\TESTS\\perceptio_non_failure.json",
+        "suffix": ".json",
+        "bytes": 481
+      }
+    ],
+    "MILK_CAPABILITIES": [
+      {
+        "path": "MILK_CAPABILITIES\\00_CORE\\governance\\CORE_GOVERNANCE.json",
+        "suffix": ".json",
+        "bytes": 933
+      },
+      {
+        "path": "MILK_CAPABILITIES\\00_CORE\\governance\\RISK_REGISTRY.json",
+        "suffix": ".json",
+        "bytes": 1202
+      },
+      {
+        "path": "MILK_CAPABILITIES\\00_CORE\\library\\PROFILE_REGISTRY.json",
+        "suffix": ".json",
+        "bytes": 377
+      },
+      {
+        "path": "MILK_CAPABILITIES\\00_CORE\\neural_context\\CORE_CONTEXT.json",
+        "suffix": ".json",
+        "bytes": 2621
+      },
+      {
+        "path": "MILK_CAPABILITIES\\00_CORE\\provenance\\INSTALL_MANIFEST.json",
+        "suffix": ".json",
+        "bytes": 1916
+      },
+      {
+        "path": "MILK_CAPABILITIES\\00_CORE\\schemas\\CAPABILITY.schema.json",
+        "suffix": ".json",
+        "bytes": 2210
+      },
+      {
+        "path": "MILK_CAPABILITIES\\00_CORE\\schemas\\KNOWLEDGE.schema.json",
+        "suffix": ".json",
+        "bytes": 2089
+      },
+      {
+        "path": "MILK_CAPABILITIES\\00_CORE\\skills\\CORE_SKILLS.json",
+        "suffix": ".json",
+        "bytes": 1653
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\docs\\README.txt",
+        "suffix": ".txt",
+        "bytes": 828
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\governance\\SCHEMA_GOVERNANCE.json",
+        "suffix": ".json",
+        "bytes": 701
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\library\\SCHEMA_REGISTRY.json",
+        "suffix": ".json",
+        "bytes": 949
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\provenance\\INSTALL_MANIFEST.json",
+        "suffix": ".json",
+        "bytes": 4757
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\schemas\\AuditEvent.schema.json",
+        "suffix": ".json",
+        "bytes": 1062
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\schemas\\AuthorityDecision.schema.json",
+        "suffix": ".json",
+        "bytes": 910
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\schemas\\CapabilityDefinition.schema.json",
+        "suffix": ".json",
+        "bytes": 1822
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\schemas\\CredentialReference.schema.json",
+        "suffix": ".json",
+        "bytes": 989
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\schemas\\ExternalActionRequest.schema.json",
+        "suffix": ".json",
+        "bytes": 3271
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\schemas\\KnowledgeObject.schema.json",
+        "suffix": ".json",
+        "bytes": 3321
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\schemas\\ProvenanceRecord.schema.json",
+        "suffix": ".json",
+        "bytes": 2082
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\schemas\\RiskAssessment.schema.json",
+        "suffix": ".json",
+        "bytes": 870
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\schemas\\SourceReference.schema.json",
+        "suffix": ".json",
+        "bytes": 1028
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\skills\\SCHEMA_SKILLS.json",
+        "suffix": ".json",
+        "bytes": 1460
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\src\\__pycache__\\milk_models.cpython-314.pyc",
+        "suffix": ".pyc",
+        "bytes": 8051
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\src\\__pycache__\\schema_engine.cpython-314.pyc",
+        "suffix": ".pyc",
+        "bytes": 3225
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\src\\milk_models.py",
+        "suffix": ".py",
+        "bytes": 4511
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\src\\schema_engine.py",
+        "suffix": ".py",
+        "bytes": 1430
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\tests\\__pycache__\\test_schema_engine.cpython-314.pyc",
+        "suffix": ".pyc",
+        "bytes": 4440
+      },
+      {
+        "path": "MILK_CAPABILITIES\\01_SCHEMA_ENGINE\\tests\\test_schema_engine.py",
+        "suffix": ".py",
+        "bytes": 3400
+      },
+      {
+        "path": "MILK_CAPABILITIES\\02_SECRET_REGISTRY\\audit\\ENVIRONMENT_INVENTORY.json",
+        "suffix": ".json",
+        "bytes": 3340
+      },
+      {
+        "path": "MILK_CAPABILITIES\\02_SECRET_REGISTRY\\docs\\README.txt",
+        "suffix": ".txt",
+        "bytes": 1374
+      },
+      {
+        "path": "MILK_CAPABILITIES\\02_SECRET_REGISTRY\\governance\\SECRET_GOVERNANCE.json",
+        "suffix": ".json",
+        "bytes": 1418
+      },
+      {
+        "path": "MILK_CAPABILITIES\\02_SECRET_REGISTRY\\library\\SECRET_BACKENDS.json",
+        "suffix": ".json",
+        "bytes": 1196
+      },
+      {
+        "path": "MILK_CAPABILITIES\\02_SECRET_REGISTRY\\library\\SECRET_CAPABILITIES.json",
+        "suffix": ".json",
+        "bytes": 1831
+      },
+      {
+        "path": "MILK_CAPABILITIES\\02_SECRET_REGISTRY\\provenance\\INSTALL_MANIFEST.json",
+        "suffix": ".json",
+        "bytes": 3748
+      },
+      {
+        "path": "MILK_CAPABILITIES\\02_SECRET_REGISTRY\\providers\\PROVIDER_CATALOG.json",
+        "suffix": ".json",
+        "bytes": 8727
+      },
+      {
+        "path": "MILK_CAPABILITIES\\02_SECRET_REGISTRY\\skills\\SECRET_SKILLS.json",
+        "suffix": ".json",
+        "bytes": 1553
+      },
+      {
+        "path": "MILK_CAPABILITIES\\02_SECRET_REGISTRY\\src\\__pycache__\\credential_models.cpython-314.pyc",
+        "suffix": ".pyc",
+        "bytes": 5135
+      },
+      {
+        "path": "MILK_CAPABILITIES\\02_SECRET_REGISTRY\\src\\__pycache__\\secret_resolver.cpython-314.pyc",
+        "suffix": ".pyc",
+        "bytes": 2942
+      },
+      {
+        "path": "MILK_CAPABILITIES\\02_SECRET_REGISTRY\\src\\credential_models.py",
+        "suffix": ".py",
+        "bytes": 2917
+      },
+      {
+        "path": "MILK_CAPABILITIES\\02_SECRET_REGISTRY\\src\\secret_resolver.py",
+        "suffix": ".py",
+        "bytes": 1530
+      },
+      {
+        "path": "MILK_CAPABILITIES\\02_SECRET_REGISTRY\\tests\\__pycache__\\test_secret_registry.cpython-314.pyc",
+        "suffix": ".pyc",
+        "bytes": 4770
+      },
+      {
+        "path": "MILK_CAPABILITIES\\02_SECRET_REGISTRY\\tests\\test_secret_registry.py",
+        "suffix": ".py",
+        "bytes": 3561
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\adapters\\__pycache__\\forgejo_adapter.cpython-314.pyc",
+        "suffix": ".pyc",
+        "bytes": 2641
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\adapters\\forgejo_adapter.py",
+        "suffix": ".py",
+        "bytes": 1146
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\api\\API_REGISTRY.json",
+        "suffix": ".json",
+        "bytes": 919
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\api\\CREDENTIAL_REQUIREMENTS.json",
+        "suffix": ".json",
+        "bytes": 540
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\audit\\INSTALL_EVIDENCE.json",
+        "suffix": ".json",
+        "bytes": 448
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\capabilities\\CAPABILITIES.json",
+        "suffix": ".json",
+        "bytes": 7485
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\docs\\README.txt",
+        "suffix": ".txt",
+        "bytes": 1659
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\governance\\GOVERNANCE.json",
+        "suffix": ".json",
+        "bytes": 2268
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\governance\\RELIABILITY.json",
+        "suffix": ".json",
+        "bytes": 915
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\knowledge\\KNOWLEDGE.json",
+        "suffix": ".json",
+        "bytes": 2220
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\knowledge\\REPOSITORY_ASSESSMENT.json",
+        "suffix": ".json",
+        "bytes": 922
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\PROFILE.json",
+        "suffix": ".json",
+        "bytes": 635
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\provenance\\INSTALL_MANIFEST.json",
+        "suffix": ".json",
+        "bytes": 4745
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\skills\\SKILLS.json",
+        "suffix": ".json",
+        "bytes": 1465
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\src\\__pycache__\\models.cpython-314.pyc",
+        "suffix": ".pyc",
+        "bytes": 4602
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\src\\__pycache__\\policy.cpython-314.pyc",
+        "suffix": ".pyc",
+        "bytes": 2399
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\src\\models.py",
+        "suffix": ".py",
+        "bytes": 2315
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\src\\policy.py",
+        "suffix": ".py",
+        "bytes": 2013
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\tests\\__pycache__\\test_profile03.cpython-314.pyc",
+        "suffix": ".pyc",
+        "bytes": 5396
+      },
+      {
+        "path": "MILK_CAPABILITIES\\03_CODEBERG_FORGEJO\\tests\\test_profile03.py",
+        "suffix": ".py",
+        "bytes": 3591
+      }
+    ]
+  },
+  "surface_source_references": {
+    "agents": [
+      "cognitive_control_plane.py",
+      "complexity.py",
+      "external_adapters.py"
+    ],
+    "KNOWLEDGE_DEEP": [],
+    "PERCEPTIO": [
+      "canoodle_delta.py",
+      "deep_relations.py",
+      "depth_profile.py",
+      "depth_registry.py",
+      "m07_active_mesh.py",
+      "m07_audio_perception.py",
+      "m07_visual_perception.py",
+      "runtime_research_bridge.py"
+    ],
+    "MILK_CAPABILITIES": []
+  },
+  "runtime_direct_components": [
+    {
+      "name": "atlas_vivo_fala",
+      "type": "AtlasVivoFALA",
+      "module": "milk_ai.atlas_vivo_fala"
+    },
+    {
+      "name": "atlas_vivo_visual",
+      "type": "AtlasVivoVisualProjection",
+      "module": "milk_ai.atlas_vivo_visual_projection"
+    },
+    {
+      "name": "deep_motor_continuity",
+      "type": "DeepMotorContinuity",
+      "module": "milk_ai.deep_motor_continuity"
+    },
+    {
+      "name": "depth_load",
+      "type": "dict",
+      "module": "builtins"
+    },
+    {
+      "name": "fala_territorial_binding",
+      "type": "FALATerritorialBinding",
+      "module": "milk_ai.fala_territorial_binding"
+    },
+    {
+      "name": "gate",
+      "type": "ResearchContextGate",
+      "module": "milk_ai.research_context"
+    },
+    {
+      "name": "graph",
+      "type": "SovereignHypergraph",
+      "module": "milk_ai.hypergraph"
+    },
+    {
+      "name": "last_bundle",
+      "type": "NoneType",
+      "module": "builtins"
+    },
+    {
+      "name": "m07",
+      "type": "M07ActiveMesh",
+      "module": "milk_ai.m07_active_mesh"
+    },
+    {
+      "name": "m08_m14",
+      "type": "M08M14RelationalPipeline",
+      "module": "milk_ai.m08_m14_relational_pipeline"
+    },
+    {
+      "name": "max_context_chars",
+      "type": "int",
+      "module": "builtins"
+    },
+    {
+      "name": "multimodal_event",
+      "type": "M07MultimodalEventComposer",
+      "module": "milk_ai.m07_multimodal_event"
+    },
+    {
+      "name": "persist_traces",
+      "type": "bool",
+      "module": "builtins"
+    },
+    {
+      "name": "repertoire_load",
+      "type": "dict",
+      "module": "builtins"
+    },
+    {
+      "name": "state_dir",
+      "type": "WindowsPath",
+      "module": "pathlib"
+    },
+    {
+      "name": "territorial_interoperability",
+      "type": "TerritorialInteroperabilityStore",
+      "module": "milk_ai.territorial_interoperability"
+    },
+    {
+      "name": "territorial_relational_memory",
+      "type": "TerritorialRelationalMemory",
+      "module": "milk_ai.territorial_relational_memory"
+    },
+    {
+      "name": "trace_dir",
+      "type": "WindowsPath",
+      "module": "pathlib"
+    }
+  ],
+  "runtime_nested_components": [
+    {
+      "parent": "atlas_vivo_visual",
+      "name": "binding",
+      "type": "FALATerritorialBinding",
+      "module": "milk_ai.fala_territorial_binding"
+    },
+    {
+      "parent": "fala_territorial_binding",
+      "name": "fala",
+      "type": "AtlasVivoFALA",
+      "module": "milk_ai.atlas_vivo_fala"
+    },
+    {
+      "parent": "fala_territorial_binding",
+      "name": "territorial_memory",
+      "type": "TerritorialRelationalMemory",
+      "module": "milk_ai.territorial_relational_memory"
+    },
+    {
+      "parent": "gate",
+      "name": "graph",
+      "type": "SovereignHypergraph",
+      "module": "milk_ai.hypergraph"
+    },
+    {
+      "parent": "m07",
+      "name": "audio",
+      "type": "M07AudioPerception",
+      "module": "milk_ai.m07_audio_perception"
+    },
+    {
+      "parent": "m07",
+      "name": "visual",
+      "type": "M07VisualPerception",
+      "module": "milk_ai.m07_visual_perception"
+    },
+    {
+      "parent": "multimodal_event",
+      "name": "mesh",
+      "type": "M07ActiveMesh",
+      "module": "milk_ai.m07_active_mesh"
+    }
+  ],
+  "probes": {
+    "research": {
+      "ok": true,
+      "result_type": "EvidenceBundle",
+      "profiled_calls": 21
+    },
+    "contextualize_question": {
+      "ok": true,
+      "result_type": "str",
+      "profiled_calls": 38
+    },
+    "application_fala": {
+      "ok": true,
+      "profiled_calls": 11
+    }
+  },
+  "observed_runtime_calls": [
+    {
+      "module": "milk_ai.runtime_research_bridge",
+      "function": "<genexpr>",
+      "count": 3266401
+    },
+    {
+      "module": "milk_ai.fala_territorial_binding",
+      "function": "<genexpr>",
+      "count": 819638
+    },
+    {
+      "module": "milk_ai.territorial_relational_memory",
+      "function": "<genexpr>",
+      "count": 410240
+    },
+    {
+      "module": "milk_ai.deep_motor_continuity",
+      "function": "<genexpr>",
+      "count": 85983
+    },
+    {
+      "module": "milk_ai.runtime_research_bridge",
+      "function": "_norm",
+      "count": 26406
+    },
+    {
+      "module": "milk_ai.fala_territorial_binding",
+      "function": "_norm",
+      "count": 12888
+    },
+    {
+      "module": "milk_ai.fala_territorial_binding",
+      "function": "_tokens",
+      "count": 12886
+    },
+    {
+      "module": "milk_ai.territorial_relational_memory",
+      "function": "_norm",
+      "count": 6443
+    },
+    {
+      "module": "milk_ai.territorial_relational_memory",
+      "function": "_tokens",
+      "count": 6443
+    },
+    {
+      "module": "milk_ai.fala_territorial_binding",
+      "function": "<lambda>",
+      "count": 1382
+    },
+    {
+      "module": "milk_ai.fala_territorial_binding",
+      "function": "_matches_selector",
+      "count": 496
+    },
+    {
+      "module": "milk_ai.deep_motor_continuity",
+      "function": "_norm",
+      "count": 203
+    },
+    {
+      "module": "milk_ai.atlas_vivo_fala",
+      "function": "<genexpr>",
+      "count": 122
+    },
+    {
+      "module": "milk_ai.runtime_research_bridge",
+      "function": "<lambda>",
+      "count": 101
+    },
+    {
+      "module": "milk_ai.deep_motor_continuity",
+      "function": "_tokens",
+      "count": 101
+    },
+    {
+      "module": "milk_ai.research_context",
+      "function": "<genexpr>",
+      "count": 54
+    },
+    {
+      "module": "milk_ai.m08_m14_relational_pipeline",
+      "function": "<genexpr>",
+      "count": 36
+    },
+    {
+      "module": "milk_ai.fala_territorial_binding",
+      "function": "applicable_phases",
+      "count": 36
+    },
+    {
+      "module": "milk_ai.fala_territorial_binding",
+      "function": "_safe_node",
+      "count": 36
+    },
+    {
+      "module": "milk_ai.hypergraph",
+      "function": "get_node",
+      "count": 30
+    },
+    {
+      "module": "milk_ai.territorial_relational_memory",
+      "function": "<lambda>",
+      "count": 23
+    },
+    {
+      "module": "milk_ai.fala_territorial_binding",
+      "function": "_safe_edge",
+      "count": 22
+    },
+    {
+      "module": "milk_ai.m07_active_mesh",
+      "function": "to_dict",
+      "count": 20
+    },
+    {
+      "module": "milk_ai.hypergraph",
+      "function": "neighbors",
+      "count": 18
+    },
+    {
+      "module": "milk_ai.m07_active_mesh",
+      "function": "<genexpr>",
+      "count": 16
+    },
+    {
+      "module": "milk_ai.hypergraph",
+      "function": "create_capsule",
+      "count": 11
+    },
+    {
+      "module": "milk_ai.hypergraph",
+      "function": "edges_from",
+      "count": 11
+    },
+    {
+      "module": "milk_ai.hypergraph",
+      "function": "edges_to",
+      "count": 11
+    },
+    {
+      "module": "milk_ai.deep_motor_continuity",
+      "function": "<lambda>",
+      "count": 11
+    },
+    {
+      "module": "milk_ai.hypergraph",
+      "function": "to_dict",
+      "count": 7
+    },
+    {
+      "module": "milk_ai.research_context",
+      "function": "_now",
+      "count": 4
+    },
+    {
+      "module": "milk_ai.research_context",
+      "function": "_uuid",
+      "count": 2
+    },
+    {
+      "module": "milk_ai.fala_territorial_binding",
+      "function": "context_for",
+      "count": 2
+    },
+    {
+      "module": "milk_ai.fala_territorial_binding",
+      "function": "_seed_nodes",
+      "count": 2
+    },
+    {
+      "module": "milk_ai.fala_territorial_binding",
+      "function": "traverse",
+      "count": 2
+    },
+    {
+      "module": "milk_ai.runtime_research_bridge",
+      "function": "_tokens",
+      "count": 1
+    },
+    {
+      "module": "milk_ai.runtime_research_bridge",
+      "function": "_graph_retriever",
+      "count": 1
+    },
+    {
+      "module": "milk_ai.research_context",
+      "function": "research",
+      "count": 1
+    },
+    {
+      "module": "milk_ai.runtime_research_bridge",
+      "function": "research",
+      "count": 1
+    },
+    {
+      "module": "milk_ai.hypergraph",
+      "function": "path_between",
+      "count": 1
+    },
+    {
+      "module": "milk_ai.hypergraph",
+      "function": "capsules_for_context",
+      "count": 1
+    },
+    {
+      "module": "milk_ai.research_context",
+      "function": "detect_domains",
+      "count": 1
+    },
+    {
+      "module": "milk_ai.research_context",
+      "function": "__post_init__",
+      "count": 1
+    },
+    {
+      "module": "milk_ai.research_context",
+      "function": "<lambda>",
+      "count": 1
+    },
+    {
+      "module": "milk_ai.research_context",
+      "function": "retrieve_candidates",
+      "count": 1
+    },
+    {
+      "module": "milk_ai.deep_motor_continuity",
+      "function": "search_absurd",
+      "count": 1
+    },
+    {
+      "module": "milk_ai.territorial_relational_memory",
+      "function": "context_for",
+      "count": 1
+    },
+    {
+      "module": "milk_ai.atlas_vivo_fala",
+      "function": "context_for",
+      "count": 1
+    },
+    {
+      "module": "milk_ai.deep_motor_continuity",
+      "function": "context_for",
+      "count": 1
+    },
+    {
+      "module": "milk_ai.m08_m14_relational_pipeline",
+      "function": "run",
+      "count": 1
+    },
+    {
+      "module": "milk_ai.atlas_vivo_fala",
+      "function": "_norm",
+      "count": 1
+    },
+    {
+      "module": "milk_ai.m08_m14_relational_pipeline",
+      "function": "_scientific_support",
+      "count": 1
+    },
+    {
+      "module": "milk_ai.deep_motor_continuity",
+      "function": "_relevance_flags",
+      "count": 1
+    },
+    {
+      "module": "milk_ai.m07_active_mesh",
+      "function": "to_context_dict",
+      "count": 1
+    },
+    {
+      "module": "milk_ai.runtime_research_bridge",
+      "function": "_context_payload",
+      "count": 1
+    },
+    {
+      "module": "milk_ai.runtime_research_bridge",
+      "function": "contextualize_question",
+      "count": 1
+    },
+    {
+      "module": "milk_ai.m07_active_mesh",
+      "function": "analyze",
+      "count": 1
+    }
+  ],
+  "observed_runtime_call_edges": [],
+  "capabilities": {
+    "hypergraph": {
+      "state": "OBSERVED_IN_RUNTIME_PROBE",
+      "branch": "CORE",
+      "candidate_modules": [
+        "hypergraph"
+      ]
+    },
+    "deep_relations": {
+      "state": "STATICALLY_WIRED_NOT_OBSERVED",
+      "branch": "CORE",
+      "candidate_modules": [
+        "deep_relations"
+      ]
+    },
+    "research_context": {
+      "state": "OBSERVED_IN_RUNTIME_PROBE",
+      "branch": "CORE",
+      "candidate_modules": [
+        "research_context"
+      ]
+    },
+    "method_repertoire": {
+      "state": "STATICALLY_WIRED_NOT_OBSERVED",
+      "branch": "CORE",
+      "candidate_modules": [
+        "method_repertoire"
+      ]
+    },
+    "deep_motor": {
+      "state": "OBSERVED_IN_RUNTIME_PROBE",
+      "branch": "CORE",
+      "candidate_modules": [
+        "deep_motor_continuity"
+      ]
+    },
+    "m07_active_mesh": {
+      "state": "OBSERVED_IN_RUNTIME_PROBE",
+      "branch": "CORE",
+      "candidate_modules": [
+        "m07_active_mesh"
+      ]
+    },
+    "m08_m14_pipeline": {
+      "state": "OBSERVED_IN_RUNTIME_PROBE",
+      "branch": "CORE",
+      "candidate_modules": [
+        "m08_m14_relational_pipeline"
+      ]
+    },
+    "multimodal_event": {
+      "state": "DIRECT_RUNTIME_COMPONENT",
+      "branch": "CORE",
+      "candidate_modules": [
+        "m07_multimodal_event"
+      ]
+    },
+    "visual_perception": {
+      "state": "NESTED_RUNTIME_COMPONENT",
+      "branch": "CORE",
+      "candidate_modules": [
+        "m07_visual_perception"
+      ]
+    },
+    "audio_perception": {
+      "state": "NESTED_RUNTIME_COMPONENT",
+      "branch": "CORE",
+      "candidate_modules": [
+        "m07_audio_perception"
+      ]
+    },
+    "territorial_relational_memory": {
+      "state": "OBSERVED_IN_RUNTIME_PROBE",
+      "branch": "CORE",
+      "candidate_modules": [
+        "territorial_relational_memory"
+      ]
+    },
+    "atlas_vivo_fala": {
+      "state": "OBSERVED_IN_RUNTIME_PROBE",
+      "branch": "APPLICATION",
+      "candidate_modules": [
+        "atlas_vivo_fala"
+      ]
+    },
+    "fala_territorial_binding": {
+      "state": "OBSERVED_IN_RUNTIME_PROBE",
+      "branch": "APPLICATION",
+      "candidate_modules": [
+        "fala_territorial_binding"
+      ]
+    },
+    "atlas_vivo_visual": {
+      "state": "DIRECT_RUNTIME_COMPONENT",
+      "branch": "APPLICATION",
+      "candidate_modules": [
+        "atlas_vivo_visual_projection"
+      ]
+    },
+    "ingest_corpus": {
+      "state": "PRESENT_NOT_WIRED_OR_UNVERIFIED",
+      "branch": "CORE",
+      "candidate_modules": [
+        "ingest"
+      ]
+    },
+    "retrieval": {
+      "state": "PRESENT_NOT_WIRED_OR_UNVERIFIED",
+      "branch": "CORE",
+      "candidate_modules": [
+        "retrieval",
+        "hybrid_retriever"
+      ]
+    },
+    "agents": {
+      "state": "MISSING",
+      "branch": "CORE",
+      "candidate_modules": [
+        "agent",
+        "agents"
+      ]
+    }
+  },
+  "confirmed_reports": {
+    "territorial_relational": {
+      "exists": true,
+      "status": "TERRITORIAL_RELATIONAL_MEMORY_MAX_CONFIRMED",
+      "hypergraph": {
+        "nodes_registered": 6442,
+        "edges_registered": 8008,
+        "canonical_graph_found": true
+      }
+    },
+    "atlas_fala": {
+      "exists": true,
+      "status": "ATLAS_VIVO_FALA_MAX_CONFIRMED"
+    },
+    "fala_binding": {
+      "exists": true,
+      "status": "FALA_TERRITORIAL_BINDING_MAX_CONFIRMED"
+    },
+    "webgl": {
+      "exists": true,
+      "status": "ATLAS_VIVO_WEBGL_SOVEREIGN_CONFIRMED"
+    },
+    "webgl_semantics": {
+      "exists": true,
+      "status": "ATLAS_VIVO_WEBGL_TERRITORIAL_SEMANTICS_CONFIRMED"
+    }
+  },
+  "corpus": {
+    "chunks": 252218,
+    "documents": 10908
+  },
+  "mission_matrix": [
+    {
+      "axis": "CULTURA_PATRIMONIO",
+      "mapping_status": "ARCHITECTURAL_MAPPING_PROPOSED",
+      "capabilities": [
+        {
+          "id": "deep_motor",
+          "state": "OBSERVED_IN_RUNTIME_PROBE"
+        },
+        {
+          "id": "m07_active_mesh",
+          "state": "OBSERVED_IN_RUNTIME_PROBE"
+        },
+        {
+          "id": "m08_m14_pipeline",
+          "state": "OBSERVED_IN_RUNTIME_PROBE"
+        },
+        {
+          "id": "territorial_relational_memory",
+          "state": "OBSERVED_IN_RUNTIME_PROBE"
+        },
+        {
+          "id": "retrieval",
+          "state": "PRESENT_NOT_WIRED_OR_UNVERIFIED"
+        }
+      ]
+    },
+    {
+      "axis": "ARTES",
+      "mapping_status": "ARCHITECTURAL_MAPPING_PROPOSED",
+      "capabilities": [
+        {
+          "id": "deep_motor",
+          "state": "OBSERVED_IN_RUNTIME_PROBE"
+        },
+        {
+          "id": "multimodal_event",
+          "state": "DIRECT_RUNTIME_COMPONENT"
+        },
+        {
+          "id": "visual_perception",
+          "state": "NESTED_RUNTIME_COMPONENT"
+        },
+        {
+          "id": "audio_perception",
+          "state": "NESTED_RUNTIME_COMPONENT"
+        },
+        {
+          "id": "method_repertoire",
+          "state": "STATICALLY_WIRED_NOT_OBSERVED"
+        }
+      ]
+    },
+    {
+      "axis": "INCLUSAO_DIVERSIDADE",
+      "mapping_status": "ARCHITECTURAL_MAPPING_PROPOSED",
+      "capabilities": [
+        {
+          "id": "research_context",
+          "state": "OBSERVED_IN_RUNTIME_PROBE"
+        },
+        {
+          "id": "deep_relations",
+          "state": "STATICALLY_WIRED_NOT_OBSERVED"
+        },
+        {
+          "id": "m08_m14_pipeline",
+          "state": "OBSERVED_IN_RUNTIME_PROBE"
+        }
+      ]
+    },
+    {
+      "axis": "EDUCACAO_FORMACAO",
+      "mapping_status": "ARCHITECTURAL_MAPPING_PROPOSED",
+      "capabilities": [
+        {
+          "id": "retrieval",
+          "state": "PRESENT_NOT_WIRED_OR_UNVERIFIED"
+        },
+        {
+          "id": "research_context",
+          "state": "OBSERVED_IN_RUNTIME_PROBE"
+        },
+        {
+          "id": "method_repertoire",
+          "state": "STATICALLY_WIRED_NOT_OBSERVED"
+        }
+      ]
+    },
+    {
+      "axis": "REDES_COLABORACAO",
+      "mapping_status": "ARCHITECTURAL_MAPPING_PROPOSED",
+      "capabilities": [
+        {
+          "id": "hypergraph",
+          "state": "OBSERVED_IN_RUNTIME_PROBE"
+        },
+        {
+          "id": "deep_relations",
+          "state": "STATICALLY_WIRED_NOT_OBSERVED"
+        },
+        {
+          "id": "agents",
+          "state": "MISSING"
+        }
+      ]
+    },
+    {
+      "axis": "INOVACAO_EXPERIMENTACAO",
+      "mapping_status": "ARCHITECTURAL_MAPPING_PROPOSED",
+      "capabilities": [
+        {
+          "id": "deep_motor",
+          "state": "OBSERVED_IN_RUNTIME_PROBE"
+        },
+        {
+          "id": "m08_m14_pipeline",
+          "state": "OBSERVED_IN_RUNTIME_PROBE"
+        },
+        {
+          "id": "multimodal_event",
+          "state": "DIRECT_RUNTIME_COMPONENT"
+        },
+        {
+          "id": "agents",
+          "state": "MISSING"
+        }
+      ]
+    },
+    {
+      "axis": "MEMORIA_AFETIVA",
+      "mapping_status": "ARCHITECTURAL_MAPPING_PROPOSED",
+      "capabilities": [
+        {
+          "id": "deep_motor",
+          "state": "OBSERVED_IN_RUNTIME_PROBE"
+        },
+        {
+          "id": "multimodal_event",
+          "state": "DIRECT_RUNTIME_COMPONENT"
+        },
+        {
+          "id": "territorial_relational_memory",
+          "state": "OBSERVED_IN_RUNTIME_PROBE"
+        }
+      ]
+    },
+    {
+      "axis": "SUSTENTABILIDADE",
+      "mapping_status": "ARCHITECTURAL_MAPPING_PROPOSED",
+      "capabilities": [
+        {
+          "id": "research_context",
+          "state": "OBSERVED_IN_RUNTIME_PROBE"
+        },
+        {
+          "id": "method_repertoire",
+          "state": "STATICALLY_WIRED_NOT_OBSERVED"
+        },
+        {
+          "id": "retrieval",
+          "state": "PRESENT_NOT_WIRED_OR_UNVERIFIED"
+        }
+      ]
+    },
+    {
+      "axis": "PARTICIPACAO_CIVICA",
+      "mapping_status": "ARCHITECTURAL_MAPPING_PROPOSED",
+      "capabilities": [
+        {
+          "id": "territorial_relational_memory",
+          "state": "OBSERVED_IN_RUNTIME_PROBE"
+        },
+        {
+          "id": "research_context",
+          "state": "OBSERVED_IN_RUNTIME_PROBE"
+        },
+        {
+          "id": "agents",
+          "state": "MISSING"
+        }
+      ]
+    },
+    {
+      "axis": "TRANSFORMACAO_DIGITAL",
+      "mapping_status": "ARCHITECTURAL_MAPPING_PROPOSED",
+      "capabilities": [
+        {
+          "id": "multimodal_event",
+          "state": "DIRECT_RUNTIME_COMPONENT"
+        },
+        {
+          "id": "hypergraph",
+          "state": "OBSERVED_IN_RUNTIME_PROBE"
+        },
+        {
+          "id": "retrieval",
+          "state": "PRESENT_NOT_WIRED_OR_UNVERIFIED"
+        },
+        {
+          "id": "agents",
+          "state": "MISSING"
+        }
+      ]
+    },
+    {
+      "axis": "ARTISTAS_ECONOMIA_CULTURAL",
+      "mapping_status": "ARCHITECTURAL_MAPPING_PROPOSED",
+      "capabilities": [
+        {
+          "id": "research_context",
+          "state": "OBSERVED_IN_RUNTIME_PROBE"
+        },
+        {
+          "id": "retrieval",
+          "state": "PRESENT_NOT_WIRED_OR_UNVERIFIED"
+        },
+        {
+          "id": "agents",
+          "state": "MISSING"
+        }
+      ]
+    },
+    {
+      "axis": "PUBLICACAO_DIFUSAO",
+      "mapping_status": "ARCHITECTURAL_MAPPING_PROPOSED",
+      "capabilities": [
+        {
+          "id": "retrieval",
+          "state": "PRESENT_NOT_WIRED_OR_UNVERIFIED"
+        },
+        {
+          "id": "method_repertoire",
+          "state": "STATICALLY_WIRED_NOT_OBSERVED"
+        },
+        {
+          "id": "agents",
+          "state": "MISSING"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "priority": "TRACE_MORE",
+      "capability": "deep_relations",
+      "state": "STATICALLY_WIRED_NOT_OBSERVED"
+    },
+    {
+      "priority": "TRACE_MORE",
+      "capability": "method_repertoire",
+      "state": "STATICALLY_WIRED_NOT_OBSERVED"
+    },
+    {
+      "priority": "REVIEW",
+      "capability": "ingest_corpus",
+      "state": "PRESENT_NOT_WIRED_OR_UNVERIFIED"
+    },
+    {
+      "priority": "REVIEW",
+      "capability": "retrieval",
+      "state": "PRESENT_NOT_WIRED_OR_UNVERIFIED"
+    },
+    {
+      "priority": "REVIEW",
+      "capability": "agents",
+      "state": "MISSING"
+    },
+    {
+      "priority": "BINDING_AUDIT",
+      "capability": "agents",
+      "state": "FILES_PRESENT",
+      "source_references": [
+        "cognitive_control_plane.py",
+        "complexity.py",
+        "external_adapters.py"
+      ],
+      "note": "File presence is not treated as runtime incorporation."
+    },
+    {
+      "priority": "BINDING_AUDIT",
+      "capability": "KNOWLEDGE_DEEP",
+      "state": "FILES_PRESENT",
+      "source_references": [],
+      "note": "File presence is not treated as runtime incorporation."
+    },
+    {
+      "priority": "BINDING_AUDIT",
+      "capability": "PERCEPTIO",
+      "state": "FILES_PRESENT",
+      "source_references": [
+        "canoodle_delta.py",
+        "deep_relations.py",
+        "depth_profile.py",
+        "depth_registry.py",
+        "m07_active_mesh.py",
+        "m07_audio_perception.py",
+        "m07_visual_perception.py",
+        "runtime_research_bridge.py"
+      ],
+      "note": "File presence is not treated as runtime incorporation."
+    },
+    {
+      "priority": "BINDING_AUDIT",
+      "capability": "MILK_CAPABILITIES",
+      "state": "FILES_PRESENT",
+      "source_references": [],
+      "note": "File presence is not treated as runtime incorporation."
+    }
+  ],
+  "status": "MILK_CORE_RUNTIME_BINDING_AUDIT_V2_MAX_CONFIRMED"
+}

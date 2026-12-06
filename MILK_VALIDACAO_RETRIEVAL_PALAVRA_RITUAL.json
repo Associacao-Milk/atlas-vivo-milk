@@ -1,0 +1,322 @@
+{
+  "schema": "milk.palavra_ritual.retrieval.validation.v2",
+  "source_exists": true,
+  "patch_present": true,
+  "canonical_document_present": true,
+  "canonical_chunks": 171,
+  "tests": [
+    {
+      "chunk_index": 0,
+      "query": "Cartografia semântica, sensorial e ritualística de todos os cantos de Portugal ---",
+      "literal_in_tested_chunk": true,
+      "canonical_recovered": true,
+      "canonical_positions": [
+        1,
+        2,
+        3
+      ],
+      "top_source_ids": [
+        "sha256:8c9f7310d61e6251cc6945205688c395da036b5854e229fe21399b4e649dcd70",
+        "sha256:8c9f7310d61e6251cc6945205688c395da036b5854e229fe21399b4e649dcd70",
+        "sha256:8c9f7310d61e6251cc6945205688c395da036b5854e229fe21399b4e649dcd70",
+        "sha256:f8ea543e9dbfd4ea4951832ef41a07e0fa6dac4e39cea7a302f0214a8c15cd40",
+        "sha256:a06a9175779b1f015c802d3f524b2d31dbab03b81facb4035e3508d71f2540bc"
+      ],
+      "top_scores": [
+        1.0,
+        0.22840373680546783,
+        0.2940995998895487,
+        0.2600250161754499,
+        0.25473380548473773
+      ]
+    },
+    {
+      "chunk_index": 15,
+      "query": "A mesma palavra escrita duas vezes pode constituir dois acontecimentos completamente diferentes. Por isso, a ocorrência é soberana. Não perguntamos apenas: > **",
+      "literal_in_tested_chunk": true,
+      "canonical_recovered": true,
+      "canonical_positions": [
+        1,
+        4,
+        7,
+        8,
+        10
+      ],
+      "top_source_ids": [
+        "sha256:8c9f7310d61e6251cc6945205688c395da036b5854e229fe21399b4e649dcd70",
+        "sha256:6b5f245d6b9c9052d44b0f5d097eb5129fee4c2af693b599482a5deb270f6750",
+        "sha256:6775a8f7b227a4366b89999a06bd0bb9a5e5af3edf77f094ae1ecb119ec7d90f",
+        "sha256:8c9f7310d61e6251cc6945205688c395da036b5854e229fe21399b4e649dcd70",
+        "sha256:6775a8f7b227a4366b89999a06bd0bb9a5e5af3edf77f094ae1ecb119ec7d90f"
+      ],
+      "top_scores": [
+        1.0,
+        0.5756641993178919,
+        0.503664438564266,
+        0.49817433769151237,
+        0.486750116788257
+      ]
+    },
+    {
+      "chunk_index": 31,
+      "query": "composto pelas diferentes maneiras pelas quais um mesmo conceito aparece. ```text ┌─ fotografia ├─ cheiro ├─ pronúncia CONCEITO: CASA ──────────┼─ relato ├─ inf",
+      "literal_in_tested_chunk": true,
+      "canonical_recovered": true,
+      "canonical_positions": [
+        1
+      ],
+      "top_source_ids": [
+        "sha256:8c9f7310d61e6251cc6945205688c395da036b5854e229fe21399b4e649dcd70",
+        "sha256:c36f83a9ee3b57b7cb7b51db3783a048f2cad7cea6d51b8d3789b2d85f6906ea",
+        "sha256:44f1ffb6182047f4f80fed6161f421ae3d04a951b7978ea711681e075dbeabdb",
+        "sha256:c36f83a9ee3b57b7cb7b51db3783a048f2cad7cea6d51b8d3789b2d85f6906ea",
+        "sha256:03a0c4aa44418240da0678b4ba6649831cb8ed21568b6891f1df7c7c04fe5235"
+      ],
+      "top_scores": [
+        1.0,
+        0.5935292024813132,
+        0.4287511387919704,
+        0.40974444473968386,
+        0.37771684052592536
+      ]
+    },
+    {
+      "chunk_index": 46,
+      "query": "É aqui que os três mecanismos se tornam um. O dispositivo mantém: aquilo que acabou de acontecer e abre: aquilo que ainda pode acontecer. Surge uma expectativa.",
+      "literal_in_tested_chunk": true,
+      "canonical_recovered": true,
+      "canonical_positions": [
+        1,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10
+      ],
+      "top_source_ids": [
+        "sha256:8c9f7310d61e6251cc6945205688c395da036b5854e229fe21399b4e649dcd70",
+        "sha256:46fe54f3b2c324a37ad4ef8600b5a1d2aae750683cf8c462282b65be1a81b7c2",
+        "sha256:46fe54f3b2c324a37ad4ef8600b5a1d2aae750683cf8c462282b65be1a81b7c2",
+        "sha256:8c9f7310d61e6251cc6945205688c395da036b5854e229fe21399b4e649dcd70",
+        "sha256:8c9f7310d61e6251cc6945205688c395da036b5854e229fe21399b4e649dcd70"
+      ],
+      "top_scores": [
+        1.0,
+        0.6089715865166693,
+        0.47101379412594824,
+        0.4184411378309911,
+        0.41245355923498334
+      ]
+    },
+    {
+      "chunk_index": 62,
+      "query": "│              │              │ └──────────────┼──────────────┘ ▼",
+      "literal_in_tested_chunk": true,
+      "canonical_recovered": false,
+      "canonical_positions": [],
+      "top_source_ids": [],
+      "top_scores": []
+    },
+    {
+      "chunk_index": 77,
+      "query": "variante, oposição, transformação, rima, parentesco, associação.",
+      "literal_in_tested_chunk": true,
+      "canonical_recovered": true,
+      "canonical_positions": [
+        1,
+        2,
+        3,
+        4,
+        8
+      ],
+      "top_source_ids": [
+        "sha256:8c9f7310d61e6251cc6945205688c395da036b5854e229fe21399b4e649dcd70",
+        "sha256:8c9f7310d61e6251cc6945205688c395da036b5854e229fe21399b4e649dcd70",
+        "sha256:8c9f7310d61e6251cc6945205688c395da036b5854e229fe21399b4e649dcd70",
+        "sha256:8c9f7310d61e6251cc6945205688c395da036b5854e229fe21399b4e649dcd70",
+        "sha256:7e6c8a20a14c094512c7bfd5d90b7a3bfa20ac10927bf94d5f59a2b3d7524738"
+      ],
+      "top_scores": [
+        1.0,
+        0.9910459489649741,
+        0.92407013034782,
+        0.9130782518136561,
+        0.6163271505569623
+      ]
+    },
+    {
+      "chunk_index": 93,
+      "query": "Brincadeiras têm: regras excepções papéis palavras ritmos gestos penalizações permissões lugares idades formas de transmissão. São sistemas semióticos completos",
+      "literal_in_tested_chunk": true,
+      "canonical_recovered": true,
+      "canonical_positions": [
+        1
+      ],
+      "top_source_ids": [
+        "sha256:8c9f7310d61e6251cc6945205688c395da036b5854e229fe21399b4e649dcd70",
+        "sha256:0c247037c8385a5d4dda0fcb3c4bec3282958b870a34ae21fc9d615a2af15d93",
+        "sha256:f9d8652850273ad9ab0a49dcbc4b0b4804e76e1f34bdd8212648702e7cead886",
+        "sha256:44f1ffb6182047f4f80fed6161f421ae3d04a951b7978ea711681e075dbeabdb",
+        "sha256:cade21a0ca84f9d96d0355c35ef7aa0a328cdfed9c3121fa066620a006b491e8"
+      ],
+      "top_scores": [
+        1.0,
+        0.3620150208495045,
+        0.3620150208495045,
+        0.32142699026807076,
+        0.3043139282583509
+      ]
+    },
+    {
+      "chunk_index": 108,
+      "query": "“Minha avó dizia isso.” “Eu conheço esse som.” “Era assim que chamávamos.” “Essa rua tinha outro nome.” “Eu tinha esquecido.” “Isso também existe aqui.” É neste",
+      "literal_in_tested_chunk": true,
+      "canonical_recovered": true,
+      "canonical_positions": [
+        1,
+        4
+      ],
+      "top_source_ids": [
+        "sha256:8c9f7310d61e6251cc6945205688c395da036b5854e229fe21399b4e649dcd70",
+        "sha256:b8fe61ca4b4b0fa07e19b3ceaaa132062d6472b081f591f722c55835ac724f8d",
+        "sha256:3a16b66ddae9876c71c4a090945028918ef615eddec16ee95d31984115264af6",
+        "sha256:8c9f7310d61e6251cc6945205688c395da036b5854e229fe21399b4e649dcd70",
+        "sha256:c36f83a9ee3b57b7cb7b51db3783a048f2cad7cea6d51b8d3789b2d85f6906ea"
+      ],
+      "top_scores": [
+        1.0,
+        0.4821519211264969,
+        0.4784032356724783,
+        0.41522253412119825,
+        0.4129220239697122
+      ]
+    },
+    {
+      "chunk_index": 124,
+      "query": "nova geração. outra pronúncia. outro significado. outra memória. documentação histórica. contestação. desaparecimento. reaparecimento. A palavra não é congelada",
+      "literal_in_tested_chunk": true,
+      "canonical_recovered": true,
+      "canonical_positions": [
+        1,
+        2,
+        3,
+        6,
+        7,
+        10
+      ],
+      "top_source_ids": [
+        "sha256:8c9f7310d61e6251cc6945205688c395da036b5854e229fe21399b4e649dcd70",
+        "sha256:8c9f7310d61e6251cc6945205688c395da036b5854e229fe21399b4e649dcd70",
+        "sha256:8c9f7310d61e6251cc6945205688c395da036b5854e229fe21399b4e649dcd70",
+        "sha256:03a0c4aa44418240da0678b4ba6649831cb8ed21568b6891f1df7c7c04fe5235",
+        "sha256:d6f0e76bcca5b14a2fc7d189906309c0ae3d1219d25c78631333612960cbce09"
+      ],
+      "top_scores": [
+        1.0,
+        0.8724803354696751,
+        0.45290714498851387,
+        0.41281301400527026,
+        0.41281301400527026
+      ]
+    },
+    {
+      "chunk_index": 139,
+      "query": "É “sabotagem” porque a arquitectura deliberadamente perturba algumas expectativas: o dicionário espera uma definição; ela devolve uma pessoa. o mapa espera uma",
+      "literal_in_tested_chunk": true,
+      "canonical_recovered": true,
+      "canonical_positions": [
+        1,
+        3,
+        5
+      ],
+      "top_source_ids": [
+        "sha256:8c9f7310d61e6251cc6945205688c395da036b5854e229fe21399b4e649dcd70",
+        "sha256:9b51f4d9e1e821525c5265074f1e4e91c60eeef194eca4151f85d7aad946137d",
+        "sha256:8c9f7310d61e6251cc6945205688c395da036b5854e229fe21399b4e649dcd70",
+        "sha256:44f1ffb6182047f4f80fed6161f421ae3d04a951b7978ea711681e075dbeabdb",
+        "sha256:8c9f7310d61e6251cc6945205688c395da036b5854e229fe21399b4e649dcd70"
+      ],
+      "top_scores": [
+        1.0,
+        0.6304668096541608,
+        0.49790966132344844,
+        0.4198301882162937,
+        0.34361632350566224
+      ]
+    },
+    {
+      "chunk_index": 155,
+      "query": "apa. Assim, a palavra pode estar perfeitamente documentada e, simultaneamente, recusar-se a aparecer como cadáver classificatório.",
+      "literal_in_tested_chunk": true,
+      "canonical_recovered": true,
+      "canonical_positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "top_source_ids": [
+        "sha256:8c9f7310d61e6251cc6945205688c395da036b5854e229fe21399b4e649dcd70",
+        "sha256:8c9f7310d61e6251cc6945205688c395da036b5854e229fe21399b4e649dcd70",
+        "sha256:8c9f7310d61e6251cc6945205688c395da036b5854e229fe21399b4e649dcd70",
+        "sha256:8c9f7310d61e6251cc6945205688c395da036b5854e229fe21399b4e649dcd70",
+        "sha256:8c9f7310d61e6251cc6945205688c395da036b5854e229fe21399b4e649dcd70"
+      ],
+      "top_scores": [
+        1.0,
+        0.9952855858529998,
+        0.9888200179781979,
+        0.9811678462386749,
+        0.9777210328763177
+      ]
+    },
+    {
+      "chunk_index": 170,
+      "query": "A Palavra Ritual continua então a: expandir. ranger. sentir. lembrar. antecipar. reconhecer. transbordar. E regressar ao habitat para devolver:",
+      "literal_in_tested_chunk": true,
+      "canonical_recovered": true,
+      "canonical_positions": [
+        1,
+        2,
+        6,
+        8,
+        9
+      ],
+      "top_source_ids": [
+        "sha256:8c9f7310d61e6251cc6945205688c395da036b5854e229fe21399b4e649dcd70",
+        "sha256:8c9f7310d61e6251cc6945205688c395da036b5854e229fe21399b4e649dcd70",
+        "sha256:03a0c4aa44418240da0678b4ba6649831cb8ed21568b6891f1df7c7c04fe5235",
+        "sha256:d6f0e76bcca5b14a2fc7d189906309c0ae3d1219d25c78631333612960cbce09",
+        "sha256:c36f83a9ee3b57b7cb7b51db3783a048f2cad7cea6d51b8d3789b2d85f6906ea"
+      ],
+      "top_scores": [
+        1.0,
+        0.6794601616971525,
+        0.3194572578336498,
+        0.3194572578336498,
+        0.30446653960472725
+      ]
+    }
+  ],
+  "canonical_sha256": "8c9f7310d61e6251cc6945205688c395da036b5854e229fe21399b4e649dcd70",
+  "canonical_source_id": "sha256:8c9f7310d61e6251cc6945205688c395da036b5854e229fe21399b4e649dcd70",
+  "canonical_document": "C:\\Users\\Utilizador\\MILK_AI_STATE_CANONICO\\corpus\\documents\\8c9f7310d61e6251cc6945205688c395da036b5854e229fe21399b4e649dcd70.json",
+  "tests_total": 12,
+  "tests_passed": 11,
+  "retrieval_rate": 0.9166666666666666,
+  "status": "BRIDGE_REQUIRES_REVIEW",
+  "interpretation": {
+    "library_to_corpus": true,
+    "corpus_has_semantic_chunks": true,
+    "exact_phrase_ranking_patch": true,
+    "canonical_source_retrievable": true,
+    "all_sampled_canonical_chunks_retrievable": false
+  }
+}

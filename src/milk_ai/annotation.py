@@ -27,6 +27,7 @@ import uuid as _uuid
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
 from typing import Any
+from urllib.parse import quote, urlsplit
 
 from .ontology import (
     ANNO_CONTEXT,
@@ -45,6 +46,14 @@ def _now() -> str:
 
 def _sha256(b: str) -> str:
     return hashlib.sha256(b.encode("utf-8")).hexdigest()
+
+
+def _explicit_resource_iri(value: Any) -> str:
+    """Accept only an explicitly supplied absolute IRI for an agent link."""
+    if not isinstance(value, str) or not value or any(ch.isspace() for ch in value):
+        return ""
+    parsed = urlsplit(value)
+    return value if parsed.scheme and (parsed.netloc or parsed.path) else ""
 
 
 # ---------------------------------------------------------------------------
@@ -164,8 +173,14 @@ class WebAnnotation:
         if self.motivation and self.motivation not in MOTIVATIONS:
             raise ValueError(f"invalid motivation: {self.motivation}")
 
-    def to_w3c(self) -> dict[str, Any]:
-        """Serialize to W3C-conformant Web Annotation JSON-LD."""
+    def to_w3c(self, *, strict: bool = False) -> dict[str, Any]:
+        """Project to Web Annotation JSON-LD.
+
+        Legacy draft serialization permits an absent target. Strict export
+        refuses it because the W3C model requires at least one target.
+        """
+        if strict and not self.target:
+            raise ValueError("W3C annotation export requires a target")
         d: dict[str, Any] = {
             "@context": ANNO_CONTEXT,
             "id": self.id,
@@ -240,14 +255,21 @@ class AnnotationRelationalEngine:
         if target_chunk:
             target = self._chunk_to_target(target_chunk)
             targets.append(target)
+        else:
+            task_id = bundle_dict.get("task_id")
+            if isinstance(task_id, str) and task_id.strip():
+                targets.append({"id": f"urn:milk:task:{quote(task_id, safe='')}"})
 
-        anno_id = f"urn:milk:annotation:{bundle_dict.get('task_id', _uuid.uuid4().hex[:16])}"
+        task_identifier = bundle_dict.get("task_id")
+        if not isinstance(task_identifier, str) or not task_identifier.strip():
+            task_identifier = _uuid.uuid4().hex[:16]
+        anno_id = f"urn:milk:annotation:{quote(task_identifier, safe='')}"
         anno = WebAnnotation(
             id=anno_id,
             body=bodies,
             target=targets,
             motivation=motivation if motivation in MOTIVATIONS else "commenting",
-            creator=bundle_dict.get("task_id", ""),
+            creator=_explicit_resource_iri(bundle_dict.get("creator_iri")),
             created=bundle_dict.get("created_at", _now()),
             generator="milk:cognitive_control_plane",
             generated=bundle_dict.get("created_at", _now()),
@@ -360,14 +382,16 @@ class AnnotationRelationalEngine:
 
     def to_prov_o(self, anno: WebAnnotation) -> dict[str, Any]:
         """Project a W3C Annotation to PROV-O (reuses EvidenceBundle pattern)."""
-        return {
+        result = {
             "@context": {"prov": "http://www.w3.org/ns/prov#"},
             "@id": anno.id,
             "@type": "prov:Entity",
             "prov:wasGeneratedBy": anno.generator or "milk:cognitive_control_plane",
             "prov:generatedAtTime": anno.generated or _now(),
-            "prov:wasAttributedTo": anno.creator,
         }
+        if anno.creator:
+            result["prov:wasAttributedTo"] = anno.creator
+        return result
 
     def to_ngsi_ld(self, anno: WebAnnotation) -> dict[str, Any]:
         """Project a W3C Annotation to NGSI-LD (reuses export_ngsi pattern)."""
@@ -376,14 +400,15 @@ class AnnotationRelationalEngine:
             "motivation": anno.motivation,
             "body": [b.get("id", _sha256(str(b))) for b in anno.body],
             "target": [t.get("id", t.get("source", "")) for t in anno.target],
-            "creator": anno.creator,
             "created": anno.created,
         }
+        if anno.creator:
+            props["creator"] = anno.creator
         return to_ngsi_ld("Annotation", anno.id.split(":")[-1], props)
 
     def all_w3c(self) -> list[dict[str, Any]]:
-        """Serialize all annotations to W3C-conformant JSON-LD."""
-        return [a.to_w3c() for a in self._annotations]
+        """Export annotations with the mandatory W3C target present."""
+        return [a.to_w3c(strict=True) for a in self._annotations]
 
     @property
     def count(self) -> int:

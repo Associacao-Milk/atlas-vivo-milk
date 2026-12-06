@@ -1,0 +1,72 @@
+{
+  "schema": "milk.multimodal_fusion.signature_audit.v1",
+  "mode": "READ_ONLY",
+  "canonical_state_mutation": false,
+  "network_used": false,
+  "runtime_graph": {
+    "nodes": 6601,
+    "edges": 8107,
+    "mutated": false
+  },
+  "runtime_multimodal_event": {
+    "present": true,
+    "type": "milk_ai.m07_multimodal_event.M07MultimodalEventComposer",
+    "attributes": [
+      "mesh"
+    ],
+    "methods": {
+      "cross_modal_relations": "(source_bundles, *, context_anchor='', max_per_pair=4)",
+      "fuse": "(source_bundles, *, context_anchor='')",
+      "text_evidence_ref": "(text)"
+    }
+  },
+  "modules": {
+    "m07_multimodal_event": {
+      "functions": {},
+      "classes": {
+        "M07MultimodalEventComposer": {
+          "constructor": "(mesh)",
+          "methods": {
+            "cross_modal_relations": "(self, source_bundles, *, context_anchor='', max_per_pair=4)",
+            "fuse": "(self, source_bundles, *, context_anchor='')",
+            "text_evidence_ref": "(self, text)"
+          }
+        }
+      },
+      "constants": [
+        "ACTIVE",
+        "NOT_TRIGGERED",
+        "RESEARCH_REQUIRED",
+        "UNSUPPORTED"
+      ]
+    },
+    "m07_visual_perception": {
+      "functions": {},
+      "classes": {
+        "M07VisualPerception": {
+          "constructor": "()",
+          "methods": {
+            "inspect": "(self, image_path)",
+            "observations": "(self, inspection)"
+          }
+        }
+      },
+      "constants": []
+    },
+    "m07_audio_perception": {
+      "functions": {},
+      "classes": {
+        "M07AudioPerception": {
+          "constructor": "()",
+          "methods": {
+            "acoustic_observations": "(self, inspection)",
+            "inspect": "(self, audio_path)",
+            "prosodic_observations": "(self, inspection)"
+          }
+        }
+      },
+      "constants": []
+    }
+  },
+  "status": "MILK_MULTIMODAL_FUSION_SIGNATURE_AUDIT_CONFIRMED"
+}

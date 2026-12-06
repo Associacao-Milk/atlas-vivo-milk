@@ -17,6 +17,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Optional
 
+from .model_routing import is_retired_model
+
 try:
     from pydantic import BaseModel, ConfigDict, Field, ValidationError
     PYDANTIC_AVAILABLE = True
@@ -319,17 +321,12 @@ class AtomicFileWriter:
 
 
 class CrossProcessLock:
-    """Simple cross-process lock using a lock file with timeout.
-
-    On Windows, uses msvcrt.locking; on POSIX, uses fcntl.flock.
-    Falls back to atomic file creation if neither is available.
-    """
+    """Cross-process lock acquired by atomically creating a lock file."""
 
     def __init__(self, lock_path: Path, timeout_s: float = 5.0):
         self.lock_path = lock_path
         self.timeout_s = timeout_s
-        self._fd = None
-        self._acquired = False
+        self._owner = threading.local()
 
     def __enter__(self):
         if not self.acquire():
@@ -340,38 +337,34 @@ class CrossProcessLock:
         self.release()
 
     def acquire(self) -> bool:
-        """Acquire lock with timeout. Returns True if acquired."""
-        start = time.time()
+        """Acquire the file lock for the current thread within the timeout."""
+        if getattr(self._owner, "fd", None) is not None:
+            return False
+        deadline = time.monotonic() + self.timeout_s
         self.lock_path.parent.mkdir(parents=True, exist_ok=True)
-        while time.time() - start < self.timeout_s:
+        while time.monotonic() < deadline:
             try:
-                # Try atomic creation (O_CREAT|O_EXCL)
-                fd = os.open(str(self.lock_path), os.O_CREAT | os.O_EXCL | os.O_WRONLY)
-                self._fd = fd
-                self._acquired = True
-                os.write(fd, str(os.getpid()).encode("utf-8"))
-                return True
+                fd = os.open(self.lock_path, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
             except FileExistsError:
-                # Check if lock is stale (process died)
+                time.sleep(min(0.1, max(0, deadline - time.monotonic())))
+            else:
                 try:
-                    pid = int(self.lock_path.read_text().strip())
-                    # On Windows, can't easily check if process exists
-                    # Just wait and retry
-                except (ValueError, OSError):
-                    pass
-                time.sleep(0.1)
+                    os.write(fd, str(os.getpid()).encode("utf-8"))
+                except OSError:
+                    os.close(fd)
+                    self.lock_path.unlink()
+                    raise
+                self._owner.fd = fd
+                return True
         return False
 
     def release(self):
-        """Release the lock."""
-        if self._acquired:
-            try:
-                if self._fd is not None:
-                    os.close(self._fd)
-                self.lock_path.unlink(missing_ok=True)
-            except Exception:
-                pass
-            self._acquired = False
+        """Release the lock held by the current thread."""
+        fd = getattr(self._owner, "fd", None)
+        if fd is not None:
+            os.close(fd)
+            self._owner.fd = None
+            self.lock_path.unlink()
 
 
 class ConcurrentPolicyStore:
@@ -1037,7 +1030,6 @@ class ResourceAwareRouter:
         self._vram_available_mb = 10240
         self._loaded_models: set[str] = set()
         self._model_vram_mb = {
-            "gpt-oss-20b": 8000,
             "llama3.2:3b": 2500,
             "mistral:latest": 4500,
             "bge-m3": 1500,
@@ -1050,6 +1042,8 @@ class ResourceAwareRouter:
 
     def can_load_model(self, model: str) -> tuple[bool, str]:
         """Check if a model can be loaded given current VRAM."""
+        if is_retired_model(model):
+            return False, "model retired"
         needed = self._model_vram_mb.get(model, 2000)
         if model in self._loaded_models:
             return True, "already loaded"
@@ -1073,15 +1067,12 @@ class ResourceAwareRouter:
                 return "llama3.2:3b"
         elif task_complexity == "high":
             # Complex tasks: use more capable model if VRAM allows
-            can_load, _ = self.can_load_model("gpt-oss-20b")
-            if can_load:
-                return "gpt-oss-20b"
             can_load, _ = self.can_load_model("mistral:latest")
             if can_load:
                 return "mistral:latest"
 
         # Default: whatever is available
-        for model in ["llama3.2:3b", "mistral:latest", "gpt-oss-20b"]:
+        for model in ["llama3.2:3b", "mistral:latest"]:
             can_load, _ = self.can_load_model(model)
             if can_load:
                 return model
@@ -1124,7 +1115,7 @@ def generate_sbom(project_root: Path | None = None) -> dict:
         {"name": "pytest", "version": "9.1.1", "type": "dev"},
         {"name": "torch", "version": "2.6.0+cu124", "type": "library"},
         {"name": "numpy", "version": "local", "type": "library"},
-        {"name": "gpt-oss-20b", "version": "MXFP4", "type": "model"},
+        {"name": "mistral:latest", "type": "model"},
         {"name": "bge-m3", "version": "BAAI", "type": "model"},
         {"name": "bge-reranker-v2-m3", "version": "BAAI", "type": "model"},
     ])

@@ -1,0 +1,492 @@
+{
+  "schema": "milk.core_architecture_audit.result.v1",
+  "root": "C:\\Users\\Utilizador\\MILK_AI_STATE_CANONICO",
+  "mode": "READ_ONLY",
+  "network_used": false,
+  "mutations_performed": false,
+  "filesystem": {
+    "top_level_directories": [
+      ".browser_privado",
+      ".git",
+      ".github",
+      ".pytest_cache",
+      "__pycache__",
+      "_MILK_BACKUPS",
+      "agents",
+      "aprendizado",
+      "arquitetura",
+      "assets",
+      "atlas_blindado",
+      "atlas_infra",
+      "atlas_vivo_webgl",
+      "AUDITORIA_MILK",
+      "biblioteca",
+      "CERTIFICACOES-LICENCAS-DIPLOMAS",
+      "config",
+      "corpus",
+      "deploy",
+      "docs",
+      "EXPERIMENTAL_REASONING",
+      "integrations",
+      "KNOWLEDGE_DEEP",
+      "lib",
+      "manifests",
+      "MILK_CAPABILITIES",
+      "milk_corpus",
+      "MILK_MALHA_CIENTIFICA_PACK_20260926",
+      "MILK_PUBLIC_RELEASE_STAGING",
+      "MILK_SNAPSHOTS",
+      "models",
+      "modulo-05-ecossistema-cientifico",
+      "MOTOR_CRIACAO_TERRITORIAL",
+      "PERCEPTIO",
+      "retriever_cache",
+      "schemas",
+      "scripts",
+      "src",
+      "staging",
+      "state",
+      "TEST_RUNS",
+      "tests"
+    ],
+    "src_python_modules": [
+      "__init__",
+      "__main__",
+      "action_gate",
+      "adaptive_engine",
+      "agent_catalog",
+      "annotation",
+      "atlas_graph",
+      "atlas_vivo_fala",
+      "atlas_vivo_visual_projection",
+      "canoodle_delta",
+      "cli",
+      "cloud_sources",
+      "cognitive_control_plane",
+      "complexity",
+      "compliance",
+      "conceptual_engine",
+      "deep_motor_continuity",
+      "deep_relations",
+      "depth_profile",
+      "depth_registry",
+      "engine",
+      "exceptions",
+      "execution_graph_and_compliance",
+      "export_ngsi",
+      "external_adapters",
+      "fala_territorial_binding",
+      "falsification",
+      "gap_engine",
+      "governance",
+      "governance_models",
+      "hardening",
+      "hypergraph",
+      "ingest",
+      "ip_guard",
+      "knowledge_ingestion",
+      "learning_firewall",
+      "m07_active_mesh",
+      "m07_audio_perception",
+      "m07_multimodal_event",
+      "m07_visual_perception",
+      "m08_m14_relational_pipeline",
+      "method_repertoire",
+      "mistral",
+      "model_routing",
+      "models",
+      "ontology",
+      "palavra_ritual_expansion",
+      "policies",
+      "provenance",
+      "provider_adapter",
+      "public_experience_gate",
+      "reference_profiles",
+      "research",
+      "research_context",
+      "retrieval",
+      "runtime_nomenclature",
+      "runtime_research_bridge",
+      "secret_scan",
+      "sovereign_gate",
+      "territorial_interoperability",
+      "territorial_living_engine",
+      "territorial_relational_memory",
+      "vault",
+      "webapp"
+    ],
+    "agents_files": 1,
+    "architecture_files": 10,
+    "knowledge_deep_files": 7,
+    "perceptio_files": 15,
+    "capabilities_files": 62,
+    "library_files": 399,
+    "corpus_files": 11009,
+    "tests_files": 89,
+    "scripts_files": 30,
+    "config_files": 19,
+    "models_files": 34,
+    "integrations_files": 14,
+    "state_files": 5343
+  },
+  "confirmed_reports": {
+    "MILK_TERRITORIO_MEMORIA_RELACIONAL_MAX_RESULTADO.json": {
+      "exists": true,
+      "status": "TERRITORIAL_RELATIONAL_MEMORY_MAX_CONFIRMED",
+      "keys": [
+        "architecture",
+        "backup",
+        "corpus",
+        "field_ledger_entries",
+        "field_provenance_entries",
+        "hypergraph",
+        "memory",
+        "operationalized_fields",
+        "privacy",
+        "status"
+      ]
+    },
+    "MILK_ATLAS_VIVO_FALA_MAX_RESULTADO.json": {
+      "exists": true,
+      "status": "ATLAS_VIVO_FALA_MAX_CONFIRMED",
+      "keys": [
+        "backup",
+        "corpus",
+        "gates",
+        "network_used",
+        "runtime",
+        "scientific_and_institutional_review",
+        "source",
+        "status"
+      ]
+    },
+    "MILK_FALA_TERRITORIAL_BINDING_MAX_RESULTADO.json": {
+      "exists": true,
+      "status": "FALA_TERRITORIAL_BINDING_MAX_CONFIRMED",
+      "keys": [
+        "backup",
+        "binding",
+        "corpus",
+        "network_used",
+        "privacy",
+        "runtime",
+        "source_graph",
+        "status"
+      ]
+    },
+    "MILK_ATLAS_VIVO_WEBGL_SOVEREIGN_RESULTADO.json": {
+      "exists": true,
+      "status": "ATLAS_VIVO_WEBGL_SOVEREIGN_CONFIRMED",
+      "keys": [
+        "backup",
+        "constellation_test",
+        "corpus",
+        "local_server",
+        "network_used",
+        "privacy",
+        "renderer",
+        "runtime",
+        "status",
+        "territorial_test"
+      ]
+    },
+    "MILK_ATLAS_VIVO_WEBGL_TERRITORIAL_SEMANTICS_RESULTADO.json": {
+      "exists": true,
+      "status": "ATLAS_VIVO_WEBGL_TERRITORIAL_SEMANTICS_CONFIRMED",
+      "keys": [
+        "FALA_territory",
+        "M07",
+        "M08_M14",
+        "backup",
+        "canonical_municipalities",
+        "contacts_browser",
+        "festival_rows_canonical",
+        "festival_rows_open_reference",
+        "festival_rows_unspecified",
+        "generalized_anchors",
+        "internal_geometry_unmatched",
+        "multimodal",
+        "network_used",
+        "open_reference_anchor_count",
+        "open_reference_entities",
+        "private_geometry_browser",
+        "status",
+        "write_back"
+      ]
+    }
+  },
+  "runtime": {
+    "loaded": true,
+    "error": null,
+    "attributes": {
+      "m07": true,
+      "m08_m14": true,
+      "multimodal_event": true,
+      "deep_motor_continuity": true,
+      "territorial_interoperability": true,
+      "territorial_relational_memory": true,
+      "atlas_vivo_fala": true,
+      "fala_territorial_binding": true,
+      "atlas_vivo_visual": true,
+      "hypergraph": false,
+      "deep_relations": false,
+      "research_context": false,
+      "method_repertoire": false
+    },
+    "m07_operator_count": 31,
+    "probes": {
+      "research_call": {
+        "ok": true,
+        "type": "EvidenceBundle"
+      },
+      "fala_binding": {
+        "ok": true,
+        "nodes": 18,
+        "edges": 20
+      }
+    }
+  },
+  "hypergraph": {
+    "available": true,
+    "nodes": null,
+    "edges": null,
+    "node_types": {},
+    "edge_types": {},
+    "contract": {
+      "node_types": [
+        "AUTHOR",
+        "PERSON",
+        "COLLECTIVE",
+        "WORK",
+        "PROJECT",
+        "DOCUMENT",
+        "TEXT",
+        "BOOK",
+        "ARTICLE",
+        "PHOTO",
+        "IMAGE",
+        "VIDEO",
+        "VOICE",
+        "SOUND",
+        "MUSIC",
+        "OBJECT",
+        "ARTIFACT",
+        "BODY",
+        "GESTURE",
+        "PERFORMANCE",
+        "INSTALLATION",
+        "EVENT",
+        "PLACE",
+        "TERRITORY",
+        "ROUTE",
+        "TOPONYM",
+        "METHOD",
+        "DEVICE",
+        "TOOL",
+        "PROCESS",
+        "QUESTION",
+        "MEMORY",
+        "EPISODE",
+        "PATTERN",
+        "OUTCOME",
+        "DECISION",
+        "INSIGHT",
+        "CONCEPT",
+        "THEORY",
+        "EMOTION",
+        "ATMOSPHERE",
+        "AESTHETIC",
+        "SENSATION",
+        "EVIDENCE",
+        "RESEARCH_GAP"
+      ],
+      "edge_types": [
+        "AUTHORED_BY",
+        "LOCATED_IN",
+        "PART_OF",
+        "INSPIRED_BY",
+        "INFLUENCED_BY",
+        "DERIVED_FROM",
+        "APPLIED_IN",
+        "SUPPORTS",
+        "CONTRADICTS",
+        "EXPANDS",
+        "EXTENDS",
+        "REFINES",
+        "VALIDATED_BY",
+        "QUESTIONED_BY",
+        "OBSERVED_IN",
+        "RELATED_TO",
+        "ANALOGOUS_TO",
+        "ECHOES",
+        "RESONATES_WITH",
+        "SIMILAR_TO",
+        "CO_OCCURS",
+        "TEMPORALLY_LINKED",
+        "HISTORICALLY_LINKED",
+        "AESTHETICALLY_LINKED",
+        "TERRITORIALLY_LINKED",
+        "METHODOLOGICALLY_LINKED",
+        "CURATORIALLY_LINKED",
+        "SENSORIALLY_LINKED",
+        "EMOTIONALLY_LINKED",
+        "SUCCESSFUL_FOR",
+        "FAILED_FOR",
+        "DISCOVERED_THROUGH"
+      ],
+      "validation_states": [
+        "pending",
+        "validated",
+        "rejected",
+        "speculative"
+      ]
+    }
+  },
+  "corpus": {
+    "available": true,
+    "chunks": 252218,
+    "documents": 10961,
+    "error": null
+  },
+  "capability_classification": {
+    "deep_motor": {
+      "state": "ACTIVE_RUNTIME",
+      "branch": "CORE",
+      "runtime_attr": "deep_motor_continuity",
+      "module_candidates": [
+        "deep_motor_continuity"
+      ]
+    },
+    "m07_active_mesh": {
+      "state": "ACTIVE_RUNTIME",
+      "branch": "CORE",
+      "runtime_attr": "m07",
+      "module_candidates": [
+        "m07_active_mesh"
+      ]
+    },
+    "m08_m14_pipeline": {
+      "state": "ACTIVE_RUNTIME",
+      "branch": "CORE",
+      "runtime_attr": "m08_m14",
+      "module_candidates": [
+        "m08_m14_relational_pipeline"
+      ]
+    },
+    "multimodal": {
+      "state": "ACTIVE_RUNTIME",
+      "branch": "CORE",
+      "runtime_attr": "multimodal_event",
+      "module_candidates": [
+        "m07_multimodal_event",
+        "m07_visual_perception",
+        "m07_audio_perception"
+      ]
+    },
+    "territorial_relational_memory": {
+      "state": "ACTIVE_RUNTIME",
+      "branch": "CORE",
+      "runtime_attr": "territorial_relational_memory",
+      "module_candidates": [
+        "territorial_relational_memory"
+      ]
+    },
+    "atlas_vivo_fala": {
+      "state": "ACTIVE_RUNTIME",
+      "branch": "APPLICATION",
+      "runtime_attr": "atlas_vivo_fala",
+      "module_candidates": [
+        "atlas_vivo_fala"
+      ]
+    },
+    "fala_territorial_binding": {
+      "state": "ACTIVE_RUNTIME",
+      "branch": "APPLICATION",
+      "runtime_attr": "fala_territorial_binding",
+      "module_candidates": [
+        "fala_territorial_binding"
+      ]
+    },
+    "atlas_vivo_visual": {
+      "state": "ACTIVE_RUNTIME",
+      "branch": "APPLICATION",
+      "runtime_attr": "atlas_vivo_visual",
+      "module_candidates": [
+        "atlas_vivo_visual_projection"
+      ]
+    },
+    "hypergraph": {
+      "state": "PRESENT_NOT_RUNTIME_BOUND",
+      "branch": "CORE",
+      "runtime_attr": "hypergraph",
+      "module_candidates": [
+        "hypergraph"
+      ]
+    },
+    "deep_relations": {
+      "state": "PRESENT_NOT_RUNTIME_BOUND",
+      "branch": "CORE",
+      "runtime_attr": "deep_relations",
+      "module_candidates": [
+        "deep_relations"
+      ]
+    },
+    "research_context": {
+      "state": "PRESENT_NOT_RUNTIME_BOUND",
+      "branch": "CORE",
+      "runtime_attr": "research_context",
+      "module_candidates": [
+        "research_context"
+      ]
+    },
+    "method_repertoire": {
+      "state": "PRESENT_NOT_RUNTIME_BOUND",
+      "branch": "CORE",
+      "runtime_attr": "method_repertoire",
+      "module_candidates": [
+        "method_repertoire"
+      ]
+    }
+  },
+  "governance": {
+    "automatic_learning_detected": false,
+    "automatic_outreach_detected": false,
+    "external_network_used_by_audit": false,
+    "atlas_is_application_branch": true,
+    "fala_is_application_branch": true,
+    "webgl_is_application_projection": true
+  },
+  "gaps": [
+    {
+      "severity": "MEDIUM",
+      "area": "hypergraph",
+      "issue": "Core capability state is PRESENT_NOT_RUNTIME_BOUND."
+    },
+    {
+      "severity": "MEDIUM",
+      "area": "deep_relations",
+      "issue": "Core capability state is PRESENT_NOT_RUNTIME_BOUND."
+    },
+    {
+      "severity": "MEDIUM",
+      "area": "research_context",
+      "issue": "Core capability state is PRESENT_NOT_RUNTIME_BOUND."
+    },
+    {
+      "severity": "MEDIUM",
+      "area": "method_repertoire",
+      "issue": "Core capability state is PRESENT_NOT_RUNTIME_BOUND."
+    },
+    {
+      "severity": "REVIEW",
+      "area": "agents",
+      "issue": "Agent files exist, but this audit does not yet prove which agents are first-class runtime participants."
+    },
+    {
+      "severity": "REVIEW",
+      "area": "knowledge_deep",
+      "issue": "KNOWLEDGE_DEEP exists; runtime-level binding must be verified separately from mere file presence."
+    }
+  ],
+  "status": "MILK_CORE_ARCHITECTURE_AUDIT_MAX_CONFIRMED"
+}

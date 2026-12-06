@@ -1,0 +1,71 @@
+{
+  "status": "MILK_MULTIMODAL_EVENT_FUSION_MAX_CONFIRMED",
+  "graph": {
+    "previous_nodes": 6754,
+    "previous_edges": 8286,
+    "nodes": 6782,
+    "edges": 8338,
+    "fusion_nodes_manifest": 28,
+    "fusion_edges_manifest": 52,
+    "exact_accounting": true,
+    "idempotent": true
+  },
+  "queryable": {
+    "chunks": 92,
+    "context_items": 18,
+    "chunk_hits": 20,
+    "semantic_selector_methods": 2,
+    "selected_method_ids": [
+      "fusion:method:multimodal_event_fusion_max",
+      "fusion:method:sonic_visual_constellation"
+    ]
+  },
+  "applied_event": {
+    "text": true,
+    "image": true,
+    "audio": true,
+    "tri_modal_candidate_relations": 3,
+    "unanchored_semantic_relations": 0,
+    "unanchored_unknown_preserved": true,
+    "human_testimony_attributed": true,
+    "event_graph_mutation": false
+  },
+  "native_m07": {
+    "preserved": true,
+    "delegate_available": true,
+    "source_bundles_fabricated": false
+  },
+  "neural": {
+    "registered_candidates": 3,
+    "active_models": 0,
+    "automatic_training": false,
+    "automatic_download": false
+  },
+  "governance": {
+    "modality_sovereignty": true,
+    "no_forced_fusion": true,
+    "crossmodal_relation_requires_anchor_or_evidence": true,
+    "identity_inference": false,
+    "emotion_inference": false,
+    "punctum_inference": false,
+    "author_intent_inference": false,
+    "hidden_chain_of_thought_exposed": false,
+    "automatic_learning": false,
+    "automatic_outreach": false,
+    "network_used": false,
+    "external_execution": "DENY"
+  },
+  "preserved": {
+    "M07": 31,
+    "M08_M14": true,
+    "multimodal_event_composer": true,
+    "deep_motor": true,
+    "semantic_reasoning_selector": true,
+    "epistemic_fabric": true,
+    "sonic_total_art": true,
+    "visual_perception_deep": true,
+    "relational_creation_image_time": true,
+    "Atlas_FALA_application": true
+  },
+  "backup": "C:\\Users\\Utilizador\\MILK_AI_STATE_CANONICO\\_MILK_BACKUPS\\MULTIMODAL_FUSION_FIX1_20260927_230355"
+}

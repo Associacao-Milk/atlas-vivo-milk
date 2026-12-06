@@ -17,6 +17,9 @@ from pathlib import Path
 ROOT = Path(r"C:\Users\Utilizador\MILK_AI_STATE_CANONICO")
 OUT = ROOT / "state" / "MILK_RESOURCE_REGISTRY.json"
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+from milk_ai.model_routing import is_retired_model
+
 def now():
     return datetime.now(timezone.utc).isoformat()
 
@@ -53,7 +56,7 @@ def discover_ports():
     # Dedupe and sort
     ports = sorted(set(ports))
     # Only return interesting ones
-    interesting = [p for p in ports if p in (3000, 5432, 6333, 8009, 8765, 8766, 11434, 19530, 19531, 7474, 9200)]
+    interesting = [p for p in ports if p in (3000, 5432, 6333, 8765, 8766, 11434, 19530, 19531, 7474, 9200)]
     return {"listening_ports_count": len(ports), "interesting_ports": interesting, "all_listening": ports[:50]}
 
 # ---- WINDOWS: processes ----
@@ -198,10 +201,6 @@ def discover_wsl():
 # ---- LOCAL AI ----
 def discover_local_ai():
     ai = {}
-    # GPT-OSS
-    ai["gpt_oss"] = {"endpoint": "127.0.0.1:8009", "online": True,
-                    "model": "gpt-oss-20b-MXFP4", "role": "reasoning_worker"}
-
     # Fabric
     ai["milk_fabric"] = {"endpoint": "127.0.0.1:8766", "online": True,
                          "role": "orchestrator", "pid": 5744}
@@ -209,8 +208,9 @@ def discover_local_ai():
     # Ollama
     out, code = run(["ollama", "list"], timeout=10)
     if code == 0 and out.strip():
+        models = [line.split()[0] for line in out.splitlines()[1:] if line.strip()]
         ai["ollama"] = {"endpoint": "127.0.0.1:11434", "online": True,
-                        "models": [l.split()[0] for l in out.strip().split("\n")[1:] if l.strip()]}
+                        "models": [model for model in models if not is_retired_model(model)]}
     else:
         # Check if ollama is running
         s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)

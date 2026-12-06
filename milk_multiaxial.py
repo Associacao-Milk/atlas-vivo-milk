@@ -682,8 +682,8 @@ def ingestao_continua():
                         stats["duplicado"] += 1
                         continue
                     # Ingerir via pipeline canonico
-                    VENV = r"C:\Users\Utilizador\OneDrive\Área de Trabalho\MILK_AI\MILK_AI_CANONICA_1.2.0\.venv\Scripts\python.exe"
-                    SRC = r"C:\Users\Utilizador\OneDrive\Área de Trabalho\MILK_AI\MILK_AI_CANONICA_1.2.0\src"
+                    VENV = sys.executable
+                    SRC = str(STATE_DIR / "src")
                     env = os.environ.copy()
                     env["PYTHONPATH"] = SRC
                     result = subprocess.run(
@@ -730,8 +730,20 @@ def ingestao_continua():
                     rec_dup["provenance_paths"] = prov
                     with open(fp_dup, "w", encoding="utf-8") as f2:
                         json.dump(rec_dup, f2, ensure_ascii=False, separators=(",",":"))
-                    fp.unlink()
-                    duplicados_removidos += 1
+                    # MILK_NON_DESTRUCTIVE_DEDUP_V1
+                    # Possivel duplicado e preservado.
+                    # A relacao e registada para analise posterior.
+                    dedup_log = STATE_DIR / "state" / "dedup_candidates.jsonl"
+                    dedup_log.parent.mkdir(parents=True, exist_ok=True)
+                    with open(dedup_log, "a", encoding="utf-8") as _dl:
+                        _dl.write(json.dumps({
+                            "timestamp": datetime.datetime.now().isoformat(),
+                            "candidate": str(fp),
+                            "related_to": str(fp_dup),
+                            "reason": "prefix_text_hash_candidate",
+                            "action": "preserved_no_delete"
+                        }, ensure_ascii=False) + "\n")
+                    stats["duplicado_candidato_preservado"] += 1
                 else:
                     todos[texto_hash] = fp
             except Exception:
@@ -781,7 +793,7 @@ def gerar_conhecimento(analises, cruzamentos, ciclo):
                 "original_name": f"sintese_territorial_ciclo_{ciclo}.md",
                 "original_path": str(STATE_DIR / "biblioteca" / f"sintese_territorial_ciclo_{ciclo}.md"),
                 "ingested_at": datetime.datetime.now().isoformat(),
-                "author": "MILK IA (Eduardo Mauricio Vieira Cabral e Araujo)",
+                "author": "Eduardo Mauricio Vieira Cabral e Araujo (Eduardo Mauer)",
                 "responsible_entity": "Associacao MILK",
                 "document_type": "sintese_territorial",
                 "curatorial_device": "Atlas Vivo MILK",
@@ -837,7 +849,7 @@ def gerar_conhecimento(analises, cruzamentos, ciclo):
                 "source_id": f"sha256:{doc_sha}",
                 "original_name": f"sintese_gaps_ciclo_{ciclo}.md",
                 "ingested_at": datetime.datetime.now().isoformat(),
-                "author": "MILK IA (Eduardo Mauricio Vieira Cabral e Araujo)",
+                "author": "Eduardo Mauricio Vieira Cabral e Araujo (Eduardo Mauer)",
                 "responsible_entity": "Associacao MILK",
                 "document_type": "sintese_gaps",
                 "curatorial_device": "Atlas Vivo MILK",
@@ -899,12 +911,12 @@ def gerar_conhecimento(analises, cruzamentos, ciclo):
 # 5. CICLO COMPLETO
 # ============================================================================
 
-def ciclo_multiaxial(ciclo, amostra=None):
+def ciclo_multiaxial(ciclo, amostra=None, ingestir=True):
     """Ciclo completo: ingestao + analise multiaxial + testes + aprimoramento + geracao + revisao."""
     t0 = datetime.datetime.now()
 
     # 0. Ingestao continua + deduplicacao
-    ing = ingestao_continua()
+    ing = ingestao_continua() if ingestir else {"antes": sum(1 for _ in CORPUS.glob("*.json")), "depois": sum(1 for _ in CORPUS.glob("*.json")), "novos": 0, "duplicados_removidos": 0, "stats": {"skip": "ingestao_ja_executada_no_orquestrador"}}
 
     # 1. Revisao de arquivos
     revisao = revisao_arquivos()
@@ -948,8 +960,8 @@ def ciclo_multiaxial(ciclo, amostra=None):
         with open(indice_file, "r", encoding="utf-8") as f:
             idx = json.load(f)
         ciclos_ant = idx.get("ciclos", [])
-        if ciclos_ant:
-            delta = round(reg["intensidade_media"] - ciclos_ant[-1].get("intensidade", 0), 2)
+        if len(ciclos_ant) >= 2:
+            delta = round(reg["intensidade_media"] - ciclos_ant[-2].get("intensidade", 0), 2)
             evolucao = f"{'+' if delta >= 0 else ''}{delta} vs ciclo anterior"
 
     dur = (datetime.datetime.now() - t0).total_seconds()

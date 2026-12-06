@@ -1,0 +1,20 @@
+{
+  "status": "ATLAS_VIVO_WEBGL_TERRITORIAL_SEMANTICS_CONFIRMED",
+  "canonical_municipalities": 307,
+  "festival_rows_canonical": 609,
+  "festival_rows_open_reference": 67,
+  "festival_rows_unspecified": 1,
+  "open_reference_entities": 52,
+  "internal_geometry_unmatched": 25,
+  "generalized_anchors": 54,
+  "open_reference_anchor_count": 0,
+  "contacts_browser": false,
+  "private_geometry_browser": false,
+  "write_back": false,
+  "M07": 31,
+  "M08_M14": true,
+  "multimodal": true,
+  "FALA_territory": true,
+  "network_used": false,
+  "backup": "C:\\Users\\Utilizador\\MILK_AI_STATE_CANONICO\\_MILK_BACKUPS\\WEBGL_TERRITORIAL_SEMANTICS_20260927_174324"
+}

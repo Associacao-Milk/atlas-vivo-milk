@@ -1,0 +1,107 @@
+{
+  "schema": "milk.research.runtime.max.v1",
+  "status": "RESEARCH_RUNTIME_MAX_CONFIRMED",
+  "architecture": {
+    "retriever_preserved": true,
+    "corpus_preserved": true,
+    "hypergraph_runtime": true,
+    "method_repertoire_runtime": true,
+    "palavra_ritual_runtime": true,
+    "deep_relations_runtime": true,
+    "research_context_gate_runtime": true,
+    "research_before_reasoning": true,
+    "contradiction_preservation": true,
+    "research_gap_preservation": true,
+    "context_sent_to_local_synthesis": true,
+    "context_sent_to_remote_provider": false,
+    "automatic_learning": false,
+    "learning_firewall_bypassed": false,
+    "M01_M19_modified": false,
+    "network_used_by_patch": false,
+    "remote_push": false
+  },
+  "graph": {
+    "nodes": 130,
+    "edges": 75,
+    "capsules": 0,
+    "research_gaps": 3,
+    "discovery_paths": 0,
+    "contradictions_preserved": 1,
+    "outcome_edges": 0,
+    "temporal_links": 0,
+    "node_types": 12,
+    "edge_types": 6,
+    "modalities": 23
+  },
+  "repertoire_load": {
+    "method_nodes": 26,
+    "curatorial_work_nodes": 11,
+    "curatorial_device_nodes": 4,
+    "edges": 9,
+    "total_repertory_nodes": 41,
+    "addendum_nodes": 33,
+    "addendum_edges": 32,
+    "palavra_ritual_opening": {
+      "marker": "milk.palavra_ritual.opening.v1",
+      "nodes_added": 29,
+      "edges_added": 17,
+      "edges_skipped_missing_node": 0,
+      "canonical_source": "biblioteca/palavra_ritual/00_FONTE_CANONICA_PALAVRA_RITUAL.md",
+      "no_parallel_store": true,
+      "m01_m19_modified": false
+    }
+  },
+  "depth_load": {
+    "profiles_attached": 36,
+    "new_nodes_created": 24,
+    "new_edges_created": 18,
+    "deep_relations": 17,
+    "constellations": 7,
+    "research_gaps": 3
+  },
+  "tests": {
+    "dopafania": {
+      "has_context": true,
+      "references": [
+        "milk:dopafania",
+        "concept:dopafania",
+        "neuro:reward_prediction_error",
+        "neuro:dopaminergic_response"
+      ],
+      "graph_paths": [],
+      "contradictions": 0
+    },
+    "palavra_ritual": {
+      "has_context": true,
+      "reference_count": 12,
+      "graph_paths": []
+    },
+    "territory_toponymy": {
+      "has_context": true,
+      "reference_count": 5
+    },
+    "negative_gap": {
+      "has_context": false,
+      "research_gap_created": true
+    },
+    "real_milk_instance": {
+      "research_bridge_present": true,
+      "dopafania_context": true
+    }
+  },
+  "epistemic_contract": {
+    "documentary_evidence_remains_documentary": true,
+    "graph_relation_is_not_fact_equivalence": true,
+    "deep_relation_preserves_non_equivalence": true,
+    "contradiction_is_not_forced_into_consensus": true,
+    "gap_can_remain_unknown": true,
+    "depth_is_not_scalar_score": true,
+    "research_does_not_imply_learning": true,
+    "research_does_not_imply_publication": true
+  },
+  "privacy": {
+    "raw_question_persisted_by_bridge": false,
+    "question_hash_trace": true,
+    "full_sources_duplicated_in_graph": false
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "status": "TERRITORIAL_INTEROPERABILITY_CONFIRMED",
+  "layers": {
+    "festas_raw": 819,
+    "festas_active_unique": 677,
+    "festas_duplicate_rows_preserved": 141,
+    "festas_audit_rows_preserved": 1,
+    "juntas": 3248,
+    "juntas_unique_codes": 3248,
+    "juntas_unique_names": 3248,
+    "junta_municipalities": 307,
+    "camaras": 220,
+    "convites": 819,
+    "pendencias": 34,
+    "private_exact_festival_geometries": 591,
+    "active_festival_to_junta_links": 432
+  },
+  "juntas_contact_completeness": {
+    "email": 3248,
+    "telefone": 2940,
+    "morada": 3248,
+    "localidade": 3248,
+    "codigo_postal": 3248,
+    "NIF": 3248,
+    "presidente": 3248,
+    "site_oficial": 38,
+    "facebook": 52,
+    "instagram": 10
+  },
+  "festas_contact_completeness_active": {
+    "junta_email": 432,
+    "junta_telefone": 408,
+    "camara_email": 470,
+    "organizer_type": 623,
+    "organizer_contact": 643
+  },
+  "privacy": {
+    "contacts_public": false,
+    "exact_geometry_public": false,
+    "raw_polygon_public": false,
+    "contacts_in_reasoning_context_by_default": false
+  },
+  "runtime": {
+    "store_available": true,
+    "M07": 31,
+    "M08_M14": true,
+    "deep_motor": true,
+    "automatic_outreach": false,
+    "automatic_learning": false
+  },
+  "network_used": false,
+  "backup": "C:\\Users\\Utilizador\\MILK_AI_STATE_CANONICO\\_MILK_BACKUPS\\TERRITORIAL_INTEROPERABILITY_20260927_162449"
+}

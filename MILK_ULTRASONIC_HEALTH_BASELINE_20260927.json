@@ -1,0 +1,35 @@
+{
+  "schema": "milk.ultrasonic.health_baseline.v1",
+  "created": "2026-09-27",
+  "graph": {
+    "nodes": 6816,
+    "edges": 8375
+  },
+  "axis_statuses": {
+    "confirmed_result_lineage": "PASS",
+    "python_syntax_integrity": "PASS",
+    "json_schema_config_integrity": "PASS",
+    "secret_literal_hygiene": "PASS",
+    "static_network_surface_inventory": "PASS",
+    "canonical_graph_baseline": "PASS",
+    "hypergraph_structural_integrity": "PASS",
+    "core_runtime_surface_preservation": "PASS",
+    "loader_idempotence_and_graph_invariance": "PASS",
+    "full_cognitive_lazy_lifecycle": "PASS",
+    "semantic_selector_complexity_binding": "PASS",
+    "epistemic_fabric_operational_health": "PASS",
+    "queryable_memory_and_chunk_retrieval": "PASS",
+    "multimodal_fusion_contracts": "PASS",
+    "complexity_epistemic_contracts": "PASS",
+    "native_complexity_primitive_signatures": "PASS",
+    "neural_candidate_governance": "PASS",
+    "epistemic_label_integrity": "PASS",
+    "governance_sovereignty_invariants": "PASS",
+    "runtime_network_denial_probe": "PASS",
+    "final_graph_invariance": "PASS"
+  },
+  "overall": "HEALTHY",
+  "architecture_write": false,
+  "network_used": false,
+  "source_result": "MILK_ULTRASONIC_HYPER_MULTIAXIAL_HEALTH_MAX_CONFIRMED"
+}

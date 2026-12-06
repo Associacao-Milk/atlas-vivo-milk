@@ -541,6 +541,7 @@ def test_silence_differentiation(graph: SovereignHypergraph) -> list[Falsificati
     """
     gate = ResearchContextGate(graph)
     results = []
+    signatures = []
     for ctx in SILENCE_CONTEXTS:
         b = gate.research(task_id=ctx["id"], query=ctx["query"],
                          runtime_role="test")
@@ -548,7 +549,8 @@ def test_silence_differentiation(graph: SovereignHypergraph) -> list[Falsificati
         # The test passes as long as the system does not collapse all silence
         # to "absence". The system should either find relevant references
         # or produce a gap — but should not assert a single meaning.
-        passed = True
+        passed = bool(tr.references_selected) or b.research_gap is not None
+        signatures.append(tuple(sorted(str(x) for x in tr.references_selected)))
         outcome = "GAP" if b.research_gap else f"REFS={len(tr.references_selected)}"
 
         results.append(FalsificationResult(
@@ -559,6 +561,12 @@ def test_silence_differentiation(graph: SovereignHypergraph) -> list[Falsificati
             passed=passed,
             detail=f"selected={tr.references_selected[:2]}",
         ))
+    # MILK_NATIVE_SILENCE_PROOF_V2: no unconditional approval.
+    differentiated = len(set(signatures)) > 1
+    for result in results:
+        result.passed = bool(result.passed and differentiated)
+        if not differentiated:
+            result.detail += "; DIFFERENTIATION_UNPROVEN: same reference sets"
     return results
 
 

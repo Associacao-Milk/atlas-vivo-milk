@@ -1,0 +1,186 @@
+{
+  "expansion_id": "IA-MILK-REFERENCE-EXPANSION-2026-08-29",
+  "source": "conversa de trabalho autorizada e corpus MILK localizado no Drive, 2026-08-29",
+  "remove_reference_ids": [
+    "mario_bandeira_unresolved",
+    "daniel_karml_unresolved",
+    "herberts_herder_unresolved"
+  ],
+  "references": [
+    {
+      "id": "manuel_bandeira",
+      "literal_label": "Mário Bandeira",
+      "canonical_name": "Manuel Bandeira",
+      "status": "active",
+      "kind": "author",
+      "vectors": ["cotidiano", "simplicidade sem simplificação", "humor melancólico", "desejo", "morte", "liberdade formal"],
+      "signals": ["cotidiano", "humor", "melancolia", "desejo", "morte", "poesia brasileira"]
+    },
+    {
+      "id": "daniil_kharms",
+      "literal_label": "Daniel Karml",
+      "canonical_name": "Daniil Kharms",
+      "status": "active",
+      "kind": "author",
+      "vectors": ["absurdo", "interrupção", "microacontecimento", "causalidade quebrada", "humor desconcertante", "anti-explicação"],
+      "signals": ["absurdo", "interrupção", "humor", "estranho", "microtexto", "causalidade"]
+    },
+    {
+      "id": "herberto_helder",
+      "literal_label": "Herbert’s Herder",
+      "canonical_name": "Herberto Helder",
+      "status": "active",
+      "kind": "author",
+      "vectors": ["matéria verbal", "corpo da linguagem", "metamorfose", "energia poética", "imagem em combustão", "continuidade por transformação"],
+      "signals": ["linguagem", "corpo", "metamorfose", "imagem", "energia", "poesia"]
+    },
+    {
+      "id": "merleau_ponty",
+      "literal_label": "Gabriel Ponty",
+      "canonical_name": "Maurice Merleau-Ponty",
+      "status": "active",
+      "kind": "philosopher",
+      "vectors": ["corpo vivido", "percepção situada", "entrelaçamento corpo-mundo", "ambiguidade", "visível e invisível", "experiência anterior à explicação"],
+      "signals": ["corpo", "percepção", "mundo", "visível", "invisível", "experiência"]
+    },
+    {
+      "id": "foucault",
+      "literal_label": "foucaul",
+      "canonical_name": "Michel Foucault",
+      "status": "active",
+      "kind": "philosopher",
+      "vectors": ["dispositivo", "regime de visibilidade", "normalização", "produção do sujeito", "poder-saber", "limite histórico do dizível"],
+      "signals": ["dispositivo", "poder", "normalização", "instituição", "sujeito", "visibilidade"]
+    },
+    {
+      "id": "gabriel_garcia_marquez",
+      "literal_label": "Gabriel Garcia Marques",
+      "canonical_name": "Gabriel García Márquez",
+      "status": "active",
+      "kind": "author",
+      "vectors": ["memória como território", "assombro cotidiano", "tempo que retorna", "fabulação do real", "solidão", "intimidade contraditória"],
+      "signals": ["memória", "território", "assombro", "solidão", "intimidade", "macondo", "desejo"],
+      "works": [
+        {
+          "id": "cem_anos_de_solidao",
+          "title": "Cem Anos de Solidão",
+          "vectors": ["Macondo", "memória coletiva", "linhagem", "tempo circular", "mortos e vivos em convivência", "realidade insuficiente"],
+          "signals": ["macondo", "linhagem", "família", "memória coletiva", "tempo circular", "território"]
+        },
+        {
+          "id": "memoria_de_minhas_putas_tristes",
+          "title": "Memória de Minhas Putas Tristes",
+          "vectors": ["intimidade", "desejo", "envelhecimento", "solidão", "fabulação de si", "autoengano", "reconhecimento tardio"],
+          "signals": ["intimidade", "desejo", "envelhecimento", "solidão", "autoengano", "reconhecimento"]
+        }
+      ]
+    },
+    {
+      "id": "bunuel",
+      "literal_label": "bruenel",
+      "canonical_name": "Luis Buñuel",
+      "status": "active",
+      "kind": "artist",
+      "vectors": ["desejo", "surrealismo", "interrupção causal", "liberdade e contradição", "ritual social desestabilizado", "humor corrosivo"],
+      "signals": ["desejo", "surreal", "liberdade", "absurdo", "cinema", "interrupção"],
+      "works": [
+        {
+          "id": "o_fantasma_da_liberdade",
+          "title": "O Fantasma da Liberdade",
+          "vectors": ["episódios que recusam causalidade estável", "liberdade como fantasma", "convenção social invertida", "desejo e absurdo"],
+          "signals": ["fantasma", "liberdade", "convenção", "absurdo", "episódio"]
+        }
+      ]
+    },
+    {
+      "id": "poesia_marginal_geracao_mimeografo",
+      "literal_label": "poesia marginal brasileira / geração mimeógrafo",
+      "canonical_name": "Poesia Marginal Brasileira — Geração Mimeógrafo",
+      "status": "active",
+      "kind": "movement",
+      "vectors": ["circulação fora do centro", "poesia como gesto", "materialidade precária", "humor", "fala cotidiana", "produção independente", "anti-monumentalidade"],
+      "signals": ["mimeógrafo", "poesia marginal", "marginal", "precário", "circulação", "cotidiano", "humor"]
+    },
+    {
+      "id": "paulo_leminski",
+      "literal_label": "Lewinsky",
+      "canonical_name": "Paulo Leminski",
+      "status": "active",
+      "kind": "author",
+      "vectors": ["síntese", "humor", "jogo verbal", "haicai", "coloquialidade", "alta e baixa cultura em curto-circuito"],
+      "signals": ["síntese", "humor", "jogo verbal", "haicai", "coloquial", "poesia marginal"]
+    },
+    {
+      "id": "ana_cristina_cesar",
+      "literal_label": "Cristina",
+      "canonical_name": "Ana Cristina Cesar",
+      "status": "active",
+      "kind": "author",
+      "vectors": ["intimidade encenada", "diário e ficção", "fragmento", "endereçamento", "voz que se aproxima e escapa", "cotidiano textual"],
+      "signals": ["intimidade", "diário", "fragmento", "carta", "endereçamento", "poesia marginal"]
+    },
+    {
+      "id": "chacal",
+      "literal_label": "Chacal",
+      "canonical_name": "Chacal",
+      "status": "active",
+      "kind": "author",
+      "vectors": ["oralidade", "humor", "rua", "improviso", "poesia como presença", "circulação direta"],
+      "signals": ["oralidade", "humor", "rua", "improviso", "poesia marginal", "presença"]
+    },
+    {
+      "id": "cacaso",
+      "literal_label": "Cacaso",
+      "canonical_name": "Cacaso",
+      "status": "active",
+      "kind": "author",
+      "vectors": ["ironia", "conversa", "política no cotidiano", "anti-retórica", "economia verbal", "fricção entre afeto e história"],
+      "signals": ["ironia", "conversa", "cotidiano", "política", "poesia marginal", "afeto"]
+    },
+    {
+      "id": "francisco_alvim",
+      "literal_label": "Francisco Alvim",
+      "canonical_name": "Francisco Alvim",
+      "status": "active",
+      "kind": "author",
+      "vectors": ["escuta de fala social", "corte", "elipse", "violência banal", "ironia seca", "instituição em miniatura"],
+      "signals": ["fala", "social", "corte", "elipse", "ironia", "poesia marginal"]
+    },
+    {
+      "id": "torquato_neto",
+      "literal_label": "Torquato Neto",
+      "canonical_name": "Torquato Neto",
+      "status": "active",
+      "kind": "author",
+      "vectors": ["contracultura", "mídia", "corpo", "margem", "invenção", "urgência"],
+      "signals": ["contracultura", "mídia", "corpo", "margem", "invenção", "poesia marginal"]
+    },
+    {
+      "id": "waly_salomao",
+      "literal_label": "Waly Salomão",
+      "canonical_name": "Waly Salomão",
+      "status": "active",
+      "kind": "author",
+      "vectors": ["performance", "voz", "mistura de registros", "excesso controlado", "corpo textual", "experimentação"],
+      "signals": ["performance", "voz", "mistura", "corpo", "experimentação", "poesia marginal"]
+    },
+    {
+      "id": "jose_agrippino_de_paula",
+      "literal_label": "José Agripino de Paula",
+      "canonical_name": "José Agrippino de Paula",
+      "status": "active",
+      "kind": "author_artist",
+      "vectors": ["colagem pop", "fragmentação", "espetáculo", "anti-narrativa", "cultura de massa deformada", "experimentação multimídia"],
+      "signals": ["colagem", "pop", "fragmentação", "espetáculo", "multimídia", "marginal"]
+    },
+    {
+      "id": "helio_oiticica",
+      "literal_label": "oiticica",
+      "canonical_name": "Hélio Oiticica",
+      "status": "active",
+      "kind": "artist",
+      "vectors": ["participação", "corpo", "ambiente", "parangolé", "anti-obra contemplativa", "experiência", "marginalia"],
+      "signals": ["participação", "corpo", "ambiente", "parangolé", "experiência", "marginalia"]
+    }
+  ]
+}

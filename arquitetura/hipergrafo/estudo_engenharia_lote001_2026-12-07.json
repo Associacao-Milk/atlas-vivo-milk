@@ -1,0 +1,2709 @@
+{
+ "versao": "1.0",
+ "lote": "drive_lote001",
+ "data": "2026-12-07",
+ "definicao": "H = (V, E, w) — hipergrafo dirigido ponderado; w(no) = soma de evidencias; w(aresta) = forca da relacao",
+ "schema_pesos": {
+  "documento": "1.0 fixo (fonte primaire)",
+  "conceito": "1.0 + 0.5 por mencao adicional",
+  "aresta documenta": "0.5",
+  "aresta pertence": "1.0"
+ },
+ "estatisticas": {
+  "documentos": 5,
+  "conceitos": 109,
+  "nos_total": 120,
+  "arestas": 248,
+  "camadas": {
+   "geral": 98,
+   "maiss_governanca": 3,
+   "camada_legal": 2,
+   "motor_cognitivo": 4,
+   "eixo_territorial": 1,
+   "camada_invisivel_reservada": 1
+  }
+ },
+ "V": [
+  {
+   "id": "doc:16nUvpkooSYBZl06XSwByQzCHs2zB5xdLugGXd_hL0dw",
+   "tipo": "documento",
+   "nome": "(sem titulo)",
+   "peso": 1.0,
+   "fonte": "drive_lote001"
+  },
+  {
+   "id": "doc:1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+   "tipo": "documento",
+   "nome": "ASSOCIAÇÃO MILK — MOVIMENTO DE INTERVENÇÕES E LINGUAGENS KULTURAIS E ARTE",
+   "peso": 1.0,
+   "fonte": "drive_lote001"
+  },
+  {
+   "id": "doc:1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E",
+   "tipo": "documento",
+   "nome": "MILK — RECONSTITUIÇÃO DOCUMENTAL FIEL DA ARQUITECTURA AUTORAL, AGENTES E MOTORES",
+   "peso": 1.0,
+   "fonte": "drive_lote001"
+  },
+  {
+   "id": "doc:1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s",
+   "tipo": "documento",
+   "nome": "PROTOCOLO DE INGESTÃO E TREINO — MILK IA / CORPUS EDUARDO MAUER",
+   "peso": 1.0,
+   "fonte": "drive_lote001"
+  },
+  {
+   "id": "doc:1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A",
+   "tipo": "documento",
+   "nome": "ASSOCIAÇÃO MILK — MOVIMENTO DE INTERVENÇÕES E LINGUAGENS KULTURAIS E ARTE",
+   "peso": 1.0,
+   "fonte": "drive_lote001"
+  },
+  {
+   "id": "no:associação milk — movimento de intervenções e linguagens kulturais e arte",
+   "tipo": "conceito",
+   "nome": "ASSOCIAÇÃO MILK — MOVIMENTO DE INTERVENÇÕES E LINGUAGENS KULTURAIS E ARTE",
+   "peso": 2.0,
+   "camada": "geral",
+   "docs": [
+    "1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+    "1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A"
+   ]
+  },
+  {
+   "id": "no:atlas vivo milk",
+   "tipo": "conceito",
+   "nome": "ATLAS VIVO MILK",
+   "peso": 2.0,
+   "camada": "geral",
+   "docs": [
+    "1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+    "1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A"
+   ]
+  },
+  {
+   "id": "no:índice fundacional e protocolo de reescrita documental",
+   "tipo": "conceito",
+   "nome": "ÍNDICE FUNDACIONAL E PROTOCOLO DE REESCRITA DOCUMENTAL",
+   "peso": 2.0,
+   "camada": "maiss_governanca",
+   "docs": [
+    "1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+    "1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A"
+   ]
+  },
+  {
+   "id": "no:1. finalidade",
+   "tipo": "conceito",
+   "nome": "1. FINALIDADE",
+   "peso": 2.0,
+   "camada": "geral",
+   "docs": [
+    "1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+    "1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A"
+   ]
+  },
+  {
+   "id": "no:2. princípios fundacionais",
+   "tipo": "conceito",
+   "nome": "2. PRINCÍPIOS FUNDACIONAIS",
+   "peso": 2.0,
+   "camada": "geral",
+   "docs": [
+    "1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+    "1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A"
+   ]
+  },
+  {
+   "id": "no:2.1. leitura do mundo antes da leitura da palavra",
+   "tipo": "conceito",
+   "nome": "2.1. Leitura do mundo antes da leitura da palavra",
+   "peso": 2.0,
+   "camada": "geral",
+   "docs": [
+    "1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+    "1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A"
+   ]
+  },
+  {
+   "id": "no:2.2. pesquisa participativa e conhecimento situado",
+   "tipo": "conceito",
+   "nome": "2.2. Pesquisa participativa e conhecimento situado",
+   "peso": 2.0,
+   "camada": "geral",
+   "docs": [
+    "1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+    "1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A"
+   ]
+  },
+  {
+   "id": "no:2.3. cultura, arte e escuta",
+   "tipo": "conceito",
+   "nome": "2.3. Cultura, arte e escuta",
+   "peso": 2.0,
+   "camada": "geral",
+   "docs": [
+    "1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+    "1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A"
+   ]
+  },
+  {
+   "id": "no:2.4. acessibilidade e linguagem clara",
+   "tipo": "conceito",
+   "nome": "2.4. Acessibilidade e linguagem clara",
+   "peso": 2.0,
+   "camada": "geral",
+   "docs": [
+    "1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+    "1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A"
+   ]
+  },
+  {
+   "id": "no:2.5. interseccionalidade e data feminism",
+   "tipo": "conceito",
+   "nome": "2.5. Interseccionalidade e Data Feminism",
+   "peso": 2.0,
+   "camada": "geral",
+   "docs": [
+    "1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+    "1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A"
+   ]
+  },
+  {
+   "id": "no:2.6. grounded theory e método comparativo",
+   "tipo": "conceito",
+   "nome": "2.6. Grounded theory e método comparativo",
+   "peso": 2.0,
+   "camada": "geral",
+   "docs": [
+    "1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+    "1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A"
+   ]
+  },
+  {
+   "id": "no:3. arquitectura temática",
+   "tipo": "conceito",
+   "nome": "3. ARQUITECTURA TEMÁTICA",
+   "peso": 2.0,
+   "camada": "geral",
+   "docs": [
+    "1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+    "1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A"
+   ]
+  },
+  {
+   "id": "no:3.1. académico e científico",
+   "tipo": "conceito",
+   "nome": "3.1. Académico e Científico",
+   "peso": 2.0,
+   "camada": "geral",
+   "docs": [
+    "1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+    "1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A"
+   ]
+  },
+  {
+   "id": "no:3.2. cultural, arte e curadoria",
+   "tipo": "conceito",
+   "nome": "3.2. Cultural, Arte e Curadoria",
+   "peso": 2.0,
+   "camada": "geral",
+   "docs": [
+    "1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+    "1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A"
+   ]
+  },
+  {
+   "id": "no:3.3. institucional e jurídico",
+   "tipo": "conceito",
+   "nome": "3.3. Institucional e Jurídico",
+   "peso": 2.0,
+   "camada": "camada_legal",
+   "docs": [
+    "1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+    "1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A"
+   ]
+  },
+  {
+   "id": "no:3.4. metodologias territoriais",
+   "tipo": "conceito",
+   "nome": "3.4. Metodologias Territoriais",
+   "peso": 2.0,
+   "camada": "geral",
+   "docs": [
+    "1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+    "1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A"
+   ]
+  },
+  {
+   "id": "no:3.5. textos públicos e narrativos",
+   "tipo": "conceito",
+   "nome": "3.5. Textos Públicos e Narrativos",
+   "peso": 2.0,
+   "camada": "geral",
+   "docs": [
+    "1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+    "1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A"
+   ]
+  },
+  {
+   "id": "no:3.6. códigos separados",
+   "tipo": "conceito",
+   "nome": "3.6. Códigos separados",
+   "peso": 2.0,
+   "camada": "geral",
+   "docs": [
+    "1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+    "1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A"
+   ]
+  },
+  {
+   "id": "no:4. regras de reescrita",
+   "tipo": "conceito",
+   "nome": "4. REGRAS DE REESCRITA",
+   "peso": 2.0,
+   "camada": "geral",
+   "docs": [
+    "1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+    "1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A"
+   ]
+  },
+  {
+   "id": "no:5. proveniência e rastreabilidade",
+   "tipo": "conceito",
+   "nome": "5. PROVENIÊNCIA E RASTREABILIDADE",
+   "peso": 2.0,
+   "camada": "geral",
+   "docs": [
+    "1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+    "1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A"
+   ]
+  },
+  {
+   "id": "no:6. controlo de qualidade",
+   "tipo": "conceito",
+   "nome": "6. CONTROLO DE QUALIDADE",
+   "peso": 2.0,
+   "camada": "geral",
+   "docs": [
+    "1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+    "1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A"
+   ]
+  },
+  {
+   "id": "no:7. estrutura de saída",
+   "tipo": "conceito",
+   "nome": "7. ESTRUTURA DE SAÍDA",
+   "peso": 2.0,
+   "camada": "geral",
+   "docs": [
+    "1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+    "1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A"
+   ]
+  },
+  {
+   "id": "no:00_indice_e_proveniencia",
+   "tipo": "conceito",
+   "nome": "00_INDICE_E_PROVENIENCIA",
+   "peso": 2.0,
+   "camada": "geral",
+   "docs": [
+    "1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+    "1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A"
+   ]
+  },
+  {
+   "id": "no:01_academico_cientifico",
+   "tipo": "conceito",
+   "nome": "01_ACADEMICO_CIENTIFICO",
+   "peso": 2.0,
+   "camada": "geral",
+   "docs": [
+    "1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+    "1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A"
+   ]
+  },
+  {
+   "id": "no:02_cultural_arte_curadoria",
+   "tipo": "conceito",
+   "nome": "02_CULTURAL_ARTE_CURADORIA",
+   "peso": 2.0,
+   "camada": "geral",
+   "docs": [
+    "1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+    "1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A"
+   ]
+  },
+  {
+   "id": "no:03_institucional_juridico",
+   "tipo": "conceito",
+   "nome": "03_INSTITUCIONAL_JURIDICO",
+   "peso": 2.0,
+   "camada": "camada_legal",
+   "docs": [
+    "1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+    "1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A"
+   ]
+  },
+  {
+   "id": "no:04_metodologias",
+   "tipo": "conceito",
+   "nome": "04_METODOLOGIAS",
+   "peso": 2.0,
+   "camada": "geral",
+   "docs": [
+    "1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+    "1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A"
+   ]
+  },
+  {
+   "id": "no:05_publico_narrativo",
+   "tipo": "conceito",
+   "nome": "05_PUBLICO_NARRATIVO",
+   "peso": 2.0,
+   "camada": "geral",
+   "docs": [
+    "1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+    "1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A"
+   ]
+  },
+  {
+   "id": "no:06_codigos_separados_nao_reescritos",
+   "tipo": "conceito",
+   "nome": "06_CODIGOS_SEPARADOS_NAO_REESCRITOS",
+   "peso": 2.0,
+   "camada": "geral",
+   "docs": [
+    "1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+    "1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A"
+   ]
+  },
+  {
+   "id": "no:8. estado de execução",
+   "tipo": "conceito",
+   "nome": "8. ESTADO DE EXECUÇÃO",
+   "peso": 2.0,
+   "camada": "geral",
+   "docs": [
+    "1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+    "1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A"
+   ]
+  },
+  {
+   "id": "no:milk — reconstituição documental fiel da arquitectura autoral, agentes e motores",
+   "tipo": "conceito",
+   "nome": "MILK — RECONSTITUIÇÃO DOCUMENTAL FIEL DA ARQUITECTURA AUTORAL, AGENTES E MOTORES",
+   "peso": 1.5,
+   "camada": "motor_cognitivo",
+   "docs": [
+    "1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E"
+   ]
+  },
+  {
+   "id": "no:a. documento mestre original lido",
+   "tipo": "conceito",
+   "nome": "A. DOCUMENTO MESTRE ORIGINAL LIDO",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E"
+   ]
+  },
+  {
+   "id": "no:b. m1ma — identidade autoral recuperada",
+   "tipo": "conceito",
+   "nome": "B. M1MA — IDENTIDADE AUTORAL RECUPERADA",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E"
+   ]
+  },
+  {
+   "id": "no:16 capacidades identificadas no mapa v0:",
+   "tipo": "conceito",
+   "nome": "16 capacidades identificadas no mapa V0:",
+   "peso": 1.5,
+   "camada": "eixo_territorial",
+   "docs": [
+    "1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E"
+   ]
+  },
+  {
+   "id": "no:m1ma.source_preservation",
+   "tipo": "conceito",
+   "nome": "M1MA.SOURCE_PRESERVATION",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E"
+   ]
+  },
+  {
+   "id": "no:m1ma.multilayer_annotation",
+   "tipo": "conceito",
+   "nome": "M1MA.MULTILAYER_ANNOTATION",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E"
+   ]
+  },
+  {
+   "id": "no:m1ma.authorial_signature",
+   "tipo": "conceito",
+   "nome": "M1MA.AUTHORIAL_SIGNATURE",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E"
+   ]
+  },
+  {
+   "id": "no:m1ma.creative_genesis",
+   "tipo": "conceito",
+   "nome": "M1MA.CREATIVE_GENESIS",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E"
+   ]
+  },
+  {
+   "id": "no:m1ma.rhetoric_prosody",
+   "tipo": "conceito",
+   "nome": "M1MA.RHETORIC_PROSODY",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E"
+   ]
+  },
+  {
+   "id": "no:m1ma.temporal_epiphany",
+   "tipo": "conceito",
+   "nome": "M1MA.TEMPORAL_EPIPHANY",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E"
+   ]
+  },
+  {
+   "id": "no:m1ma.spatial_semiotic_graph",
+   "tipo": "conceito",
+   "nome": "M1MA.SPATIAL_SEMIOTIC_GRAPH",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E"
+   ]
+  },
+  {
+   "id": "no:m1ma.paralogy_diffraction",
+   "tipo": "conceito",
+   "nome": "M1MA.PARALOGY_DIFFRACTION",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E"
+   ]
+  },
+  {
+   "id": "no:m1ma.authorial_critic_novelty",
+   "tipo": "conceito",
+   "nome": "M1MA.AUTHORIAL_CRITIC_NOVELTY",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E"
+   ]
+  },
+  {
+   "id": "no:m1ma.curatorial_device_generator",
+   "tipo": "conceito",
+   "nome": "M1MA.CURATORIAL_DEVICE_GENERATOR",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E"
+   ]
+  },
+  {
+   "id": "no:m1ma.sussurro_curatorial_adapter",
+   "tipo": "conceito",
+   "nome": "M1MA.SUSSURRO_CURATORIAL_ADAPTER",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E"
+   ]
+  },
+  {
+   "id": "no:m1ma.rights_consent_authority",
+   "tipo": "conceito",
+   "nome": "M1MA.RIGHTS_CONSENT_AUTHORITY",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E"
+   ]
+  },
+  {
+   "id": "no:m1ma.interop_export",
+   "tipo": "conceito",
+   "nome": "M1MA.INTEROP_EXPORT",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E"
+   ]
+  },
+  {
+   "id": "no:m1ma.v14d_readonly_adapter",
+   "tipo": "conceito",
+   "nome": "M1MA.V14D_READONLY_ADAPTER",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E"
+   ]
+  },
+  {
+   "id": "no:m1ma.evidence_discipline",
+   "tipo": "conceito",
+   "nome": "M1MA.EVIDENCE_DISCIPLINE",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E"
+   ]
+  },
+  {
+   "id": "no:m1ma.ai_transparency_receipt",
+   "tipo": "conceito",
+   "nome": "M1MA.AI_TRANSPARENCY_RECEIPT",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E"
+   ]
+  },
+  {
+   "id": "no:c. mais — contrato próprio, não redutível a conector",
+   "tipo": "conceito",
+   "nome": "C. MAIS — CONTRATO PRÓPRIO, NÃO REDUTÍVEL A CONECTOR",
+   "peso": 1.5,
+   "camada": "maiss_governanca",
+   "docs": [
+    "1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E"
+   ]
+  },
+  {
+   "id": "no:d. canoodle: motor autoral real encontrado",
+   "tipo": "conceito",
+   "nome": "D. CANOODLE: MOTOR AUTORAL REAL ENCONTRADO",
+   "peso": 1.5,
+   "camada": "motor_cognitivo",
+   "docs": [
+    "1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E"
+   ]
+  },
+  {
+   "id": "no:e. episteme/bodger/badger: motor real encontrado",
+   "tipo": "conceito",
+   "nome": "E. EPISTEME/BODGER/BADGER: MOTOR REAL ENCONTRADO",
+   "peso": 1.5,
+   "camada": "motor_cognitivo",
+   "docs": [
+    "1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E"
+   ]
+  },
+  {
+   "id": "no:f. nincompoop: identidade documental com prova cruzada",
+   "tipo": "conceito",
+   "nome": "F. NINCOMPOOP: IDENTIDADE DOCUMENTAL COM PROVA CRUZADA",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E"
+   ]
+  },
+  {
+   "id": "no:g. especialistas e conselhos efetivamente encontrados",
+   "tipo": "conceito",
+   "nome": "G. ESPECIALISTAS E CONSELHOS EFETIVAMENTE ENCONTRADOS",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E"
+   ]
+  },
+  {
+   "id": "no:presença de artefacto != agente ativo; documento != implementação; teste local != qualific",
+   "tipo": "conceito",
+   "nome": "PRESENÇA DE ARTEFACTO != AGENTE ATIVO; DOCUMENTO != IMPLEMENTAÇÃO; TESTE LOCAL != QUALIFICAÇÃO CANÓNICA.",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E"
+   ]
+  },
+  {
+   "id": "no:h. outros núcleos existentes, a não apagar",
+   "tipo": "conceito",
+   "nome": "H. OUTROS NÚCLEOS EXISTENTES, A NÃO APAGAR",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E"
+   ]
+  },
+  {
+   "id": "no:i. as três identidades e o seu sistema mais amplo",
+   "tipo": "conceito",
+   "nome": "I. AS TRÊS IDENTIDADES E O SEU SISTEMA MAIS AMPLO",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E"
+   ]
+  },
+  {
+   "id": "no:j. sequência de recuperação e ensaios por capacidade (não executada agora)",
+   "tipo": "conceito",
+   "nome": "J. SEQUÊNCIA DE RECUPERAÇÃO E ENSAIOS POR CAPACIDADE (NÃO EXECUTADA AGORA)",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E"
+   ]
+  },
+  {
+   "id": "no:k. operações desta passagem",
+   "tipo": "conceito",
+   "nome": "K. OPERAÇÕES DESTA PASSAGEM",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E"
+   ]
+  },
+  {
+   "id": "no:l. atualização 2026-11-13 — integração real do canoodle executada (fase f8 autorizada via ",
+   "tipo": "conceito",
+   "nome": "L. ATUALIZAÇÃO 2026-11-13 — INTEGRAÇÃO REAL DO CANOODLE EXECUTADA (FASE F8 AUTORIZADA VIA GATE G9)",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E"
+   ]
+  },
+  {
+   "id": "no:l.1 modo de operação",
+   "tipo": "conceito",
+   "nome": "L.1 MODO DE OPERAÇÃO",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E"
+   ]
+  },
+  {
+   "id": "no:l.2 ficheiros criados (novos, aditivos)",
+   "tipo": "conceito",
+   "nome": "L.2 FICHEIROS CRIADOS (NOVOS, ADITIVOS)",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E"
+   ]
+  },
+  {
+   "id": "no:1. payload/src/milk_ai/canoodle_integration_real.py — 34.297 bytes, 957 linhas",
+   "tipo": "conceito",
+   "nome": "1. payload/src/milk_ai/canoodle_integration_real.py — 34.297 bytes, 957 linhas",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E"
+   ]
+  },
+  {
+   "id": "no:2. payload/tests/test_canoodle_integration_real.py — 23.862 bytes, 500+ linhas",
+   "tipo": "conceito",
+   "nome": "2. payload/tests/test_canoodle_integration_real.py — 23.862 bytes, 500+ linhas",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E"
+   ]
+  },
+  {
+   "id": "no:3. payload/run_canoodle_integration.py — 3.639 bytes, 100 linhas",
+   "tipo": "conceito",
+   "nome": "3. payload/run_canoodle_integration.py — 3.639 bytes, 100 linhas",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E"
+   ]
+  },
+  {
+   "id": "no:4. payload/reports/canoodle_real_integration_report_20261113.md — 16.168 bytes",
+   "tipo": "conceito",
+   "nome": "4. payload/reports/CANOODLE_REAL_INTEGRATION_REPORT_20261113.md — 16.168 bytes",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E"
+   ]
+  },
+  {
+   "id": "no:5. payload/reports/canoodle_integration_execution_20261113.json — 12.955 bytes",
+   "tipo": "conceito",
+   "nome": "5. payload/reports/CANOODLE_INTEGRATION_EXECUTION_20261113.json — 12.955 bytes",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E"
+   ]
+  },
+  {
+   "id": "no:l.3 resultados verificáveis da execução (2026-11-13t20:13:29 utc)",
+   "tipo": "conceito",
+   "nome": "L.3 RESULTADOS VERIFICÁVEIS DA EXECUÇÃO (2026-11-13T20:13:29 UTC)",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E"
+   ]
+  },
+  {
+   "id": "no:1. 5d94cefe... — canoodle_delta + hypergraph — read_only",
+   "tipo": "conceito",
+   "nome": "1. 5d94cefe... — canoodle_delta + hypergraph — READ_ONLY",
+   "peso": 1.5,
+   "camada": "motor_cognitivo",
+   "docs": [
+    "1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E"
+   ]
+  },
+  {
+   "id": "no:2. 16d94b53... — canoodle_delta + bodger — read_only",
+   "tipo": "conceito",
+   "nome": "2. 16d94b53... — canoodle_delta + bodger — READ_ONLY",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E"
+   ]
+  },
+  {
+   "id": "no:3. 1dadd13b... — canoodle_delta + badger — read_only",
+   "tipo": "conceito",
+   "nome": "3. 1dadd13b... — canoodle_delta + badger — READ_ONLY",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E"
+   ]
+  },
+  {
+   "id": "no:4. a00efbb7... — canoodle_delta + cdp_protocol — read_only",
+   "tipo": "conceito",
+   "nome": "4. a00efbb7... — canoodle_delta + cdp_protocol — READ_ONLY",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E"
+   ]
+  },
+  {
+   "id": "no:5. 37ce1ef8... — canoodle_delta + bodger + badger — shadow",
+   "tipo": "conceito",
+   "nome": "5. 37ce1ef8... — canoodle_delta + bodger + badger — SHADOW",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E"
+   ]
+  },
+  {
+   "id": "no:l.5 componentes ainda em falta (bloqueantes para produção completa)",
+   "tipo": "conceito",
+   "nome": "L.5 COMPONENTES AINDA EM FALTA (BLOQUEANTES PARA PRODUÇÃO COMPLETA)",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E"
+   ]
+  },
+  {
+   "id": "no:l.6 repositório codeberg",
+   "tipo": "conceito",
+   "nome": "L.6 REPOSITÓRIO CODEBERG",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E"
+   ]
+  },
+  {
+   "id": "no:l.7 preservação",
+   "tipo": "conceito",
+   "nome": "L.7 PRESERVAÇÃO",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E"
+   ]
+  },
+  {
+   "id": "no:protocolo de ingestão e treino — milk ia / corpus eduardo mauer",
+   "tipo": "conceito",
+   "nome": "PROTOCOLO DE INGESTÃO E TREINO — MILK IA / CORPUS EDUARDO MAUER",
+   "peso": 1.5,
+   "camada": "maiss_governanca",
+   "docs": [
+    "1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s"
+   ]
+  },
+  {
+   "id": "no:1. por que não criar um zip cego agora",
+   "tipo": "conceito",
+   "nome": "1. POR QUE NÃO CRIAR UM ZIP CEGO AGORA",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s"
+   ]
+  },
+  {
+   "id": "no:2. formatos primários preservados",
+   "tipo": "conceito",
+   "nome": "2. FORMATOS PRIMÁRIOS PRESERVADOS",
+   "peso": 1.5,
+   "camada": "camada_invisivel_reservada",
+   "docs": [
+    "1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s"
+   ]
+  },
+  {
+   "id": "no:3. derivados de ingestão",
+   "tipo": "conceito",
+   "nome": "3. DERIVADOS DE INGESTÃO",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s"
+   ]
+  },
+  {
+   "id": "no:4. registo por amostra",
+   "tipo": "conceito",
+   "nome": "4. REGISTO POR AMOSTRA",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s"
+   ]
+  },
+  {
+   "id": "no:5. classes de voz",
+   "tipo": "conceito",
+   "nome": "5. CLASSES DE VOZ",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s"
+   ]
+  },
+  {
+   "id": "no:authorial_prose",
+   "tipo": "conceito",
+   "nome": "AUTHORIAL_PROSE",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s"
+   ]
+  },
+  {
+   "id": "no:authorial_apothegm",
+   "tipo": "conceito",
+   "nome": "AUTHORIAL_APOTHEGM",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s"
+   ]
+  },
+  {
+   "id": "no:authorial_manuscript",
+   "tipo": "conceito",
+   "nome": "AUTHORIAL_MANUSCRIPT",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s"
+   ]
+  },
+  {
+   "id": "no:authorial_graphotext",
+   "tipo": "conceito",
+   "nome": "AUTHORIAL_GRAPHOTEXT",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s"
+   ]
+  },
+  {
+   "id": "no:editorial_matter",
+   "tipo": "conceito",
+   "nome": "EDITORIAL_MATTER",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s"
+   ]
+  },
+  {
+   "id": "no:epigraph_third_party",
+   "tipo": "conceito",
+   "nome": "EPIGRAPH_THIRD_PARTY",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s"
+   ]
+  },
+  {
+   "id": "no:direct_quote_third_party",
+   "tipo": "conceito",
+   "nome": "DIRECT_QUOTE_THIRD_PARTY",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s"
+   ]
+  },
+  {
+   "id": "no:paraphrase_cited",
+   "tipo": "conceito",
+   "nome": "PARAPHRASE_CITED",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s"
+   ]
+  },
+  {
+   "id": "no:interviewee",
+   "tipo": "conceito",
+   "nome": "INTERVIEWEE",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s"
+   ]
+  },
+  {
+   "id": "no:bibliography",
+   "tipo": "conceito",
+   "nome": "BIBLIOGRAPHY",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s"
+   ]
+  },
+  {
+   "id": "no:institutional_credit",
+   "tipo": "conceito",
+   "nome": "INSTITUTIONAL_CREDIT",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s"
+   ]
+  },
+  {
+   "id": "no:unknown_hold",
+   "tipo": "conceito",
+   "nome": "UNKNOWN_HOLD",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s"
+   ]
+  },
+  {
+   "id": "no:6. registos estéticos iniciais",
+   "tipo": "conceito",
+   "nome": "6. REGISTOS ESTÉTICOS INICIAIS",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s"
+   ]
+  },
+  {
+   "id": "no:book_apothegmatic",
+   "tipo": "conceito",
+   "nome": "BOOK_APOTHEGMATIC",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s"
+   ]
+  },
+  {
+   "id": "no:manuscript_diagrammatic",
+   "tipo": "conceito",
+   "nome": "MANUSCRIPT_DIAGRAMMATIC",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s"
+   ]
+  },
+  {
+   "id": "no:academic_dialogic",
+   "tipo": "conceito",
+   "nome": "ACADEMIC_DIALOGIC",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s"
+   ]
+  },
+  {
+   "id": "no:curatorial_ritual",
+   "tipo": "conceito",
+   "nome": "CURATORIAL_RITUAL",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s"
+   ]
+  },
+  {
+   "id": "no:technocuratorial",
+   "tipo": "conceito",
+   "nome": "TECHNOCURATORIAL",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s"
+   ]
+  },
+  {
+   "id": "no:7. grafossintaxe",
+   "tipo": "conceito",
+   "nome": "7. GRAFOSSINTAXE",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s"
+   ]
+  },
+  {
+   "id": "no:8. segmentação da dissertação",
+   "tipo": "conceito",
+   "nome": "8. SEGMENTAÇÃO DA DISSERTAÇÃO",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s"
+   ]
+  },
+  {
+   "id": "no:9. split anti-leakage",
+   "tipo": "conceito",
+   "nome": "9. SPLIT ANTI-LEAKAGE",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s"
+   ]
+  },
+  {
+   "id": "no:10. treino em duas camadas",
+   "tipo": "conceito",
+   "nome": "10. TREINO EM DUAS CAMADAS",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s"
+   ]
+  },
+  {
+   "id": "no:11. avaliação",
+   "tipo": "conceito",
+   "nome": "11. AVALIAÇÃO",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s"
+   ]
+  },
+  {
+   "id": "no:12. proveniência",
+   "tipo": "conceito",
+   "nome": "12. PROVENIÊNCIA",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s"
+   ]
+  },
+  {
+   "id": "no:13. exportação futura",
+   "tipo": "conceito",
+   "nome": "13. EXPORTAÇÃO FUTURA",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s"
+   ]
+  },
+  {
+   "id": "no:14. gate actual",
+   "tipo": "conceito",
+   "nome": "14. GATE ACTUAL",
+   "peso": 1.5,
+   "camada": "geral",
+   "docs": [
+    "1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s"
+   ]
+  },
+  {
+   "id": "camada:geral",
+   "tipo": "camada",
+   "nome": "geral",
+   "peso": 98
+  },
+  {
+   "id": "camada:maiss_governanca",
+   "tipo": "camada",
+   "nome": "maiss_governanca",
+   "peso": 3
+  },
+  {
+   "id": "camada:camada_legal",
+   "tipo": "camada",
+   "nome": "camada_legal",
+   "peso": 2
+  },
+  {
+   "id": "camada:motor_cognitivo",
+   "tipo": "camada",
+   "nome": "motor_cognitivo",
+   "peso": 4
+  },
+  {
+   "id": "camada:eixo_territorial",
+   "tipo": "camada",
+   "nome": "eixo_territorial",
+   "peso": 1
+  },
+  {
+   "id": "camada:camada_invisivel_reservada",
+   "tipo": "camada",
+   "nome": "camada_invisivel_reservada",
+   "peso": 1
+  }
+ ],
+ "E": [
+  {
+   "de": "doc:1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+   "para": "no:associação milk — movimento de intervenções e linguagens kulturais e arte",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A",
+   "para": "no:associação milk — movimento de intervenções e linguagens kulturais e arte",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+   "para": "no:atlas vivo milk",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A",
+   "para": "no:atlas vivo milk",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+   "para": "no:índice fundacional e protocolo de reescrita documental",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A",
+   "para": "no:índice fundacional e protocolo de reescrita documental",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+   "para": "no:1. finalidade",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A",
+   "para": "no:1. finalidade",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+   "para": "no:2. princípios fundacionais",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A",
+   "para": "no:2. princípios fundacionais",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+   "para": "no:2.1. leitura do mundo antes da leitura da palavra",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A",
+   "para": "no:2.1. leitura do mundo antes da leitura da palavra",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+   "para": "no:2.2. pesquisa participativa e conhecimento situado",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A",
+   "para": "no:2.2. pesquisa participativa e conhecimento situado",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+   "para": "no:2.3. cultura, arte e escuta",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A",
+   "para": "no:2.3. cultura, arte e escuta",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+   "para": "no:2.4. acessibilidade e linguagem clara",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A",
+   "para": "no:2.4. acessibilidade e linguagem clara",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+   "para": "no:2.5. interseccionalidade e data feminism",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A",
+   "para": "no:2.5. interseccionalidade e data feminism",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+   "para": "no:2.6. grounded theory e método comparativo",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A",
+   "para": "no:2.6. grounded theory e método comparativo",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+   "para": "no:3. arquitectura temática",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A",
+   "para": "no:3. arquitectura temática",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+   "para": "no:3.1. académico e científico",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A",
+   "para": "no:3.1. académico e científico",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+   "para": "no:3.2. cultural, arte e curadoria",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A",
+   "para": "no:3.2. cultural, arte e curadoria",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+   "para": "no:3.3. institucional e jurídico",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A",
+   "para": "no:3.3. institucional e jurídico",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+   "para": "no:3.4. metodologias territoriais",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A",
+   "para": "no:3.4. metodologias territoriais",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+   "para": "no:3.5. textos públicos e narrativos",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A",
+   "para": "no:3.5. textos públicos e narrativos",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+   "para": "no:3.6. códigos separados",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A",
+   "para": "no:3.6. códigos separados",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+   "para": "no:4. regras de reescrita",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A",
+   "para": "no:4. regras de reescrita",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+   "para": "no:5. proveniência e rastreabilidade",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A",
+   "para": "no:5. proveniência e rastreabilidade",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+   "para": "no:6. controlo de qualidade",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A",
+   "para": "no:6. controlo de qualidade",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+   "para": "no:7. estrutura de saída",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A",
+   "para": "no:7. estrutura de saída",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+   "para": "no:00_indice_e_proveniencia",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A",
+   "para": "no:00_indice_e_proveniencia",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+   "para": "no:01_academico_cientifico",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A",
+   "para": "no:01_academico_cientifico",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+   "para": "no:02_cultural_arte_curadoria",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A",
+   "para": "no:02_cultural_arte_curadoria",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+   "para": "no:03_institucional_juridico",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A",
+   "para": "no:03_institucional_juridico",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+   "para": "no:04_metodologias",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A",
+   "para": "no:04_metodologias",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+   "para": "no:05_publico_narrativo",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A",
+   "para": "no:05_publico_narrativo",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+   "para": "no:06_codigos_separados_nao_reescritos",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A",
+   "para": "no:06_codigos_separados_nao_reescritos",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1Aq-t9aMpxlUaIlLQmQrrACk7nlJ61nU6ecpmWLVWQrY",
+   "para": "no:8. estado de execução",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1w5la7Onk3OMIOhYa2Ki9TSQM88jCNUHFTZYFgaVsD1A",
+   "para": "no:8. estado de execução",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E",
+   "para": "no:milk — reconstituição documental fiel da arquitectura autoral, agentes e motores",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E",
+   "para": "no:a. documento mestre original lido",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E",
+   "para": "no:b. m1ma — identidade autoral recuperada",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E",
+   "para": "no:16 capacidades identificadas no mapa v0:",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E",
+   "para": "no:m1ma.source_preservation",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E",
+   "para": "no:m1ma.multilayer_annotation",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E",
+   "para": "no:m1ma.authorial_signature",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E",
+   "para": "no:m1ma.creative_genesis",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E",
+   "para": "no:m1ma.rhetoric_prosody",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E",
+   "para": "no:m1ma.temporal_epiphany",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E",
+   "para": "no:m1ma.spatial_semiotic_graph",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E",
+   "para": "no:m1ma.paralogy_diffraction",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E",
+   "para": "no:m1ma.authorial_critic_novelty",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E",
+   "para": "no:m1ma.curatorial_device_generator",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E",
+   "para": "no:m1ma.sussurro_curatorial_adapter",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E",
+   "para": "no:m1ma.rights_consent_authority",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E",
+   "para": "no:m1ma.interop_export",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E",
+   "para": "no:m1ma.v14d_readonly_adapter",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E",
+   "para": "no:m1ma.evidence_discipline",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E",
+   "para": "no:m1ma.ai_transparency_receipt",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E",
+   "para": "no:c. mais — contrato próprio, não redutível a conector",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E",
+   "para": "no:d. canoodle: motor autoral real encontrado",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E",
+   "para": "no:e. episteme/bodger/badger: motor real encontrado",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E",
+   "para": "no:f. nincompoop: identidade documental com prova cruzada",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E",
+   "para": "no:g. especialistas e conselhos efetivamente encontrados",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E",
+   "para": "no:presença de artefacto != agente ativo; documento != implementação; teste local != qualific",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E",
+   "para": "no:h. outros núcleos existentes, a não apagar",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E",
+   "para": "no:i. as três identidades e o seu sistema mais amplo",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E",
+   "para": "no:j. sequência de recuperação e ensaios por capacidade (não executada agora)",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E",
+   "para": "no:k. operações desta passagem",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E",
+   "para": "no:l. atualização 2026-11-13 — integração real do canoodle executada (fase f8 autorizada via ",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E",
+   "para": "no:l.1 modo de operação",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E",
+   "para": "no:l.2 ficheiros criados (novos, aditivos)",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E",
+   "para": "no:1. payload/src/milk_ai/canoodle_integration_real.py — 34.297 bytes, 957 linhas",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E",
+   "para": "no:2. payload/tests/test_canoodle_integration_real.py — 23.862 bytes, 500+ linhas",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E",
+   "para": "no:3. payload/run_canoodle_integration.py — 3.639 bytes, 100 linhas",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E",
+   "para": "no:4. payload/reports/canoodle_real_integration_report_20261113.md — 16.168 bytes",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E",
+   "para": "no:5. payload/reports/canoodle_integration_execution_20261113.json — 12.955 bytes",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E",
+   "para": "no:l.3 resultados verificáveis da execução (2026-11-13t20:13:29 utc)",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E",
+   "para": "no:1. 5d94cefe... — canoodle_delta + hypergraph — read_only",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E",
+   "para": "no:2. 16d94b53... — canoodle_delta + bodger — read_only",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E",
+   "para": "no:3. 1dadd13b... — canoodle_delta + badger — read_only",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E",
+   "para": "no:4. a00efbb7... — canoodle_delta + cdp_protocol — read_only",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E",
+   "para": "no:5. 37ce1ef8... — canoodle_delta + bodger + badger — shadow",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E",
+   "para": "no:l.5 componentes ainda em falta (bloqueantes para produção completa)",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E",
+   "para": "no:l.6 repositório codeberg",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1CCuhlTzH76MgRKfEHMhJ-yIQ-NySdCANAE-ZKvBdP2E",
+   "para": "no:l.7 preservação",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s",
+   "para": "no:protocolo de ingestão e treino — milk ia / corpus eduardo mauer",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s",
+   "para": "no:1. por que não criar um zip cego agora",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s",
+   "para": "no:2. formatos primários preservados",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s",
+   "para": "no:3. derivados de ingestão",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s",
+   "para": "no:4. registo por amostra",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s",
+   "para": "no:5. classes de voz",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s",
+   "para": "no:authorial_prose",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s",
+   "para": "no:authorial_apothegm",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s",
+   "para": "no:authorial_manuscript",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s",
+   "para": "no:authorial_graphotext",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s",
+   "para": "no:editorial_matter",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s",
+   "para": "no:epigraph_third_party",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s",
+   "para": "no:direct_quote_third_party",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s",
+   "para": "no:paraphrase_cited",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s",
+   "para": "no:interviewee",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s",
+   "para": "no:bibliography",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s",
+   "para": "no:institutional_credit",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s",
+   "para": "no:unknown_hold",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s",
+   "para": "no:6. registos estéticos iniciais",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s",
+   "para": "no:book_apothegmatic",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s",
+   "para": "no:manuscript_diagrammatic",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s",
+   "para": "no:academic_dialogic",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s",
+   "para": "no:curatorial_ritual",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s",
+   "para": "no:technocuratorial",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s",
+   "para": "no:7. grafossintaxe",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s",
+   "para": "no:8. segmentação da dissertação",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s",
+   "para": "no:9. split anti-leakage",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s",
+   "para": "no:10. treino em duas camadas",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s",
+   "para": "no:11. avaliação",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s",
+   "para": "no:12. proveniência",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s",
+   "para": "no:13. exportação futura",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "doc:1aZ4s6HgvXi7y9c1LubxDk8t9-SAJwlY9yFp_pTpHc9s",
+   "para": "no:14. gate actual",
+   "tipo": "documenta",
+   "peso": 0.5
+  },
+  {
+   "de": "no:associação milk — movimento de intervenções e linguagens kulturais e arte",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:atlas vivo milk",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:1. finalidade",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:2. princípios fundacionais",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:2.1. leitura do mundo antes da leitura da palavra",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:2.2. pesquisa participativa e conhecimento situado",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:2.3. cultura, arte e escuta",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:2.4. acessibilidade e linguagem clara",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:2.5. interseccionalidade e data feminism",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:2.6. grounded theory e método comparativo",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:3. arquitectura temática",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:3.1. académico e científico",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:3.2. cultural, arte e curadoria",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:3.4. metodologias territoriais",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:3.5. textos públicos e narrativos",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:3.6. códigos separados",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:4. regras de reescrita",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:5. proveniência e rastreabilidade",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:6. controlo de qualidade",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:7. estrutura de saída",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:00_indice_e_proveniencia",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:01_academico_cientifico",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:02_cultural_arte_curadoria",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:04_metodologias",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:05_publico_narrativo",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:06_codigos_separados_nao_reescritos",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:8. estado de execução",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:a. documento mestre original lido",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:b. m1ma — identidade autoral recuperada",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:m1ma.source_preservation",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:m1ma.multilayer_annotation",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:m1ma.authorial_signature",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:m1ma.creative_genesis",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:m1ma.rhetoric_prosody",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:m1ma.temporal_epiphany",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:m1ma.spatial_semiotic_graph",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:m1ma.paralogy_diffraction",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:m1ma.authorial_critic_novelty",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:m1ma.curatorial_device_generator",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:m1ma.sussurro_curatorial_adapter",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:m1ma.rights_consent_authority",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:m1ma.interop_export",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:m1ma.v14d_readonly_adapter",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:m1ma.evidence_discipline",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:m1ma.ai_transparency_receipt",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:f. nincompoop: identidade documental com prova cruzada",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:g. especialistas e conselhos efetivamente encontrados",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:presença de artefacto != agente ativo; documento != implementação; teste local != qualific",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:h. outros núcleos existentes, a não apagar",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:i. as três identidades e o seu sistema mais amplo",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:j. sequência de recuperação e ensaios por capacidade (não executada agora)",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:k. operações desta passagem",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:l. atualização 2026-11-13 — integração real do canoodle executada (fase f8 autorizada via ",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:l.1 modo de operação",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:l.2 ficheiros criados (novos, aditivos)",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:1. payload/src/milk_ai/canoodle_integration_real.py — 34.297 bytes, 957 linhas",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:2. payload/tests/test_canoodle_integration_real.py — 23.862 bytes, 500+ linhas",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:3. payload/run_canoodle_integration.py — 3.639 bytes, 100 linhas",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:4. payload/reports/canoodle_real_integration_report_20261113.md — 16.168 bytes",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:5. payload/reports/canoodle_integration_execution_20261113.json — 12.955 bytes",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:l.3 resultados verificáveis da execução (2026-11-13t20:13:29 utc)",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:2. 16d94b53... — canoodle_delta + bodger — read_only",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:3. 1dadd13b... — canoodle_delta + badger — read_only",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:4. a00efbb7... — canoodle_delta + cdp_protocol — read_only",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:5. 37ce1ef8... — canoodle_delta + bodger + badger — shadow",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:l.5 componentes ainda em falta (bloqueantes para produção completa)",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:l.6 repositório codeberg",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:l.7 preservação",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:1. por que não criar um zip cego agora",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:3. derivados de ingestão",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:4. registo por amostra",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:5. classes de voz",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:authorial_prose",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:authorial_apothegm",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:authorial_manuscript",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:authorial_graphotext",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:editorial_matter",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:epigraph_third_party",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:direct_quote_third_party",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:paraphrase_cited",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:interviewee",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:bibliography",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:institutional_credit",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:unknown_hold",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:6. registos estéticos iniciais",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:book_apothegmatic",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:manuscript_diagrammatic",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:academic_dialogic",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:curatorial_ritual",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:technocuratorial",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:7. grafossintaxe",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:8. segmentação da dissertação",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:9. split anti-leakage",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:10. treino em duas camadas",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:11. avaliação",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:12. proveniência",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:13. exportação futura",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:14. gate actual",
+   "para": "camada:geral",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:índice fundacional e protocolo de reescrita documental",
+   "para": "camada:maiss_governanca",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:c. mais — contrato próprio, não redutível a conector",
+   "para": "camada:maiss_governanca",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:protocolo de ingestão e treino — milk ia / corpus eduardo mauer",
+   "para": "camada:maiss_governanca",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:3.3. institucional e jurídico",
+   "para": "camada:camada_legal",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:03_institucional_juridico",
+   "para": "camada:camada_legal",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:milk — reconstituição documental fiel da arquitectura autoral, agentes e motores",
+   "para": "camada:motor_cognitivo",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:d. canoodle: motor autoral real encontrado",
+   "para": "camada:motor_cognitivo",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:e. episteme/bodger/badger: motor real encontrado",
+   "para": "camada:motor_cognitivo",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:1. 5d94cefe... — canoodle_delta + hypergraph — read_only",
+   "para": "camada:motor_cognitivo",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:16 capacidades identificadas no mapa v0:",
+   "para": "camada:eixo_territorial",
+   "tipo": "pertence",
+   "peso": 1.0
+  },
+  {
+   "de": "no:2. formatos primários preservados",
+   "para": "camada:camada_invisivel_reservada",
+   "tipo": "pertence",
+   "peso": 1.0
+  }
+ ]
+}

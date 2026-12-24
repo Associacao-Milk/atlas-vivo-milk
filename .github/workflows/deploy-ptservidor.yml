@@ -41,8 +41,13 @@ jobs:
           sha256sum -c manifest.sha256
           node --check app.js
           node --check curadorias.js
+          node --check experiencias-publicas.js
           node -e "const c=require('./catalogo-curatorial.json'); if(c.entradas.length!==49) process.exit(1)"
           test -f book.css
+          test -s experiencias-publicas.js
+          test -s fonts/montserrat-latin-wght-normal.woff2
+          test -s fonts/OFL.txt
+          ! grep -Eq 'fonts\.googleapis\.com|fonts\.gstatic\.com' index.html
           grep -Fq "Atlas Vivo MILK" index.html
           test "$(find assets -maxdepth 1 -type f -name '*.png' | wc -l)" -eq 7
 
@@ -98,7 +103,7 @@ jobs:
           test ! "$webroot" = "/home/associ16/public_html"
           stamp="$(date -u +%Y%m%dT%H%M%SZ)"
           set --
-          for item in index.html styles.css book.css app.js curadorias.js catalogo-curatorial.json assets; do
+          for item in index.html styles.css book.css app.js curadorias.js experiencias-publicas.js catalogo-curatorial.json assets fonts; do
             if [ -e "$webroot/$item" ]; then set -- "$@" "$item"; fi
           done
           if [ "$#" -gt 0 ]; then
@@ -107,12 +112,14 @@ jobs:
           if [ -f "$webroot/index.html" ] && [ ! -f "$webroot/index.placeholder-2026-06-30.html" ]; then
             cp -p "$webroot/index.html" "$webroot/index.placeholder-2026-06-30.html"
           fi
-          mkdir -p "$webroot/assets"
+          mkdir -p "$webroot/assets" "$webroot/fonts"
           install -m 0644 "$staging/index.html" "$webroot/index.html"
           install -m 0644 "$staging/styles.css" "$webroot/styles.css"
           install -m 0644 "$staging/app.js" "$webroot/app.js"
           install -m 0644 "$staging/book.css" "$webroot/book.css"
           install -m 0644 "$staging/curadorias.js" "$webroot/curadorias.js"
+          install -m 0644 "$staging/experiencias-publicas.js" "$webroot/experiencias-publicas.js"
+          cp -p "$staging"/fonts/* "$webroot/fonts/"
           install -m 0644 "$staging/catalogo-curatorial.json" "$webroot/catalogo-curatorial.json"
           cp -p "$staging"/assets/*.png "$webroot/assets/"
           cd "$webroot"
@@ -171,7 +178,7 @@ jobs:
               out=bytearray()
               ftp.retrbinary("RETR "+remote,out.extend,blocksize=1048576)
               return bytes(out)
-          files=["index.html","styles.css","app.js","book.css","curadorias.js","catalogo-curatorial.json"]
+          files=["index.html","styles.css","app.js","book.css","curadorias.js","experiencias-publicas.js","catalogo-curatorial.json","fonts/montserrat-latin-wght-normal.woff2","fonts/OFL.txt"]
           files += ["assets/"+p.name for p in sorted((source/"assets").glob("*.png"))]
           backup="/atlas-deploy-backups/"+sha
           ensure(backup)
